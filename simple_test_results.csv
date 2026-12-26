@@ -1,0 +1,8 @@
+test_name,status,duration_us,details
+testBasicSatWithPivots,PASS,80,OK
+testTrivialConflict,PASS,10,OK
+testSimplexUnsatAndCore,PASS,59,OK
+testStrictInequalities,PASS,11,OK
+testNegatedAtoms,PASS,6,OK
+testCheckpointsAndBacktrack,PASS,63,OK
+testEqualityAndNestedBasicVars,PASS,42,OK
