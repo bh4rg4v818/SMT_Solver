@@ -1,0 +1,27 @@
+# Test 1: Basic SAT system requiring Simplex pivots
+# System: x >= 0, y >= 0, s1 = x + y >= 5, -1 <= s2 = 2x - y <= 1
+
+var x
+var y
+basic s1 = 1*x + 1*y
+basic s2 = 2*x - 1*y
+
+atom a0 x >= 0
+atom a1 y >= 0
+atom a2 s1 >= 5
+atom a3 s2 <= 1
+atom a4 s2 >= -1
+
+assert a0 true ok
+assert a1 true ok
+assert a2 true ok
+assert a3 true ok
+assert a4 true ok
+
+check SAT
+
+expect_val x >= 0
+expect_val y >= 0
+expect_val s1 >= 5
+expect_val s2 <= 1
+expect_val s2 >= -1

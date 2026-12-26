@@ -1,8 +1,8 @@
 test_name,status,duration_us,details
-testBasicSatWithPivots,PASS,80,OK
-testTrivialConflict,PASS,10,OK
-testSimplexUnsatAndCore,PASS,59,OK
-testStrictInequalities,PASS,11,OK
-testNegatedAtoms,PASS,6,OK
-testCheckpointsAndBacktrack,PASS,63,OK
-testEqualityAndNestedBasicVars,PASS,42,OK
+01_basic_sat_with_pivots,PASS,480,OK
+02_trivial_conflict,PASS,73,OK
+03_simplex_unsat_and_core,PASS,138,OK
+04_strict_inequalities,PASS,100,OK
+05_negated_atoms,PASS,56,OK
+06_checkpoints_and_backtrack,PASS,210,OK
+07_equality_and_nested_basic_vars,PASS,143,OK
