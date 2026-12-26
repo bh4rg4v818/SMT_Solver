@@ -1,0 +1,23 @@
+# Test 4: Strict inequalities (<, >) handled via NEGL offset
+# Part A: x >= 2 AND x < 2 -> immediate conflict
+# Part B: x > 2 AND x < 3  -> SAT with 2 < x < 3
+
+var x
+
+atom aGe2 x >= 2
+atom aLt2 x < 2
+atom aGt2 x > 2
+atom aLt3 x < 3
+
+# Part A
+assert aGe2 true ok
+assert aLt2 true conflict
+
+# Part B (fresh solver with same declared vars/atoms)
+new_solver
+assert aGt2 true ok
+assert aLt3 true ok
+
+check SAT
+expect_val x > 2
+expect_val x < 3

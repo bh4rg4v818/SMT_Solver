@@ -1,0 +1,19 @@
+# Test 7: Equality (==) and nested basic variable definitions
+# System: s1 = x + y = 4, s2 = s1 + x = 2x + y = 7 -> unique solution x = 3, y = 1
+
+var x
+var y
+basic s1 = 1*x + 1*y
+basic s2 = 1*s1 + 1*x
+
+atom a0 s1 == 4
+atom a1 s2 == 7
+
+assert a0 true ok
+assert a1 true ok
+
+check SAT
+expect_val x == 3
+expect_val y == 1
+expect_val s1 == 4
+expect_val s2 == 7

@@ -1,0 +1,25 @@
+[PASS] 01_basic_sat_with_pivots (342 us)
+    L21 check -> SAT; vals={x=2, y=3, s1=5, s2=1}
+[PASS] 02_trivial_conflict (80 us)
+    L10 assert(a1,true) -> conflict; core=[(a0,true), (a1,true)]
+[PASS] 03_simplex_unsat_and_core (144 us)
+    L19 check -> UNSAT; core=[(a0,true), (a2,true), (a3,true)]
+[PASS] 04_strict_inequalities (598 us)
+    L14 assert(aLt2,true) -> conflict; core=[(aGe2,true), (aLt2,true)]
+    L17 new_solver
+    L21 check -> SAT; vals={x=2}
+[PASS] 05_negated_atoms (43 us)
+    L10 assert(aLe4,true) -> conflict; core=[(aLe5,false), (aLe4,true)]
+[PASS] 06_checkpoints_and_backtrack (151 us)
+    L19 check -> SAT; vals={x=2, y=0, s1=2}
+    L24 check -> SAT; vals={x=1, y=1, s1=2}
+    L29 check -> UNSAT; core=[(aYLe05,true), (aXLe1,true), (aS1Ge2,true)]
+    L33 backtrack(1) -> ok
+    L36 check -> SAT; vals={x=1, y=1, s1=2}
+    L42 backtrack(1) -> ok
+    L44 check -> SAT; vals={x=5, y=0, s1=5}
+    L48 backtrack(1) -> fail
+[PASS] 07_equality_and_nested_basic_vars (538 us)
+    L15 check -> SAT; vals={x=3, y=1, s1=4, s2=7}
+
+Summary: 7/7 tests passed.

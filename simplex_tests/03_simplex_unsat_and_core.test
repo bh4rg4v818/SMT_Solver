@@ -1,0 +1,20 @@
+# Test 3: Multi-row UNSAT detected during check() + UNSAT core extraction
+# System: x >= 0, y >= 0, x + y <= 3, x + 2y >= 7 (max possible x + 2y is 6)
+
+var x
+var y
+basic s1 = 1*x + 1*y
+basic s2 = 1*x + 2*y
+
+atom a0 x >= 0
+atom a1 y >= 0
+atom a2 s1 <= 3
+atom a3 s2 >= 7
+
+assert a0 true ok
+assert a1 true ok
+assert a2 true ok
+assert a3 true ok
+
+check UNSAT
+expect_core_nonempty
