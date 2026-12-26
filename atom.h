@@ -24,5 +24,8 @@ struct Var{
     std::map<VarID, Num> lc;
 };
 
+using Clause = std::vector<std::pair<bool, AtomID>>;
+
 std::vector<Atom> atomList;
 std::vector<Var> varList;
+std::vector<Clause> clauseList;
