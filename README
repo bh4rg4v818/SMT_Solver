@@ -9,10 +9,45 @@
 |---|---|---|
 | `sat_tests/` (CDCL, `0_sat_tester.cpp`) | 500 | 500/500 PASS |
 | `simplex_tests/` (Simplex, `1_simplex_tester.cpp`) | 500 | 500/500 PASS |
+| `demos/` (end-to-end CDCL(T) via `main.cpp`) | 5 | 5/5 PASS |
+| `smtlib_qflra/` meti-tarski family (end-to-end via `main.cpp`) | 488 | 488/488 match labels |
 
 The two testers are fully independent: `0_sat_tester.cpp` includes only
 `SAT.h`, `1_simplex_tester.cpp` includes only `Theory.h`. Neither shares a
-driver with the other.
+driver with the other. `main.cpp` is the integrated CDCL(T) solver that
+orchestrates both together.
+
+## main.cpp — the full CDCL(T) solver
+
+```bash
+g++ -std=c++17 -O2 main.cpp -o dpll_t
+./dpll_t file.smt2 [more.smt2 ...]
+```
+
+The SAT layer is a CDCL solver (conflict-driven clause learning with 1-UIP
+analysis), so the integrated architecture is CDCL(T): the CDCL owns decisions,
+propagation and clause learning; the Simplex theory solver only ever sees
+bound assertions from the CDCL trail and answers either "consistent" or
+"conflict + UNSAT core".
+
+- **Input:** raw SMT-LIB 2 `.smt2` files (QF_LRA style, e.g. everything under
+  `smtlib_qflra/`): `declare-fun`, `assert` with `and`/`or`/`not`/`=>` over
+  linear comparisons, `let` (arithmetic and boolean bindings), `distinct`,
+  `check-sat`. Exact rational arithmetic throughout (no floating point).
+- **`!=` encoding at parse time (as designed):** `(distinct x c)` and
+  `(not (= x c))` become two fresh theory atoms `p: x < c`, `q: x > c` plus a
+  pure boolean `d` with definition clauses `!d|p|q`, `!p|d`, `!q|d`. The
+  CDCL case-splits `d` into `p`/`q`; the theory only ever sees bounds.
+- **Orchestration:** input clauses are registered in the CDCL (units assign at
+  level 0). After every CDCL step the newly assigned trail literals are
+  asserted into the Simplex (one checkpoint per decision level). Theory
+  conflicts return the UNSAT core, which becomes a learned clause for the
+  CDCL (backjumping both solvers in lockstep). CDCL conflicts use 1-UIP
+  learning as usual. When all atoms are assigned, `Simplex::check()` gives
+  the final verdict: SAT (model printed with exact rational values, strict
+  bounds shown as `+ eps` offsets) or UNSAT (core learned, search continues).
+- **Status labels:** when the file carries `(set-info :status ...)`, the
+  result is compared and mismatches are reported.
 
 ## How to run
 
