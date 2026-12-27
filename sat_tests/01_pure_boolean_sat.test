@@ -1,0 +1,18 @@
+# Test 1: Pure Boolean satisfiability with independent real variables
+# Formula: (a0 OR a1) AND (!a0 OR a2) AND (!a1 OR a2) => forces a2 = true
+
+var x
+var y
+var z
+
+atom a0 x >= 1
+atom a1 y >= 1
+atom a2 z >= 1
+
+clause a0 a1
+clause !a0 a2
+clause !a1 a2
+
+expect SAT
+expect_bool a2 true
+expect_val z >= 1

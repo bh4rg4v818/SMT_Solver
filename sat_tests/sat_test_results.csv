@@ -1,0 +1,8 @@
+test_name,status,duration_us,outputs,details
+01_pure_boolean_sat,PASS,160,"solve -> SAT; vals={x=1, y=1, z=1} | bools={a0=true, a1=true, a2=true}",OK
+02_pure_boolean_unsat,PASS,46,solve -> UNSAT,OK
+03_cdcl_theory_backjump,PASS,58,"solve -> SAT; vals={x=5, y=2} | bools={a0=false, a1=true, a2=true}",OK
+04_disjunctive_intervals_sat,PASS,44,"solve -> SAT; vals={x=5} | bools={aLow=false, aHigh=true, aMid=true}",OK
+05_theory_unsat_all_branches,PASS,92,solve -> UNSAT,OK
+06_multi_var_smt_sat,PASS,99,"solve -> SAT; vals={x=2, y=3, s1=5, s2=1} | bools={aXGe0=true, aYGe0=true, aXNeg=false, aS1Ge5=true, aS2Le1=true, aS2GeN=true}",OK
+07_strict_and_equality_smt,PASS,87,"solve -> SAT; vals={x=3, y=1, s1=4, s2=7} | bools={aS1Eq4=true, aS2Eq7=true, aXLt0=false, aXGt2=true}",OK

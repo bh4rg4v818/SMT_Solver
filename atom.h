@@ -19,12 +19,12 @@ struct Atom {
     Num val;
 };
 
-struct Var{
+struct Var {
     bool isBasic = false;
     std::map<VarID, Num> lc;
 };
 
-using Clause = std::vector<std::pair<bool, AtomID>>;
+using Clause = std::vector<Lit>; // clause[0] and clause[1] are the two watched literals
 
 std::vector<Atom> atomList;
 std::vector<Var> varList;

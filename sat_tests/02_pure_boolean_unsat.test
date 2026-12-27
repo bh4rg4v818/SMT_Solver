@@ -1,0 +1,15 @@
+# Test 2: Pure Boolean contradiction (unsatisfiable propositional structure)
+# Formula: (a0 OR a1) AND (!a0 OR a1) AND (a0 OR !a1) AND (!a0 OR !a1)
+
+var x
+var y
+
+atom a0 x >= 0
+atom a1 y >= 0
+
+clause a0 a1
+clause !a0 a1
+clause a0 !a1
+clause !a0 !a1
+
+expect UNSAT

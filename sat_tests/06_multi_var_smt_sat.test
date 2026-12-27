@@ -1,0 +1,27 @@
+# Test 6: Coupled linear constraints with Boolean choice
+# System: x >= 0, y >= 0, (x + y >= 5 OR x <= -1), (2x - y <= 1), (2x - y >= -1)
+# Since x >= 0 falsifies x <= -1, CDCL(T) must satisfy x + y >= 5 with -1 <= 2x - y <= 1.
+
+var x
+var y
+basic s1 = 1*x + 1*y
+basic s2 = 2*x - 1*y
+
+atom aXGe0  x >= 0
+atom aYGe0  y >= 0
+atom aXNeg  x <= -1
+atom aS1Ge5 s1 >= 5
+atom aS2Le1 s2 <= 1
+atom aS2GeN s2 >= -1
+
+clause aXGe0
+clause aYGe0
+clause aS1Ge5 aXNeg
+clause aS2Le1
+clause aS2GeN
+
+expect SAT
+expect_bool aS1Ge5 true
+expect_val s1 >= 5
+expect_val s2 <= 1
+expect_val s2 >= -1
