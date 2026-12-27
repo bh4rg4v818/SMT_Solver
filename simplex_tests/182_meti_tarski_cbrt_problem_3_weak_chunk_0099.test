@@ -1,0 +1,20 @@
+# Source: SMT-LIB 2025 non-incremental, Zenodo record 15493090, logic QF_LRA
+# File: meti-tarski/cbrt-problem-3-weak-chunk-0099, expected status: unsat
+vars 3
+skoX skoY skoZ
+basic s1 = -1*skoX -1*skoY -1*skoZ
+atom a0 skoX < 15
+assert a0 true any
+atom a1 skoY < 15
+assert a1 true any
+atom a2 skoZ < 15
+assert a2 true any
+atom a3 skoX > 0.05
+assert a3 true any
+atom a4 skoY > 0.05
+assert a4 true any
+atom a5 skoZ > 0.05
+assert a5 true any
+atom a6 s1 > 0.8
+assert a6 true any
+check UNSAT

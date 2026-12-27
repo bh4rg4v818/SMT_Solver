@@ -1,0 +1,15 @@
+# Source: locally generated (feature test), oracle-verified
+# Features: GT, LE, NOT-EQ
+vars 1
+x
+basic s1 = 1*x
+atom a2 s1 > -1
+atom a3 s1 <= 1
+atom a0 x == -3
+atom a1 x > 2
+assert a2 true ok
+assert a3 true ok
+assert a0 false invalid
+assert a1 true ok
+check UNSAT
+expect_core_nonempty

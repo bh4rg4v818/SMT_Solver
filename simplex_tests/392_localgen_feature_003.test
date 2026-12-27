@@ -1,0 +1,13 @@
+# Source: locally generated (feature test), oracle-verified
+# Features: LE, NE, NOT-LT
+vars 1
+x
+basic s1 = -1*x
+atom a2 s1 <= -2
+atom a1 x < -3
+atom a0 x != 0
+assert a2 true ok
+assert a1 false ok
+assert a0 true invalid
+check SAT
+expect_val x >= -3

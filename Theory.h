@@ -1,8 +1,6 @@
 #pragma once
 #include "imports.h"
 #include "atom.h"
-constexpr Num NEGL = 1e-9;
-constexpr Num NOISE = 1e-12;
 
 struct VarState {
     Num val = 0;
@@ -108,14 +106,14 @@ class Simplex {
                 if(vars[v].rowIdx != -1){
                     for(auto [v2,n2] : Table[vars[v].rowIdx].lc){
                         newlc[v2] += n*n2;
-                        if (std::abs(newlc[v2]) <= NOISE)
+                        if (newlc[v2] == 0)
                             newlc.erase(v2);
                         vars[varID].val += vars[v2].val*n*n2;
                     }
                 }
                 else{
                     newlc[v] += n;
-                    if (std::abs(newlc[v]) <= NOISE)
+                    if (newlc[v] == 0)
                         newlc.erase(v);
                     vars[varID].val += vars[v].val*n;
                 }
@@ -153,8 +151,8 @@ class Simplex {
             VarID var = Table[r].basicVar;
             const VarState& vs = vars.at(var);
 
-            bool isBoundUpper = !(vs.hasUpper && (vs.val - vs.upperLimit) > NOISE);
-            bool isBoundLower = !(vs.hasLower && (vs.lowerLimit - vs.val) > NOISE);
+            bool isBoundUpper = !(vs.hasUpper && vs.val > vs.upperLimit);
+            bool isBoundLower = !(vs.hasLower && vs.val < vs.lowerLimit);
 
             if ((!isBoundUpper || !isBoundLower) && (rowIdx == -1 || var < Table[rowIdx].basicVar)) {
                 rowIdx = r;
@@ -168,7 +166,8 @@ class Simplex {
             const VarState& ns = vars.at(nb);
             bool needInc = (tooHigh != (coeff > 0));    // if coeff is negative, is is increase if tooHigh is false and decrease if tooHigh is true
 
-            bool canMove = needInc ? (!ns.hasUpper || (ns.upperLimit - ns.val) > NOISE):(!ns.hasLower || (ns.val - ns.lowerLimit) > NOISE);
+            bool canMove = needInc ? (!ns.hasUpper || ns.upperLimit > ns.val)
+                                   : (!ns.hasLower || ns.val > ns.lowerLimit);
             if (canMove) {
                 lever = nb;
                 return true;
@@ -210,7 +209,7 @@ class Simplex {
         for (auto& [v, coeff] : row.lc)
             coeff = -coeff / leverCoeff;    //updating remaining coeff based on lever's coeff
         
-        row.lc[prevBasicID] = 1.0 / leverCoeff;     //inserting the old basic var as a new non-basic dependent
+        row.lc[prevBasicID] = Num(Rat(1)) / leverCoeff;     //inserting the old basic var as a new non-basic dependent
         colRows[prevBasicID].insert(rowIdx);
 
         row.basicVar = leverID;
@@ -227,7 +226,7 @@ class Simplex {
 
             for (const auto& [v, pCoeff] : row.lc) {
                 other_row.lc[v] += c * pCoeff;
-                if (std::abs(other_row.lc[v]) <= NOISE) {
+                if (other_row.lc[v] == 0) {
                     other_row.lc.erase(v);
                     colRows[v].erase(r);
                 }
@@ -244,8 +243,37 @@ public:
         const Atom& atom = atomList[atomID];
         Rel op = assertAs ? atom.op : negateOp(atom.op);
 
-        if (op == Rel::Invalid || op == Rel::NE)
+        if (op == Rel::Invalid)
             return AssertStatus::invalid;
+
+        // x != c asserted true is not a single bound: it is (x < c) OR (x > c).
+        // Trivial cases are settled here; a genuine split is reported as invalid so
+        // the top layer (SAT+Theory manager) can check Rel == NE and case-split on
+        // the two fresh atoms (x < c) / (x > c) with a Tseitin/OR encoding.
+        // NOTE: NOT(x != c) == x == c never reaches this block (negateOp maps it to EQ).
+        if (op == Rel::NE) {
+            if (!loadVar(atom.varID))
+                return AssertStatus::invalid;
+
+            const VarState& v = vars[atom.varID];
+
+            // x pinned to exactly c by both bounds -> contradiction with x != c
+            if (v.hasLower && v.hasUpper && v.lowerLimit == v.upperLimit && v.lowerLimit == atom.val) {
+                conflictCore = {{v.lowerSign, v.lowerReason}};
+                if (v.upperReason != v.lowerReason || v.upperSign != v.lowerSign)   // skip duplicate (e.g. both from one EQ atom)
+                    conflictCore.push_back({v.upperSign, v.upperReason});
+                conflictCore.push_back({assertAs, atomID});
+                return AssertStatus::conflict;
+            }
+
+            // already implied by an existing bound -> nothing to tighten
+            if ((v.hasUpper && v.upperLimit < atom.val) ||
+                (v.hasLower && v.lowerLimit > atom.val))
+                return AssertStatus::ok;
+
+            // both (x < c) and (x > c) still open -> needs a case split at the top layer
+            return AssertStatus::invalid;
+        }
 
         if (!loadVar(atom.varID))
             return AssertStatus::invalid;
@@ -254,11 +282,11 @@ public:
             case Rel::LE:
                 return tightenBound(true, atom.varID, atom.val, atomID, assertAs);
             case Rel::LT:
-                return tightenBound(true, atom.varID, atom.val - NEGL, atomID, assertAs);
+                return tightenBound(true, atom.varID, atom.val - EPS, atomID, assertAs);
             case Rel::GE:
                 return tightenBound(false, atom.varID, atom.val, atomID, assertAs);
             case Rel::GT:
-                return tightenBound(false, atom.varID, atom.val + NEGL, atomID, assertAs);
+                return tightenBound(false, atom.varID, atom.val + EPS, atomID, assertAs);
             case Rel::EQ:
                 if (tightenBound(true, atom.varID, atom.val, atomID, assertAs) == AssertStatus::conflict)
                     return AssertStatus::conflict;
@@ -269,6 +297,15 @@ public:
     }
     
     bool check() {
+        // defensive scan: a variable whose bounds cross (lower > upper) makes the
+        // system trivially infeasible. This can happen when the caller keeps
+        // asserting after a conflict instead of backtracking first.
+        for (const auto& [id, vs] : vars) {
+            if (vs.hasLower && vs.hasUpper && vs.lowerLimit > vs.upperLimit) {
+                conflictCore = {{vs.lowerSign, vs.lowerReason}, {vs.upperSign, vs.upperReason}};
+                return false;
+            }
+        }
         flushUpdates();
 
         while (true) {
@@ -328,6 +365,10 @@ public:
     }
 
     std::vector<Num> getVals() {
+        // materialize rows for declared vars that were never asserted, so the
+        // returned model covers the full declared system (not just touched vars)
+        for (VarID id = 0; id < static_cast<VarID>(varList.size()); ++id)
+            loadVar(id);
         flushUpdates();
         std::vector<Num> res(varList.size(), 0);
         for (const auto& [id, state] : vars) {

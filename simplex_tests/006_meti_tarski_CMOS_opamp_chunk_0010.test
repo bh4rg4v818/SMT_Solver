@@ -1,0 +1,15 @@
+# Source: SMT-LIB 2025 non-incremental, Zenodo record 15493090, logic QF_LRA
+# File: meti-tarski/CMOS-opamp-chunk-0010, expected status: sat
+vars 3
+pi skoX skoY
+basic s1 = 0.25*pi -1*skoY
+basic s2 = -1/3*pi 1*skoY
+atom a0 skoX >= 100
+assert a0 true any
+atom a1 skoX <= 120
+assert a1 true any
+atom a2 s1 <= 0
+assert a2 true any
+atom a3 s2 > 0
+assert a3 true any
+check SAT

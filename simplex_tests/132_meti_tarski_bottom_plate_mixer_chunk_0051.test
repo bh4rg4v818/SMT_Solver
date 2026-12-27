@@ -1,0 +1,10 @@
+# Source: SMT-LIB 2025 non-incremental, Zenodo record 15493090, logic QF_LRA
+# File: meti-tarski/bottom-plate-mixer-chunk-0051, expected status: sat
+vars 5
+skoC skoCB skoS skoSB skoX
+basic s1 = 570/13*skoC 49/65*skoCB 200*skoS 1*skoSB
+atom a0 s1 > 12695/52
+assert a0 true any
+atom a1 skoX < 177/366500000
+assert a1 true any
+check SAT

@@ -1,0 +1,2816 @@
+=== 001_uf20_uf20-01.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=1 a5=0 a6=1 a7=0 a8=0 a9=0 a10=1 a11=0 a12=0 a13=1 a14=1 a15=1 a16=0 a17=1 a18=0 a19=0 a20=1
+
+=== 002_uf20_uf20-010.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=1 a6=1 a7=0 a8=1 a9=1 a10=0 a11=0 a12=1 a13=1 a14=1 a15=1 a16=0 a17=0 a18=0 a19=1 a20=1
+
+=== 003_uf20_uf20-0100.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=1 a6=0 a7=1 a8=1 a9=1 a10=0 a11=0 a12=1 a13=1 a14=1 a15=1 a16=1 a17=0 a18=0 a19=1 a20=1
+
+=== 004_uf20_uf20-01000.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=1 a5=1 a6=0 a7=1 a8=0 a9=1 a10=0 a11=0 a12=0 a13=0 a14=0 a15=0 a16=1 a17=1 a18=0 a19=1 a20=0
+
+=== 005_uf20_uf20-0101.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=1 a5=0 a6=1 a7=0 a8=1 a9=0 a10=1 a11=0 a12=0 a13=0 a14=1 a15=1 a16=1 a17=1 a18=0 a19=1 a20=1
+
+=== 006_uf20_uf20-0102.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=0 a6=1 a7=1 a8=1 a9=1 a10=1 a11=0 a12=1 a13=1 a14=1 a15=1 a16=0 a17=0 a18=0 a19=1 a20=0
+
+=== 007_uf20_uf20-0103.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=1 a6=0 a7=0 a8=0 a9=1 a10=0 a11=1 a12=0 a13=1 a14=0 a15=1 a16=1 a17=0 a18=1 a19=1 a20=0
+
+=== 008_uf20_uf20-0104.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=1 a6=1 a7=0 a8=1 a9=1 a10=0 a11=1 a12=0 a13=1 a14=1 a15=0 a16=1 a17=0 a18=1 a19=0 a20=1
+
+=== 009_uf20_uf20-0105.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=0 a5=0 a6=1 a7=0 a8=1 a9=1 a10=0 a11=0 a12=1 a13=0 a14=0 a15=1 a16=0 a17=1 a18=0 a19=1 a20=1
+
+=== 010_uf20_uf20-0106.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=0 a5=1 a6=0 a7=0 a8=1 a9=0 a10=1 a11=1 a12=1 a13=0 a14=1 a15=0 a16=0 a17=0 a18=1 a19=1 a20=1
+
+=== 011_uf20_uf20-0107.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=0 a6=0 a7=1 a8=0 a9=1 a10=1 a11=0 a12=1 a13=0 a14=0 a15=1 a16=0 a17=1 a18=0 a19=1 a20=1
+
+=== 012_uf20_uf20-0108.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=1 a6=1 a7=0 a8=1 a9=1 a10=0 a11=0 a12=0 a13=1 a14=1 a15=1 a16=1 a17=1 a18=0 a19=1 a20=0
+
+=== 013_uf20_uf20-0109.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=1 a6=0 a7=1 a8=0 a9=1 a10=0 a11=1 a12=0 a13=0 a14=0 a15=0 a16=0 a17=1 a18=0 a19=1 a20=0
+
+=== 014_uf20_uf20-011.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=0 a6=1 a7=1 a8=0 a9=0 a10=1 a11=0 a12=1 a13=0 a14=1 a15=0 a16=1 a17=1 a18=0 a19=1 a20=1
+
+=== 015_uf20_uf20-0110.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=1 a6=1 a7=1 a8=1 a9=1 a10=0 a11=1 a12=0 a13=1 a14=1 a15=1 a16=1 a17=1 a18=1 a19=1 a20=0
+
+=== 016_uf20_uf20-0111.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=1 a7=1 a8=1 a9=1 a10=0 a11=0 a12=1 a13=0 a14=1 a15=1 a16=1 a17=0 a18=0 a19=1 a20=0
+
+=== 017_uf20_uf20-0112.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=1 a6=1 a7=1 a8=0 a9=0 a10=1 a11=1 a12=0 a13=1 a14=1 a15=1 a16=1 a17=1 a18=0 a19=1 a20=0
+
+=== 018_uf20_uf20-0113.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=0 a5=0 a6=1 a7=1 a8=1 a9=1 a10=1 a11=1 a12=0 a13=0 a14=1 a15=0 a16=0 a17=1 a18=0 a19=1 a20=0
+
+=== 019_uf20_uf20-0114.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=0 a5=1 a6=1 a7=0 a8=0 a9=0 a10=0 a11=1 a12=1 a13=1 a14=1 a15=1 a16=0 a17=0 a18=0 a19=1 a20=1
+
+=== 020_uf20_uf20-0115.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=0 a6=0 a7=0 a8=0 a9=0 a10=1 a11=1 a12=0 a13=0 a14=1 a15=0 a16=0 a17=1 a18=0 a19=0 a20=1
+
+=== 021_uf20_uf20-0116.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=0 a6=1 a7=1 a8=1 a9=0 a10=0 a11=0 a12=0 a13=1 a14=1 a15=0 a16=0 a17=1 a18=0 a19=1 a20=1
+
+=== 022_uf20_uf20-0117.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=1 a5=0 a6=1 a7=1 a8=0 a9=0 a10=1 a11=1 a12=1 a13=0 a14=0 a15=0 a16=0 a17=1 a18=1 a19=1 a20=0
+
+=== 023_uf20_uf20-0118.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=1 a5=1 a6=1 a7=1 a8=1 a9=0 a10=1 a11=0 a12=0 a13=0 a14=1 a15=1 a16=0 a17=1 a18=0 a19=1 a20=0
+
+=== 024_uf20_uf20-0119.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=0 a5=1 a6=1 a7=1 a8=0 a9=0 a10=0 a11=0 a12=0 a13=0 a14=1 a15=0 a16=1 a17=0 a18=1 a19=0 a20=0
+
+=== 025_uf20_uf20-012.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=0 a6=1 a7=0 a8=1 a9=1 a10=0 a11=0 a12=1 a13=1 a14=1 a15=1 a16=0 a17=1 a18=0 a19=1 a20=0
+
+=== 026_uf20_uf20-0120.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=1 a6=1 a7=1 a8=0 a9=0 a10=1 a11=1 a12=1 a13=0 a14=0 a15=1 a16=1 a17=1 a18=1 a19=0 a20=0
+
+=== 027_uf20_uf20-0121.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=0 a6=1 a7=1 a8=1 a9=0 a10=0 a11=1 a12=0 a13=0 a14=0 a15=0 a16=0 a17=1 a18=1 a19=1 a20=1
+
+=== 028_uf20_uf20-0122.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=1 a7=1 a8=1 a9=1 a10=1 a11=0 a12=1 a13=0 a14=1 a15=0 a16=0 a17=1 a18=1 a19=1 a20=0
+
+=== 029_uf20_uf20-0123.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=0 a6=0 a7=0 a8=1 a9=1 a10=0 a11=0 a12=1 a13=1 a14=1 a15=1 a16=0 a17=1 a18=1 a19=0 a20=1
+
+=== 030_uf20_uf20-0124.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=1 a7=1 a8=0 a9=1 a10=1 a11=1 a12=1 a13=1 a14=1 a15=0 a16=0 a17=0 a18=0 a19=1 a20=0
+
+=== 031_uf20_uf20-0125.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=1 a7=1 a8=0 a9=0 a10=1 a11=1 a12=1 a13=1 a14=1 a15=0 a16=0 a17=1 a18=0 a19=1 a20=1
+
+=== 032_uf20_uf20-0126.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=1 a6=0 a7=0 a8=1 a9=0 a10=0 a11=0 a12=0 a13=0 a14=1 a15=0 a16=0 a17=1 a18=0 a19=0 a20=1
+
+=== 033_uf20_uf20-0127.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=0 a6=1 a7=1 a8=0 a9=1 a10=1 a11=1 a12=0 a13=0 a14=1 a15=0 a16=1 a17=0 a18=0 a19=0 a20=1
+
+=== 034_uf20_uf20-0128.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=1 a4=1 a5=1 a6=1 a7=1 a8=1 a9=0 a10=1 a11=1 a12=0 a13=0 a14=1 a15=1 a16=0 a17=0 a18=0 a19=0 a20=1
+
+=== 035_uf20_uf20-0129.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=1 a6=1 a7=0 a8=1 a9=1 a10=1 a11=0 a12=0 a13=0 a14=1 a15=0 a16=0 a17=1 a18=0 a19=1 a20=1
+
+=== 036_uf20_uf20-013.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=0 a5=1 a6=1 a7=1 a8=1 a9=0 a10=0 a11=0 a12=1 a13=0 a14=0 a15=0 a16=1 a17=0 a18=0 a19=0 a20=1
+
+=== 037_uf20_uf20-0130.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=0 a5=1 a6=0 a7=0 a8=0 a9=0 a10=1 a11=0 a12=1 a13=0 a14=0 a15=1 a16=1 a17=0 a18=1 a19=0 a20=1
+
+=== 038_uf20_uf20-0131.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=1 a7=0 a8=0 a9=1 a10=1 a11=0 a12=1 a13=1 a14=0 a15=0 a16=1 a17=0 a18=1 a19=0 a20=1
+
+=== 039_uf20_uf20-0132.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=1 a7=0 a8=1 a9=0 a10=1 a11=1 a12=1 a13=0 a14=0 a15=0 a16=0 a17=1 a18=1 a19=1 a20=0
+
+=== 040_uf20_uf20-0133.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=0 a5=0 a6=1 a7=1 a8=0 a9=1 a10=0 a11=1 a12=1 a13=0 a14=1 a15=0 a16=1 a17=1 a18=0 a19=1 a20=1
+
+=== 041_uf20_uf20-0134.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=0 a5=1 a6=0 a7=1 a8=0 a9=1 a10=1 a11=1 a12=1 a13=0 a14=1 a15=0 a16=0 a17=1 a18=1 a19=0 a20=1
+
+=== 042_uf20_uf20-0135.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=0 a5=0 a6=0 a7=1 a8=0 a9=0 a10=1 a11=1 a12=1 a13=1 a14=1 a15=0 a16=0 a17=1 a18=1 a19=1 a20=1
+
+=== 043_uf20_uf20-0136.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=0 a5=1 a6=1 a7=1 a8=1 a9=1 a10=1 a11=1 a12=0 a13=1 a14=1 a15=1 a16=1 a17=1 a18=0 a19=0 a20=1
+
+=== 044_uf20_uf20-0137.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=0 a5=1 a6=0 a7=0 a8=1 a9=0 a10=0 a11=1 a12=0 a13=0 a14=0 a15=1 a16=1 a17=1 a18=1 a19=0 a20=0
+
+=== 045_uf20_uf20-0138.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=1 a4=1 a5=1 a6=0 a7=0 a8=1 a9=0 a10=1 a11=1 a12=0 a13=1 a14=0 a15=1 a16=1 a17=1 a18=0 a19=1 a20=0
+
+=== 046_uf20_uf20-0139.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=0 a5=0 a6=1 a7=1 a8=0 a9=0 a10=0 a11=1 a12=0 a13=0 a14=0 a15=0 a16=1 a17=0 a18=1 a19=1 a20=1
+
+=== 047_uf20_uf20-014.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=1 a7=0 a8=0 a9=0 a10=1 a11=1 a12=1 a13=1 a14=0 a15=0 a16=0 a17=0 a18=1 a19=1 a20=0
+
+=== 048_uf20_uf20-0140.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=1 a6=0 a7=1 a8=1 a9=1 a10=0 a11=0 a12=1 a13=1 a14=0 a15=0 a16=1 a17=1 a18=1 a19=0 a20=0
+
+=== 049_uf20_uf20-0141.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=0 a5=0 a6=1 a7=0 a8=0 a9=1 a10=0 a11=0 a12=1 a13=0 a14=1 a15=1 a16=0 a17=1 a18=0 a19=1 a20=1
+
+=== 050_uf20_uf20-0142.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=0 a6=0 a7=1 a8=1 a9=0 a10=0 a11=1 a12=1 a13=1 a14=1 a15=1 a16=0 a17=0 a18=0 a19=1 a20=1
+
+=== 051_uf20_uf20-0143.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=1 a6=1 a7=1 a8=1 a9=0 a10=1 a11=1 a12=1 a13=0 a14=1 a15=0 a16=1 a17=1 a18=0 a19=0 a20=0
+
+=== 052_uf20_uf20-0144.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=0 a5=0 a6=0 a7=0 a8=0 a9=1 a10=0 a11=0 a12=1 a13=1 a14=0 a15=0 a16=0 a17=1 a18=1 a19=0 a20=0
+
+=== 053_uf20_uf20-0145.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=1 a6=0 a7=0 a8=1 a9=1 a10=1 a11=0 a12=1 a13=1 a14=0 a15=1 a16=1 a17=1 a18=0 a19=0 a20=0
+
+=== 054_uf20_uf20-0146.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=1 a5=0 a6=1 a7=1 a8=1 a9=0 a10=0 a11=0 a12=1 a13=1 a14=0 a15=1 a16=0 a17=0 a18=1 a19=1 a20=0
+
+=== 055_uf20_uf20-0147.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=1 a6=0 a7=1 a8=1 a9=0 a10=1 a11=0 a12=0 a13=1 a14=1 a15=1 a16=1 a17=0 a18=1 a19=0 a20=0
+
+=== 056_uf20_uf20-0148.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=1 a6=0 a7=0 a8=1 a9=0 a10=1 a11=1 a12=1 a13=0 a14=0 a15=1 a16=0 a17=1 a18=0 a19=0 a20=1
+
+=== 057_uf20_uf20-0149.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=1 a5=1 a6=1 a7=0 a8=0 a9=1 a10=0 a11=0 a12=1 a13=0 a14=0 a15=1 a16=1 a17=1 a18=0 a19=1 a20=0
+
+=== 058_uf20_uf20-015.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=1 a5=1 a6=1 a7=1 a8=0 a9=1 a10=1 a11=1 a12=0 a13=1 a14=1 a15=1 a16=1 a17=0 a18=1 a19=0 a20=0
+
+=== 059_uf20_uf20-0150.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=0 a6=0 a7=0 a8=1 a9=0 a10=0 a11=0 a12=0 a13=0 a14=1 a15=1 a16=1 a17=0 a18=1 a19=1 a20=0
+
+=== 060_uf20_uf20-0151.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=0 a6=1 a7=1 a8=1 a9=0 a10=1 a11=0 a12=1 a13=1 a14=0 a15=0 a16=1 a17=1 a18=1 a19=0 a20=1
+
+=== 061_uf20_uf20-0152.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=0 a5=1 a6=1 a7=1 a8=1 a9=0 a10=0 a11=0 a12=1 a13=0 a14=1 a15=0 a16=1 a17=1 a18=0 a19=0 a20=0
+
+=== 062_uf20_uf20-0153.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=0 a6=1 a7=1 a8=1 a9=1 a10=1 a11=0 a12=0 a13=0 a14=0 a15=1 a16=0 a17=1 a18=1 a19=0 a20=0
+
+=== 063_uf20_uf20-0154.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=0 a5=1 a6=1 a7=1 a8=1 a9=1 a10=1 a11=0 a12=1 a13=1 a14=1 a15=0 a16=0 a17=1 a18=1 a19=0 a20=0
+
+=== 064_uf20_uf20-0155.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=0 a6=1 a7=0 a8=1 a9=1 a10=1 a11=1 a12=0 a13=0 a14=1 a15=1 a16=1 a17=0 a18=1 a19=0 a20=1
+
+=== 065_uf20_uf20-0156.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=0 a6=0 a7=0 a8=1 a9=1 a10=0 a11=0 a12=1 a13=1 a14=0 a15=0 a16=1 a17=0 a18=0 a19=0 a20=1
+
+=== 066_uf20_uf20-0157.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=0 a6=0 a7=0 a8=0 a9=1 a10=1 a11=0 a12=1 a13=0 a14=1 a15=0 a16=1 a17=0 a18=0 a19=0 a20=0
+
+=== 067_uf20_uf20-0158.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=0 a6=1 a7=0 a8=1 a9=0 a10=0 a11=0 a12=1 a13=1 a14=0 a15=0 a16=1 a17=0 a18=1 a19=0 a20=0
+
+=== 068_uf20_uf20-0159.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=1 a5=1 a6=0 a7=1 a8=0 a9=1 a10=1 a11=0 a12=0 a13=1 a14=1 a15=0 a16=1 a17=1 a18=0 a19=0 a20=1
+
+=== 069_uf20_uf20-016.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=0 a6=0 a7=1 a8=1 a9=1 a10=1 a11=1 a12=1 a13=0 a14=1 a15=1 a16=0 a17=0 a18=1 a19=0 a20=0
+
+=== 070_uf20_uf20-0160.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=1 a6=1 a7=1 a8=1 a9=0 a10=0 a11=1 a12=0 a13=1 a14=0 a15=0 a16=1 a17=1 a18=1 a19=0 a20=1
+
+=== 071_uf20_uf20-0161.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=1 a6=1 a7=1 a8=1 a9=0 a10=1 a11=0 a12=1 a13=1 a14=0 a15=1 a16=1 a17=0 a18=1 a19=0 a20=0
+
+=== 072_uf20_uf20-0162.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=0 a5=1 a6=1 a7=1 a8=0 a9=1 a10=1 a11=0 a12=1 a13=0 a14=1 a15=1 a16=1 a17=1 a18=0 a19=1 a20=0
+
+=== 073_uf20_uf20-0163.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=0 a6=1 a7=0 a8=0 a9=1 a10=0 a11=0 a12=1 a13=1 a14=1 a15=1 a16=0 a17=1 a18=1 a19=1 a20=1
+
+=== 074_uf20_uf20-0164.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=0 a5=0 a6=0 a7=1 a8=0 a9=1 a10=0 a11=1 a12=1 a13=1 a14=0 a15=0 a16=0 a17=0 a18=1 a19=0 a20=0
+
+=== 075_uf20_uf20-0165.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=0 a7=0 a8=1 a9=1 a10=1 a11=0 a12=0 a13=1 a14=1 a15=0 a16=0 a17=1 a18=1 a19=1 a20=1
+
+=== 076_uf20_uf20-0166.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=0 a6=1 a7=1 a8=0 a9=0 a10=1 a11=0 a12=1 a13=0 a14=0 a15=0 a16=1 a17=1 a18=1 a19=1 a20=1
+
+=== 077_uf20_uf20-0167.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=1 a4=0 a5=0 a6=0 a7=0 a8=1 a9=1 a10=1 a11=1 a12=1 a13=1 a14=1 a15=1 a16=0 a17=0 a18=0 a19=0 a20=0
+
+=== 078_uf20_uf20-0168.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=0 a5=1 a6=1 a7=1 a8=0 a9=0 a10=0 a11=1 a12=0 a13=0 a14=1 a15=1 a16=1 a17=1 a18=0 a19=0 a20=0
+
+=== 079_uf20_uf20-0169.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=1 a4=1 a5=1 a6=1 a7=0 a8=1 a9=1 a10=1 a11=1 a12=0 a13=1 a14=0 a15=0 a16=1 a17=1 a18=1 a19=0 a20=0
+
+=== 080_uf20_uf20-017.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=0 a6=1 a7=1 a8=1 a9=1 a10=1 a11=0 a12=1 a13=1 a14=0 a15=1 a16=0 a17=1 a18=0 a19=1 a20=1
+
+=== 081_uf20_uf20-0170.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=1 a6=0 a7=1 a8=1 a9=1 a10=0 a11=1 a12=1 a13=1 a14=1 a15=0 a16=1 a17=1 a18=0 a19=1 a20=0
+
+=== 082_uf20_uf20-0171.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=0 a5=1 a6=1 a7=1 a8=0 a9=1 a10=0 a11=1 a12=1 a13=1 a14=0 a15=0 a16=1 a17=0 a18=1 a19=0 a20=1
+
+=== 083_uf20_uf20-0172.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=0 a5=0 a6=0 a7=0 a8=0 a9=1 a10=0 a11=1 a12=1 a13=0 a14=0 a15=1 a16=1 a17=0 a18=1 a19=1 a20=1
+
+=== 084_uf20_uf20-0173.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=1 a5=0 a6=1 a7=1 a8=1 a9=0 a10=0 a11=0 a12=0 a13=1 a14=1 a15=1 a16=0 a17=0 a18=1 a19=0 a20=1
+
+=== 085_uf20_uf20-0174.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=1 a6=1 a7=0 a8=1 a9=0 a10=1 a11=0 a12=1 a13=1 a14=0 a15=0 a16=0 a17=1 a18=1 a19=1 a20=1
+
+=== 086_uf20_uf20-0175.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=0 a5=0 a6=1 a7=0 a8=1 a9=1 a10=1 a11=0 a12=1 a13=1 a14=1 a15=0 a16=1 a17=0 a18=1 a19=0 a20=0
+
+=== 087_uf20_uf20-0176.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=1 a5=0 a6=1 a7=0 a8=0 a9=0 a10=0 a11=0 a12=1 a13=0 a14=0 a15=0 a16=0 a17=1 a18=1 a19=0 a20=1
+
+=== 088_uf20_uf20-0177.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=1 a5=0 a6=1 a7=1 a8=0 a9=1 a10=0 a11=1 a12=0 a13=0 a14=1 a15=0 a16=1 a17=1 a18=1 a19=1 a20=1
+
+=== 089_uf20_uf20-0178.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=0 a5=1 a6=0 a7=0 a8=1 a9=1 a10=0 a11=1 a12=1 a13=0 a14=0 a15=1 a16=0 a17=0 a18=0 a19=1 a20=1
+
+=== 090_uf20_uf20-0179.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=1 a5=1 a6=1 a7=1 a8=1 a9=1 a10=1 a11=0 a12=1 a13=0 a14=0 a15=1 a16=0 a17=1 a18=1 a19=0 a20=1
+
+=== 091_uf20_uf20-018.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=0 a5=1 a6=0 a7=0 a8=1 a9=1 a10=0 a11=0 a12=1 a13=1 a14=1 a15=1 a16=1 a17=0 a18=1 a19=1 a20=1
+
+=== 092_uf20_uf20-0180.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=0 a6=0 a7=1 a8=1 a9=1 a10=1 a11=1 a12=1 a13=0 a14=0 a15=1 a16=0 a17=0 a18=0 a19=0 a20=1
+
+=== 093_uf20_uf20-0181.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=0 a6=0 a7=1 a8=1 a9=1 a10=0 a11=0 a12=1 a13=1 a14=1 a15=1 a16=1 a17=0 a18=0 a19=1 a20=0
+
+=== 094_uf20_uf20-0182.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=1 a6=1 a7=0 a8=0 a9=1 a10=0 a11=1 a12=0 a13=0 a14=1 a15=1 a16=0 a17=0 a18=0 a19=1 a20=0
+
+=== 095_uf20_uf20-0183.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=0 a6=1 a7=0 a8=1 a9=0 a10=0 a11=0 a12=0 a13=0 a14=1 a15=0 a16=1 a17=0 a18=1 a19=1 a20=1
+
+=== 096_uf20_uf20-0184.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=1 a6=0 a7=1 a8=0 a9=1 a10=1 a11=1 a12=0 a13=0 a14=1 a15=1 a16=1 a17=0 a18=0 a19=0 a20=0
+
+=== 097_uf20_uf20-0185.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=1 a5=1 a6=1 a7=1 a8=1 a9=0 a10=0 a11=1 a12=0 a13=0 a14=1 a15=1 a16=1 a17=1 a18=0 a19=1 a20=0
+
+=== 098_uf20_uf20-0186.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=0 a5=1 a6=1 a7=1 a8=1 a9=1 a10=1 a11=0 a12=1 a13=0 a14=1 a15=1 a16=1 a17=1 a18=1 a19=0 a20=0
+
+=== 099_uf20_uf20-0187.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=0 a5=0 a6=1 a7=0 a8=0 a9=0 a10=0 a11=1 a12=0 a13=0 a14=1 a15=1 a16=0 a17=1 a18=1 a19=1 a20=1
+
+=== 100_uf20_uf20-0188.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=0 a5=1 a6=0 a7=0 a8=1 a9=1 a10=0 a11=0 a12=0 a13=1 a14=1 a15=1 a16=0 a17=0 a18=0 a19=0 a20=0
+
+=== 101_uf20_uf20-0189.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=0 a6=0 a7=1 a8=0 a9=1 a10=0 a11=1 a12=0 a13=1 a14=0 a15=1 a16=0 a17=1 a18=1 a19=1 a20=1
+
+=== 102_uf20_uf20-019.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=1 a4=1 a5=1 a6=0 a7=0 a8=1 a9=1 a10=0 a11=1 a12=1 a13=1 a14=1 a15=0 a16=0 a17=0 a18=1 a19=1 a20=0
+
+=== 103_uf20_uf20-0190.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=1 a6=1 a7=0 a8=1 a9=0 a10=1 a11=0 a12=1 a13=1 a14=1 a15=1 a16=1 a17=1 a18=0 a19=1 a20=0
+
+=== 104_uf20_uf20-0191.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=0 a5=0 a6=0 a7=1 a8=0 a9=1 a10=1 a11=0 a12=0 a13=0 a14=1 a15=1 a16=1 a17=1 a18=0 a19=1 a20=1
+
+=== 105_uf20_uf20-0192.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=0 a5=1 a6=0 a7=0 a8=1 a9=0 a10=0 a11=0 a12=0 a13=0 a14=0 a15=1 a16=1 a17=1 a18=1 a19=0 a20=1
+
+=== 106_uf20_uf20-0193.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=1 a5=0 a6=0 a7=0 a8=1 a9=0 a10=0 a11=1 a12=1 a13=0 a14=1 a15=1 a16=1 a17=1 a18=1 a19=0 a20=1
+
+=== 107_uf20_uf20-0194.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=0 a5=0 a6=1 a7=0 a8=0 a9=1 a10=0 a11=0 a12=0 a13=1 a14=0 a15=1 a16=1 a17=0 a18=1 a19=1 a20=1
+
+=== 108_uf20_uf20-0195.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=0 a7=1 a8=0 a9=1 a10=1 a11=1 a12=1 a13=0 a14=0 a15=1 a16=0 a17=0 a18=1 a19=0 a20=1
+
+=== 109_uf20_uf20-0196.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=0 a6=0 a7=0 a8=0 a9=1 a10=0 a11=0 a12=1 a13=1 a14=1 a15=1 a16=1 a17=0 a18=0 a19=1 a20=1
+
+=== 110_uf20_uf20-0197.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=0 a5=1 a6=0 a7=1 a8=1 a9=0 a10=1 a11=0 a12=0 a13=1 a14=1 a15=1 a16=0 a17=1 a18=0 a19=1 a20=1
+
+=== 111_uf20_uf20-0198.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=1 a5=1 a6=0 a7=1 a8=1 a9=0 a10=1 a11=0 a12=1 a13=1 a14=0 a15=0 a16=1 a17=1 a18=0 a19=1 a20=0
+
+=== 112_uf20_uf20-0199.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=0 a5=0 a6=1 a7=1 a8=1 a9=1 a10=1 a11=1 a12=0 a13=0 a14=1 a15=1 a16=1 a17=1 a18=0 a19=1 a20=1
+
+=== 113_uf20_uf20-02.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=0 a5=1 a6=1 a7=1 a8=1 a9=1 a10=0 a11=0 a12=1 a13=0 a14=1 a15=1 a16=1 a17=0 a18=0 a19=1 a20=0
+
+=== 114_uf20_uf20-020.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=0 a6=1 a7=0 a8=0 a9=0 a10=0 a11=1 a12=0 a13=0 a14=0 a15=1 a16=1 a17=1 a18=1 a19=0 a20=1
+
+=== 115_uf20_uf20-0200.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=0 a5=1 a6=0 a7=1 a8=0 a9=1 a10=0 a11=0 a12=0 a13=1 a14=0 a15=1 a16=1 a17=1 a18=1 a19=0 a20=1
+
+=== 116_uf20_uf20-0201.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=1 a4=1 a5=1 a6=0 a7=1 a8=0 a9=1 a10=1 a11=1 a12=0 a13=1 a14=0 a15=0 a16=0 a17=1 a18=1 a19=0 a20=0
+
+=== 117_uf20_uf20-0202.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=1 a4=1 a5=0 a6=0 a7=0 a8=1 a9=1 a10=0 a11=1 a12=1 a13=0 a14=1 a15=0 a16=0 a17=1 a18=0 a19=1 a20=1
+
+=== 118_uf20_uf20-0203.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=0 a5=0 a6=1 a7=0 a8=1 a9=1 a10=0 a11=1 a12=1 a13=0 a14=0 a15=1 a16=0 a17=1 a18=0 a19=1 a20=0
+
+=== 119_uf20_uf20-0204.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=1 a6=1 a7=1 a8=1 a9=1 a10=1 a11=0 a12=0 a13=1 a14=0 a15=0 a16=0 a17=0 a18=1 a19=1 a20=0
+
+=== 120_uf20_uf20-0205.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=0 a5=1 a6=0 a7=1 a8=1 a9=1 a10=0 a11=1 a12=1 a13=1 a14=0 a15=0 a16=1 a17=1 a18=0 a19=0 a20=0
+
+=== 121_uf20_uf20-0206.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=1 a7=1 a8=0 a9=0 a10=1 a11=1 a12=1 a13=1 a14=1 a15=1 a16=0 a17=1 a18=1 a19=0 a20=0
+
+=== 122_uf20_uf20-0207.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=0 a5=0 a6=0 a7=1 a8=1 a9=1 a10=1 a11=0 a12=1 a13=1 a14=1 a15=0 a16=0 a17=1 a18=0 a19=1 a20=0
+
+=== 123_uf20_uf20-0208.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=1 a6=1 a7=0 a8=1 a9=1 a10=0 a11=1 a12=1 a13=0 a14=0 a15=0 a16=1 a17=1 a18=1 a19=0 a20=1
+
+=== 124_uf20_uf20-0209.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=0 a6=0 a7=1 a8=0 a9=1 a10=0 a11=1 a12=1 a13=1 a14=1 a15=0 a16=0 a17=0 a18=1 a19=1 a20=0
+
+=== 125_uf20_uf20-021.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=0 a6=1 a7=0 a8=1 a9=0 a10=0 a11=1 a12=1 a13=1 a14=1 a15=1 a16=0 a17=0 a18=1 a19=0 a20=0
+
+=== 126_uf20_uf20-0210.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=0 a5=0 a6=1 a7=1 a8=0 a9=0 a10=0 a11=0 a12=1 a13=1 a14=0 a15=0 a16=1 a17=1 a18=0 a19=0 a20=0
+
+=== 127_uf20_uf20-0211.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=0 a6=0 a7=1 a8=1 a9=0 a10=0 a11=1 a12=1 a13=1 a14=0 a15=1 a16=1 a17=1 a18=0 a19=1 a20=1
+
+=== 128_uf20_uf20-0212.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=0 a6=1 a7=0 a8=1 a9=0 a10=1 a11=0 a12=0 a13=1 a14=1 a15=0 a16=0 a17=1 a18=1 a19=0 a20=0
+
+=== 129_uf20_uf20-0213.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=1 a6=1 a7=0 a8=0 a9=1 a10=0 a11=1 a12=0 a13=0 a14=0 a15=1 a16=0 a17=1 a18=1 a19=0 a20=0
+
+=== 130_uf20_uf20-0214.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=1 a6=1 a7=0 a8=0 a9=1 a10=1 a11=1 a12=0 a13=1 a14=1 a15=1 a16=0 a17=1 a18=1 a19=0 a20=1
+
+=== 131_uf20_uf20-0215.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=1 a7=1 a8=0 a9=0 a10=1 a11=1 a12=1 a13=1 a14=0 a15=1 a16=1 a17=0 a18=1 a19=1 a20=1
+
+=== 132_uf20_uf20-0216.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=0 a6=0 a7=1 a8=1 a9=1 a10=1 a11=0 a12=1 a13=1 a14=1 a15=0 a16=0 a17=1 a18=1 a19=1 a20=0
+
+=== 133_uf20_uf20-0217.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=0 a5=1 a6=1 a7=1 a8=1 a9=1 a10=0 a11=1 a12=0 a13=0 a14=1 a15=1 a16=0 a17=0 a18=1 a19=1 a20=1
+
+=== 134_uf20_uf20-0218.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=1 a5=1 a6=1 a7=1 a8=0 a9=1 a10=1 a11=0 a12=1 a13=1 a14=1 a15=0 a16=0 a17=1 a18=0 a19=0 a20=0
+
+=== 135_uf20_uf20-0219.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=0 a6=1 a7=0 a8=0 a9=0 a10=1 a11=0 a12=0 a13=0 a14=1 a15=0 a16=0 a17=1 a18=0 a19=0 a20=0
+
+=== 136_uf20_uf20-022.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=0 a5=0 a6=0 a7=0 a8=0 a9=1 a10=0 a11=1 a12=1 a13=1 a14=0 a15=0 a16=1 a17=0 a18=0 a19=0 a20=0
+
+=== 137_uf20_uf20-0220.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=0 a6=1 a7=1 a8=1 a9=0 a10=1 a11=0 a12=1 a13=1 a14=1 a15=1 a16=0 a17=1 a18=0 a19=0 a20=0
+
+=== 138_uf20_uf20-0221.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=0 a6=0 a7=1 a8=1 a9=1 a10=0 a11=1 a12=1 a13=1 a14=1 a15=1 a16=1 a17=0 a18=1 a19=1 a20=1
+
+=== 139_uf20_uf20-0222.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=1 a5=1 a6=1 a7=0 a8=0 a9=1 a10=0 a11=1 a12=1 a13=1 a14=1 a15=1 a16=1 a17=0 a18=1 a19=0 a20=1
+
+=== 140_uf20_uf20-0223.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=0 a5=1 a6=1 a7=1 a8=1 a9=1 a10=1 a11=0 a12=0 a13=0 a14=0 a15=0 a16=1 a17=0 a18=1 a19=0 a20=1
+
+=== 141_uf20_uf20-0224.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=0 a5=1 a6=1 a7=1 a8=0 a9=0 a10=0 a11=0 a12=1 a13=0 a14=0 a15=1 a16=0 a17=0 a18=0 a19=1 a20=1
+
+=== 142_uf20_uf20-0225.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=1 a5=0 a6=0 a7=1 a8=0 a9=0 a10=0 a11=0 a12=0 a13=0 a14=1 a15=0 a16=0 a17=0 a18=0 a19=1 a20=0
+
+=== 143_uf20_uf20-0226.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=0 a7=0 a8=1 a9=1 a10=0 a11=0 a12=0 a13=0 a14=0 a15=1 a16=1 a17=1 a18=0 a19=0 a20=0
+
+=== 144_uf20_uf20-0227.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=1 a7=0 a8=1 a9=1 a10=0 a11=0 a12=0 a13=1 a14=1 a15=0 a16=0 a17=0 a18=0 a19=0 a20=1
+
+=== 145_uf20_uf20-0228.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=1 a5=1 a6=1 a7=0 a8=1 a9=0 a10=1 a11=1 a12=0 a13=0 a14=0 a15=1 a16=1 a17=1 a18=1 a19=1 a20=0
+
+=== 146_uf20_uf20-0229.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=1 a6=1 a7=1 a8=0 a9=1 a10=0 a11=0 a12=1 a13=1 a14=1 a15=1 a16=0 a17=0 a18=0 a19=1 a20=1
+
+=== 147_uf20_uf20-023.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=0 a6=0 a7=1 a8=1 a9=1 a10=1 a11=0 a12=0 a13=0 a14=0 a15=0 a16=0 a17=1 a18=0 a19=0 a20=0
+
+=== 148_uf20_uf20-0230.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=0 a6=1 a7=1 a8=1 a9=1 a10=0 a11=1 a12=1 a13=1 a14=0 a15=0 a16=1 a17=0 a18=1 a19=0 a20=1
+
+=== 149_uf20_uf20-0231.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=1 a5=0 a6=1 a7=0 a8=1 a9=1 a10=0 a11=1 a12=1 a13=0 a14=1 a15=0 a16=1 a17=1 a18=0 a19=1 a20=1
+
+=== 150_uf20_uf20-0232.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=1 a5=1 a6=0 a7=1 a8=1 a9=0 a10=1 a11=1 a12=0 a13=1 a14=0 a15=1 a16=1 a17=0 a18=1 a19=1 a20=0
+
+=== 151_uf50_uf50-01.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=1 a5=1 a6=1 a7=1 a8=1 a9=1 a10=1 a11=0 a12=1 a13=0 a14=1 a15=1 a16=0 a17=0 a18=0 a19=1 a20=1 a21=0 a22=0 a23=1 a24=0 a25=0 a26=0 a27=1 a28=0 a29=0 a30=0 a31=0 a32=1 a33=0 a34=0 a35=1 a36=1 a37=1 a38=1 a39=1 a40=0 a41=0 a42=1 a43=0 a44=0 a45=0 a46=0 a47=1 a48=1 a49=1 a50=0
+
+=== 152_uf50_uf50-010.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=0 a5=1 a6=1 a7=1 a8=1 a9=1 a10=0 a11=1 a12=1 a13=1 a14=0 a15=1 a16=1 a17=0 a18=1 a19=1 a20=1 a21=0 a22=0 a23=1 a24=0 a25=1 a26=1 a27=1 a28=0 a29=0 a30=1 a31=1 a32=0 a33=1 a34=0 a35=1 a36=0 a37=0 a38=0 a39=1 a40=1 a41=0 a42=1 a43=0 a44=0 a45=0 a46=1 a47=0 a48=1 a49=1 a50=1
+
+=== 153_uf50_uf50-0100.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=1 a6=0 a7=0 a8=0 a9=0 a10=0 a11=1 a12=0 a13=0 a14=1 a15=0 a16=1 a17=1 a18=1 a19=1 a20=1 a21=1 a22=0 a23=1 a24=0 a25=0 a26=1 a27=0 a28=1 a29=0 a30=1 a31=0 a32=1 a33=1 a34=1 a35=0 a36=1 a37=0 a38=0 a39=0 a40=1 a41=1 a42=0 a43=0 a44=1 a45=0 a46=1 a47=1 a48=0 a49=1 a50=1
+
+=== 154_uf50_uf50-01000.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=0 a7=1 a8=1 a9=1 a10=0 a11=1 a12=0 a13=1 a14=1 a15=0 a16=1 a17=0 a18=0 a19=0 a20=0 a21=0 a22=1 a23=1 a24=0 a25=0 a26=1 a27=1 a28=1 a29=0 a30=1 a31=1 a32=1 a33=1 a34=1 a35=0 a36=0 a37=1 a38=1 a39=0 a40=1 a41=1 a42=1 a43=0 a44=0 a45=1 a46=0 a47=1 a48=0 a49=1 a50=1
+
+=== 155_uf50_uf50-0101.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=0 a6=1 a7=1 a8=1 a9=1 a10=1 a11=1 a12=1 a13=0 a14=0 a15=1 a16=1 a17=1 a18=0 a19=1 a20=1 a21=1 a22=0 a23=1 a24=1 a25=1 a26=1 a27=1 a28=1 a29=0 a30=0 a31=0 a32=1 a33=1 a34=0 a35=0 a36=1 a37=0 a38=0 a39=0 a40=1 a41=0 a42=1 a43=0 a44=0 a45=0 a46=1 a47=1 a48=1 a49=0 a50=1
+
+=== 156_uf50_uf50-0102.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=0 a6=1 a7=1 a8=0 a9=0 a10=1 a11=1 a12=1 a13=0 a14=0 a15=1 a16=0 a17=1 a18=0 a19=1 a20=0 a21=1 a22=0 a23=0 a24=0 a25=1 a26=1 a27=0 a28=0 a29=1 a30=0 a31=1 a32=0 a33=0 a34=1 a35=1 a36=1 a37=0 a38=1 a39=0 a40=1 a41=0 a42=1 a43=1 a44=0 a45=1 a46=1 a47=1 a48=0 a49=0 a50=1
+
+=== 157_uf50_uf50-0103.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=0 a6=0 a7=1 a8=0 a9=1 a10=0 a11=1 a12=1 a13=1 a14=1 a15=0 a16=1 a17=1 a18=0 a19=1 a20=1 a21=0 a22=1 a23=1 a24=0 a25=0 a26=0 a27=0 a28=0 a29=0 a30=0 a31=1 a32=0 a33=1 a34=0 a35=1 a36=0 a37=0 a38=1 a39=0 a40=0 a41=1 a42=1 a43=0 a44=1 a45=0 a46=0 a47=0 a48=1 a49=1 a50=0
+
+=== 158_uf50_uf50-0104.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=1 a5=0 a6=1 a7=0 a8=1 a9=1 a10=0 a11=0 a12=1 a13=0 a14=0 a15=1 a16=0 a17=1 a18=1 a19=0 a20=1 a21=1 a22=0 a23=0 a24=0 a25=0 a26=1 a27=1 a28=0 a29=0 a30=1 a31=1 a32=0 a33=1 a34=0 a35=0 a36=0 a37=1 a38=0 a39=0 a40=0 a41=0 a42=0 a43=1 a44=0 a45=0 a46=0 a47=0 a48=0 a49=1 a50=0
+
+=== 159_uf50_uf50-0105.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=0 a5=0 a6=0 a7=0 a8=0 a9=1 a10=1 a11=1 a12=1 a13=1 a14=0 a15=0 a16=1 a17=0 a18=0 a19=1 a20=0 a21=1 a22=0 a23=1 a24=0 a25=1 a26=1 a27=0 a28=1 a29=0 a30=0 a31=1 a32=1 a33=1 a34=1 a35=1 a36=1 a37=0 a38=0 a39=0 a40=1 a41=1 a42=0 a43=0 a44=0 a45=1 a46=1 a47=1 a48=0 a49=0 a50=1
+
+=== 160_uf50_uf50-0106.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=1 a5=1 a6=1 a7=0 a8=1 a9=0 a10=0 a11=1 a12=0 a13=0 a14=0 a15=1 a16=1 a17=0 a18=1 a19=1 a20=1 a21=1 a22=1 a23=1 a24=0 a25=0 a26=0 a27=0 a28=0 a29=0 a30=0 a31=0 a32=1 a33=0 a34=0 a35=1 a36=0 a37=0 a38=0 a39=1 a40=1 a41=1 a42=0 a43=1 a44=1 a45=0 a46=1 a47=0 a48=1 a49=1 a50=0
+
+=== 161_uf50_uf50-0107.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=0 a6=0 a7=1 a8=0 a9=1 a10=1 a11=1 a12=0 a13=1 a14=0 a15=1 a16=1 a17=0 a18=1 a19=0 a20=0 a21=1 a22=1 a23=0 a24=0 a25=1 a26=0 a27=1 a28=0 a29=0 a30=1 a31=0 a32=0 a33=1 a34=1 a35=1 a36=0 a37=1 a38=0 a39=0 a40=0 a41=0 a42=1 a43=1 a44=0 a45=0 a46=0 a47=1 a48=1 a49=1 a50=1
+
+=== 162_uf50_uf50-0108.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=0 a6=1 a7=1 a8=1 a9=0 a10=0 a11=0 a12=1 a13=0 a14=1 a15=1 a16=1 a17=0 a18=1 a19=0 a20=0 a21=0 a22=0 a23=1 a24=0 a25=0 a26=1 a27=1 a28=0 a29=0 a30=1 a31=1 a32=0 a33=0 a34=1 a35=0 a36=0 a37=1 a38=0 a39=1 a40=1 a41=1 a42=1 a43=1 a44=1 a45=1 a46=0 a47=0 a48=1 a49=0 a50=1
+
+=== 163_uf50_uf50-0109.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=0 a5=1 a6=0 a7=1 a8=0 a9=0 a10=1 a11=0 a12=1 a13=0 a14=0 a15=0 a16=1 a17=1 a18=1 a19=0 a20=0 a21=0 a22=0 a23=1 a24=1 a25=0 a26=0 a27=0 a28=0 a29=1 a30=0 a31=1 a32=0 a33=0 a34=0 a35=0 a36=0 a37=1 a38=1 a39=1 a40=0 a41=1 a42=1 a43=1 a44=0 a45=1 a46=1 a47=1 a48=1 a49=1 a50=1
+
+=== 164_uf50_uf50-011.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=1 a5=1 a6=1 a7=1 a8=0 a9=1 a10=1 a11=1 a12=0 a13=1 a14=1 a15=1 a16=1 a17=1 a18=1 a19=1 a20=0 a21=0 a22=1 a23=0 a24=0 a25=0 a26=0 a27=1 a28=0 a29=1 a30=1 a31=1 a32=1 a33=1 a34=0 a35=0 a36=1 a37=0 a38=0 a39=1 a40=0 a41=1 a42=0 a43=0 a44=0 a45=1 a46=0 a47=1 a48=1 a49=1 a50=0
+
+=== 165_uf50_uf50-0110.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=0 a5=1 a6=1 a7=0 a8=0 a9=1 a10=0 a11=1 a12=1 a13=0 a14=0 a15=0 a16=1 a17=0 a18=0 a19=1 a20=1 a21=1 a22=0 a23=1 a24=0 a25=0 a26=0 a27=0 a28=0 a29=1 a30=1 a31=1 a32=1 a33=0 a34=1 a35=1 a36=1 a37=1 a38=1 a39=0 a40=0 a41=1 a42=1 a43=0 a44=1 a45=1 a46=0 a47=1 a48=1 a49=1 a50=1
+
+=== 166_uf50_uf50-0111.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=0 a6=1 a7=0 a8=1 a9=1 a10=0 a11=1 a12=0 a13=1 a14=1 a15=1 a16=0 a17=1 a18=0 a19=1 a20=0 a21=0 a22=1 a23=0 a24=0 a25=0 a26=0 a27=0 a28=1 a29=1 a30=1 a31=1 a32=0 a33=0 a34=1 a35=1 a36=1 a37=1 a38=0 a39=1 a40=1 a41=0 a42=1 a43=1 a44=1 a45=1 a46=0 a47=1 a48=1 a49=0 a50=1
+
+=== 167_uf50_uf50-0112.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=0 a5=1 a6=0 a7=0 a8=1 a9=1 a10=0 a11=1 a12=1 a13=1 a14=1 a15=1 a16=0 a17=0 a18=1 a19=0 a20=0 a21=1 a22=1 a23=0 a24=1 a25=0 a26=0 a27=1 a28=1 a29=0 a30=0 a31=0 a32=0 a33=1 a34=0 a35=0 a36=1 a37=0 a38=0 a39=0 a40=0 a41=1 a42=0 a43=0 a44=1 a45=0 a46=0 a47=1 a48=0 a49=0 a50=0
+
+=== 168_uf50_uf50-0113.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=0 a5=1 a6=0 a7=0 a8=0 a9=0 a10=1 a11=0 a12=0 a13=1 a14=1 a15=0 a16=0 a17=0 a18=0 a19=0 a20=1 a21=1 a22=1 a23=1 a24=1 a25=0 a26=1 a27=1 a28=1 a29=0 a30=1 a31=1 a32=1 a33=1 a34=1 a35=0 a36=1 a37=1 a38=1 a39=1 a40=0 a41=0 a42=0 a43=0 a44=1 a45=1 a46=0 a47=1 a48=0 a49=0 a50=0
+
+=== 169_uf50_uf50-0114.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=1 a4=1 a5=1 a6=1 a7=0 a8=0 a9=1 a10=0 a11=1 a12=1 a13=1 a14=0 a15=0 a16=1 a17=0 a18=1 a19=1 a20=1 a21=1 a22=0 a23=1 a24=1 a25=0 a26=0 a27=0 a28=1 a29=1 a30=1 a31=0 a32=1 a33=1 a34=1 a35=0 a36=1 a37=0 a38=1 a39=1 a40=1 a41=1 a42=1 a43=1 a44=1 a45=1 a46=0 a47=0 a48=1 a49=1 a50=1
+
+=== 170_uf50_uf50-0115.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=0 a6=1 a7=1 a8=0 a9=1 a10=1 a11=0 a12=0 a13=0 a14=0 a15=1 a16=1 a17=0 a18=1 a19=0 a20=1 a21=0 a22=1 a23=1 a24=0 a25=0 a26=1 a27=1 a28=0 a29=1 a30=1 a31=0 a32=0 a33=0 a34=1 a35=0 a36=1 a37=1 a38=1 a39=1 a40=0 a41=1 a42=1 a43=1 a44=1 a45=1 a46=0 a47=0 a48=1 a49=0 a50=0
+
+=== 171_uf50_uf50-0116.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=0 a6=0 a7=1 a8=1 a9=0 a10=1 a11=1 a12=1 a13=1 a14=1 a15=0 a16=1 a17=1 a18=0 a19=0 a20=1 a21=0 a22=1 a23=1 a24=1 a25=0 a26=1 a27=1 a28=1 a29=0 a30=0 a31=1 a32=1 a33=1 a34=1 a35=1 a36=1 a37=1 a38=0 a39=0 a40=0 a41=0 a42=0 a43=1 a44=1 a45=1 a46=1 a47=1 a48=0 a49=1 a50=0
+
+=== 172_uf50_uf50-0117.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=1 a7=1 a8=1 a9=1 a10=0 a11=1 a12=0 a13=0 a14=1 a15=0 a16=1 a17=0 a18=0 a19=0 a20=0 a21=0 a22=1 a23=1 a24=1 a25=1 a26=1 a27=1 a28=1 a29=1 a30=1 a31=1 a32=1 a33=1 a34=1 a35=0 a36=0 a37=0 a38=1 a39=0 a40=1 a41=1 a42=1 a43=1 a44=1 a45=1 a46=0 a47=0 a48=1 a49=1 a50=1
+
+=== 173_uf50_uf50-0118.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=0 a5=0 a6=1 a7=0 a8=1 a9=1 a10=0 a11=1 a12=0 a13=1 a14=1 a15=1 a16=0 a17=0 a18=0 a19=1 a20=1 a21=0 a22=0 a23=1 a24=0 a25=1 a26=1 a27=1 a28=1 a29=1 a30=0 a31=1 a32=1 a33=0 a34=1 a35=0 a36=1 a37=1 a38=1 a39=0 a40=1 a41=1 a42=0 a43=0 a44=1 a45=1 a46=1 a47=0 a48=0 a49=1 a50=1
+
+=== 174_uf50_uf50-0119.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=0 a5=0 a6=0 a7=0 a8=0 a9=1 a10=1 a11=0 a12=0 a13=0 a14=0 a15=0 a16=1 a17=1 a18=0 a19=1 a20=0 a21=1 a22=0 a23=1 a24=1 a25=0 a26=1 a27=1 a28=1 a29=1 a30=0 a31=0 a32=0 a33=1 a34=0 a35=1 a36=1 a37=1 a38=0 a39=1 a40=0 a41=1 a42=1 a43=1 a44=0 a45=0 a46=1 a47=0 a48=0 a49=1 a50=1
+
+=== 175_uf50_uf50-012.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=1 a6=1 a7=0 a8=0 a9=1 a10=0 a11=0 a12=0 a13=1 a14=0 a15=1 a16=1 a17=1 a18=0 a19=0 a20=1 a21=0 a22=1 a23=0 a24=1 a25=0 a26=1 a27=1 a28=0 a29=1 a30=0 a31=0 a32=1 a33=1 a34=1 a35=1 a36=0 a37=1 a38=1 a39=0 a40=1 a41=0 a42=1 a43=0 a44=0 a45=1 a46=1 a47=0 a48=1 a49=1 a50=0
+
+=== 176_uf50_uf50-0120.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=0 a6=0 a7=0 a8=1 a9=1 a10=1 a11=1 a12=1 a13=0 a14=1 a15=0 a16=1 a17=1 a18=1 a19=0 a20=1 a21=1 a22=1 a23=1 a24=0 a25=1 a26=1 a27=1 a28=1 a29=0 a30=0 a31=0 a32=0 a33=1 a34=1 a35=1 a36=0 a37=0 a38=1 a39=1 a40=1 a41=1 a42=0 a43=0 a44=1 a45=0 a46=1 a47=1 a48=0 a49=1 a50=1
+
+=== 177_uf50_uf50-0121.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=0 a6=0 a7=1 a8=1 a9=1 a10=1 a11=1 a12=1 a13=1 a14=0 a15=1 a16=1 a17=1 a18=0 a19=0 a20=1 a21=0 a22=0 a23=1 a24=0 a25=1 a26=0 a27=1 a28=0 a29=1 a30=1 a31=1 a32=1 a33=0 a34=1 a35=0 a36=0 a37=0 a38=1 a39=0 a40=1 a41=1 a42=0 a43=1 a44=1 a45=0 a46=1 a47=0 a48=0 a49=0 a50=1
+
+=== 178_uf50_uf50-0122.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=1 a4=0 a5=1 a6=1 a7=1 a8=0 a9=0 a10=1 a11=1 a12=0 a13=1 a14=0 a15=1 a16=0 a17=1 a18=0 a19=0 a20=0 a21=0 a22=0 a23=1 a24=0 a25=1 a26=0 a27=0 a28=1 a29=1 a30=1 a31=1 a32=0 a33=0 a34=0 a35=1 a36=1 a37=0 a38=0 a39=1 a40=0 a41=1 a42=0 a43=0 a44=1 a45=1 a46=1 a47=0 a48=1 a49=0 a50=1
+
+=== 179_uf50_uf50-0123.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=0 a6=0 a7=1 a8=1 a9=0 a10=1 a11=0 a12=1 a13=1 a14=0 a15=1 a16=0 a17=0 a18=0 a19=0 a20=1 a21=1 a22=1 a23=0 a24=1 a25=0 a26=1 a27=0 a28=1 a29=1 a30=1 a31=0 a32=0 a33=1 a34=1 a35=0 a36=0 a37=0 a38=0 a39=1 a40=1 a41=1 a42=0 a43=1 a44=0 a45=0 a46=1 a47=1 a48=0 a49=1 a50=0
+
+=== 180_uf50_uf50-0124.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=0 a5=1 a6=0 a7=1 a8=1 a9=1 a10=1 a11=1 a12=1 a13=0 a14=1 a15=1 a16=1 a17=1 a18=0 a19=0 a20=0 a21=1 a22=0 a23=0 a24=1 a25=0 a26=1 a27=1 a28=1 a29=1 a30=1 a31=1 a32=1 a33=1 a34=0 a35=1 a36=0 a37=1 a38=0 a39=1 a40=1 a41=1 a42=1 a43=0 a44=0 a45=0 a46=0 a47=0 a48=1 a49=1 a50=0
+
+=== 181_uf50_uf50-0125.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=1 a5=0 a6=0 a7=1 a8=0 a9=1 a10=1 a11=1 a12=1 a13=1 a14=0 a15=0 a16=1 a17=1 a18=1 a19=0 a20=1 a21=0 a22=0 a23=0 a24=0 a25=1 a26=1 a27=1 a28=0 a29=0 a30=0 a31=1 a32=1 a33=1 a34=1 a35=1 a36=0 a37=1 a38=1 a39=1 a40=0 a41=0 a42=1 a43=0 a44=1 a45=1 a46=0 a47=1 a48=0 a49=0 a50=0
+
+=== 182_uf50_uf50-0126.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=1 a5=0 a6=1 a7=0 a8=0 a9=1 a10=0 a11=1 a12=1 a13=0 a14=1 a15=0 a16=1 a17=1 a18=1 a19=1 a20=1 a21=0 a22=0 a23=1 a24=0 a25=0 a26=0 a27=1 a28=1 a29=0 a30=1 a31=0 a32=1 a33=0 a34=1 a35=1 a36=0 a37=1 a38=1 a39=0 a40=1 a41=0 a42=1 a43=0 a44=0 a45=0 a46=0 a47=1 a48=0 a49=0 a50=1
+
+=== 183_uf50_uf50-0127.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=0 a5=1 a6=1 a7=1 a8=0 a9=1 a10=0 a11=0 a12=0 a13=0 a14=1 a15=1 a16=1 a17=1 a18=0 a19=1 a20=1 a21=1 a22=1 a23=0 a24=0 a25=1 a26=0 a27=1 a28=0 a29=1 a30=1 a31=1 a32=1 a33=0 a34=0 a35=1 a36=1 a37=0 a38=1 a39=1 a40=1 a41=0 a42=0 a43=0 a44=1 a45=1 a46=1 a47=1 a48=0 a49=0 a50=1
+
+=== 184_uf50_uf50-0128.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=0 a6=0 a7=1 a8=0 a9=1 a10=1 a11=1 a12=1 a13=1 a14=0 a15=1 a16=0 a17=1 a18=0 a19=1 a20=0 a21=1 a22=0 a23=0 a24=1 a25=0 a26=1 a27=1 a28=0 a29=0 a30=1 a31=0 a32=1 a33=0 a34=0 a35=1 a36=1 a37=0 a38=0 a39=1 a40=1 a41=1 a42=0 a43=1 a44=1 a45=0 a46=0 a47=1 a48=1 a49=1 a50=0
+
+=== 185_uf50_uf50-0129.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=0 a7=1 a8=1 a9=1 a10=1 a11=1 a12=0 a13=1 a14=0 a15=1 a16=0 a17=0 a18=0 a19=0 a20=0 a21=0 a22=1 a23=0 a24=1 a25=0 a26=1 a27=0 a28=1 a29=1 a30=0 a31=0 a32=0 a33=0 a34=0 a35=0 a36=1 a37=0 a38=0 a39=0 a40=1 a41=1 a42=0 a43=1 a44=1 a45=1 a46=1 a47=0 a48=0 a49=1 a50=0
+
+=== 186_uf50_uf50-013.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=1 a5=1 a6=0 a7=1 a8=0 a9=0 a10=1 a11=1 a12=0 a13=0 a14=0 a15=1 a16=1 a17=1 a18=1 a19=0 a20=0 a21=0 a22=1 a23=1 a24=1 a25=0 a26=1 a27=1 a28=0 a29=0 a30=1 a31=1 a32=1 a33=0 a34=1 a35=1 a36=1 a37=1 a38=0 a39=0 a40=1 a41=0 a42=1 a43=0 a44=0 a45=1 a46=1 a47=1 a48=1 a49=0 a50=1
+
+=== 187_uf50_uf50-0130.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=0 a7=0 a8=0 a9=0 a10=1 a11=0 a12=1 a13=1 a14=1 a15=1 a16=0 a17=0 a18=1 a19=0 a20=1 a21=0 a22=1 a23=1 a24=0 a25=0 a26=1 a27=0 a28=0 a29=0 a30=0 a31=0 a32=0 a33=1 a34=0 a35=0 a36=1 a37=0 a38=1 a39=1 a40=0 a41=0 a42=0 a43=1 a44=0 a45=0 a46=1 a47=0 a48=1 a49=0 a50=0
+
+=== 188_uf50_uf50-0131.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=0 a6=0 a7=1 a8=1 a9=0 a10=0 a11=1 a12=0 a13=1 a14=0 a15=1 a16=0 a17=1 a18=1 a19=1 a20=1 a21=0 a22=0 a23=1 a24=1 a25=1 a26=1 a27=0 a28=0 a29=1 a30=0 a31=1 a32=1 a33=0 a34=0 a35=1 a36=0 a37=0 a38=1 a39=1 a40=0 a41=1 a42=1 a43=0 a44=1 a45=1 a46=0 a47=0 a48=1 a49=1 a50=1
+
+=== 189_uf50_uf50-0132.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=1 a6=1 a7=0 a8=1 a9=1 a10=1 a11=1 a12=1 a13=0 a14=1 a15=1 a16=0 a17=1 a18=0 a19=0 a20=1 a21=1 a22=1 a23=1 a24=1 a25=0 a26=1 a27=0 a28=1 a29=1 a30=0 a31=1 a32=0 a33=1 a34=0 a35=1 a36=1 a37=0 a38=1 a39=0 a40=1 a41=0 a42=1 a43=0 a44=0 a45=0 a46=1 a47=0 a48=1 a49=1 a50=1
+
+=== 190_uf50_uf50-0133.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=1 a5=1 a6=0 a7=0 a8=0 a9=1 a10=0 a11=1 a12=1 a13=1 a14=0 a15=1 a16=1 a17=1 a18=1 a19=1 a20=0 a21=1 a22=0 a23=0 a24=0 a25=0 a26=1 a27=1 a28=1 a29=0 a30=0 a31=0 a32=1 a33=0 a34=1 a35=1 a36=1 a37=1 a38=1 a39=1 a40=0 a41=0 a42=1 a43=1 a44=0 a45=1 a46=1 a47=1 a48=1 a49=0 a50=0
+
+=== 191_uf50_uf50-0134.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=0 a6=1 a7=0 a8=0 a9=0 a10=1 a11=1 a12=1 a13=0 a14=1 a15=1 a16=1 a17=1 a18=0 a19=1 a20=0 a21=0 a22=1 a23=0 a24=1 a25=1 a26=1 a27=0 a28=1 a29=1 a30=1 a31=1 a32=0 a33=1 a34=0 a35=0 a36=0 a37=0 a38=0 a39=1 a40=0 a41=0 a42=1 a43=0 a44=0 a45=0 a46=0 a47=0 a48=1 a49=1 a50=0
+
+=== 192_uf50_uf50-0135.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=0 a6=0 a7=1 a8=1 a9=1 a10=1 a11=1 a12=0 a13=1 a14=0 a15=1 a16=0 a17=0 a18=0 a19=1 a20=1 a21=1 a22=1 a23=1 a24=1 a25=1 a26=0 a27=0 a28=1 a29=1 a30=0 a31=1 a32=0 a33=1 a34=1 a35=0 a36=0 a37=1 a38=1 a39=1 a40=1 a41=1 a42=0 a43=0 a44=0 a45=1 a46=0 a47=0 a48=1 a49=1 a50=1
+
+=== 193_uf50_uf50-0136.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=0 a7=1 a8=1 a9=0 a10=1 a11=0 a12=0 a13=0 a14=1 a15=0 a16=1 a17=0 a18=0 a19=1 a20=1 a21=0 a22=1 a23=1 a24=1 a25=0 a26=0 a27=0 a28=0 a29=0 a30=1 a31=1 a32=1 a33=0 a34=1 a35=0 a36=0 a37=0 a38=0 a39=0 a40=0 a41=0 a42=0 a43=0 a44=0 a45=0 a46=1 a47=1 a48=1 a49=0 a50=0
+
+=== 194_uf50_uf50-0137.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=0 a6=0 a7=1 a8=1 a9=1 a10=1 a11=0 a12=1 a13=1 a14=0 a15=0 a16=1 a17=0 a18=0 a19=1 a20=1 a21=1 a22=0 a23=1 a24=0 a25=0 a26=1 a27=0 a28=1 a29=1 a30=1 a31=1 a32=1 a33=0 a34=0 a35=0 a36=1 a37=1 a38=1 a39=0 a40=1 a41=1 a42=1 a43=0 a44=1 a45=0 a46=1 a47=0 a48=0 a49=1 a50=0
+
+=== 195_uf50_uf50-0138.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=0 a5=1 a6=1 a7=1 a8=0 a9=0 a10=0 a11=1 a12=1 a13=1 a14=1 a15=1 a16=1 a17=1 a18=0 a19=1 a20=0 a21=0 a22=1 a23=1 a24=0 a25=1 a26=1 a27=0 a28=0 a29=0 a30=1 a31=1 a32=1 a33=0 a34=0 a35=1 a36=1 a37=1 a38=0 a39=0 a40=1 a41=0 a42=0 a43=1 a44=0 a45=1 a46=1 a47=0 a48=0 a49=0 a50=1
+
+=== 196_uf50_uf50-0139.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=1 a4=0 a5=0 a6=1 a7=0 a8=0 a9=1 a10=1 a11=0 a12=1 a13=0 a14=1 a15=1 a16=0 a17=0 a18=1 a19=0 a20=1 a21=0 a22=1 a23=0 a24=1 a25=0 a26=1 a27=1 a28=1 a29=0 a30=1 a31=1 a32=1 a33=1 a34=1 a35=1 a36=1 a37=1 a38=1 a39=1 a40=0 a41=1 a42=0 a43=1 a44=1 a45=1 a46=1 a47=1 a48=0 a49=1 a50=1
+
+=== 197_uf50_uf50-014.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=1 a5=1 a6=0 a7=1 a8=1 a9=1 a10=0 a11=1 a12=1 a13=0 a14=0 a15=0 a16=1 a17=0 a18=0 a19=1 a20=0 a21=0 a22=0 a23=1 a24=0 a25=1 a26=1 a27=0 a28=0 a29=0 a30=1 a31=1 a32=1 a33=1 a34=0 a35=0 a36=0 a37=1 a38=1 a39=0 a40=1 a41=0 a42=1 a43=0 a44=0 a45=1 a46=0 a47=1 a48=1 a49=0 a50=1
+
+=== 198_uf50_uf50-0140.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=0 a6=1 a7=0 a8=0 a9=1 a10=1 a11=0 a12=1 a13=0 a14=1 a15=1 a16=0 a17=0 a18=0 a19=1 a20=0 a21=0 a22=0 a23=1 a24=0 a25=1 a26=0 a27=0 a28=1 a29=0 a30=0 a31=1 a32=0 a33=0 a34=1 a35=1 a36=0 a37=1 a38=1 a39=0 a40=1 a41=1 a42=1 a43=1 a44=1 a45=0 a46=1 a47=0 a48=1 a49=0 a50=0
+
+=== 199_uf50_uf50-0141.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=1 a5=0 a6=1 a7=1 a8=1 a9=0 a10=0 a11=1 a12=1 a13=0 a14=1 a15=0 a16=0 a17=1 a18=1 a19=0 a20=1 a21=1 a22=1 a23=0 a24=0 a25=1 a26=1 a27=1 a28=1 a29=0 a30=0 a31=1 a32=1 a33=1 a34=0 a35=1 a36=0 a37=0 a38=1 a39=0 a40=0 a41=1 a42=0 a43=0 a44=1 a45=1 a46=1 a47=0 a48=0 a49=0 a50=0
+
+=== 200_uf50_uf50-0142.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=1 a6=1 a7=0 a8=1 a9=0 a10=0 a11=0 a12=1 a13=1 a14=1 a15=1 a16=0 a17=0 a18=0 a19=0 a20=1 a21=1 a22=1 a23=1 a24=1 a25=1 a26=1 a27=1 a28=0 a29=1 a30=1 a31=0 a32=1 a33=0 a34=0 a35=1 a36=0 a37=1 a38=0 a39=1 a40=1 a41=0 a42=1 a43=0 a44=0 a45=0 a46=1 a47=1 a48=0 a49=1 a50=0
+
+=== 201_uf50_uf50-0143.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=0 a5=1 a6=1 a7=1 a8=0 a9=1 a10=0 a11=0 a12=0 a13=1 a14=1 a15=0 a16=0 a17=1 a18=1 a19=1 a20=0 a21=1 a22=1 a23=1 a24=1 a25=1 a26=1 a27=0 a28=1 a29=1 a30=1 a31=0 a32=0 a33=0 a34=1 a35=1 a36=0 a37=1 a38=0 a39=1 a40=0 a41=1 a42=1 a43=1 a44=0 a45=0 a46=1 a47=0 a48=1 a49=1 a50=0
+
+=== 202_uf50_uf50-0144.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=1 a5=0 a6=1 a7=1 a8=1 a9=1 a10=0 a11=1 a12=1 a13=0 a14=0 a15=0 a16=0 a17=1 a18=1 a19=0 a20=0 a21=1 a22=0 a23=0 a24=1 a25=1 a26=0 a27=1 a28=1 a29=0 a30=0 a31=0 a32=0 a33=0 a34=1 a35=1 a36=0 a37=0 a38=0 a39=0 a40=0 a41=0 a42=0 a43=0 a44=0 a45=1 a46=1 a47=0 a48=1 a49=1 a50=1
+
+=== 203_uf50_uf50-0145.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=0 a6=1 a7=1 a8=0 a9=1 a10=1 a11=0 a12=0 a13=1 a14=0 a15=1 a16=1 a17=1 a18=0 a19=0 a20=0 a21=0 a22=1 a23=0 a24=1 a25=1 a26=1 a27=1 a28=0 a29=0 a30=1 a31=1 a32=0 a33=1 a34=0 a35=0 a36=0 a37=0 a38=0 a39=1 a40=1 a41=0 a42=1 a43=1 a44=0 a45=1 a46=1 a47=1 a48=1 a49=0 a50=1
+
+=== 204_uf50_uf50-0146.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=1 a6=1 a7=1 a8=0 a9=1 a10=1 a11=1 a12=0 a13=1 a14=0 a15=0 a16=0 a17=1 a18=1 a19=1 a20=0 a21=0 a22=1 a23=0 a24=1 a25=1 a26=1 a27=1 a28=1 a29=0 a30=0 a31=0 a32=0 a33=0 a34=1 a35=0 a36=0 a37=1 a38=1 a39=1 a40=1 a41=1 a42=1 a43=1 a44=1 a45=1 a46=1 a47=0 a48=1 a49=1 a50=0
+
+=== 205_uf50_uf50-0147.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=0 a5=0 a6=0 a7=1 a8=0 a9=0 a10=1 a11=0 a12=1 a13=1 a14=1 a15=1 a16=0 a17=0 a18=1 a19=1 a20=1 a21=0 a22=1 a23=0 a24=0 a25=1 a26=1 a27=1 a28=0 a29=1 a30=1 a31=0 a32=1 a33=1 a34=1 a35=1 a36=0 a37=1 a38=1 a39=1 a40=1 a41=0 a42=0 a43=0 a44=1 a45=0 a46=1 a47=0 a48=0 a49=0 a50=0
+
+=== 206_uf50_uf50-0148.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=0 a6=1 a7=0 a8=1 a9=1 a10=0 a11=1 a12=1 a13=0 a14=0 a15=1 a16=1 a17=0 a18=0 a19=0 a20=0 a21=1 a22=0 a23=1 a24=1 a25=0 a26=1 a27=1 a28=1 a29=1 a30=0 a31=0 a32=1 a33=1 a34=1 a35=0 a36=1 a37=0 a38=0 a39=1 a40=0 a41=1 a42=1 a43=1 a44=1 a45=1 a46=0 a47=1 a48=0 a49=1 a50=1
+
+=== 207_uf50_uf50-0149.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=1 a6=0 a7=1 a8=1 a9=1 a10=1 a11=0 a12=0 a13=1 a14=1 a15=0 a16=1 a17=0 a18=1 a19=0 a20=1 a21=1 a22=1 a23=0 a24=1 a25=0 a26=0 a27=0 a28=1 a29=1 a30=0 a31=1 a32=1 a33=0 a34=1 a35=0 a36=1 a37=1 a38=1 a39=1 a40=0 a41=1 a42=1 a43=1 a44=1 a45=1 a46=1 a47=1 a48=0 a49=0 a50=1
+
+=== 208_uf50_uf50-015.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=0 a7=0 a8=1 a9=1 a10=0 a11=0 a12=1 a13=1 a14=0 a15=1 a16=1 a17=1 a18=1 a19=0 a20=1 a21=1 a22=1 a23=1 a24=0 a25=1 a26=0 a27=0 a28=1 a29=0 a30=1 a31=1 a32=1 a33=1 a34=0 a35=1 a36=1 a37=1 a38=1 a39=0 a40=0 a41=0 a42=0 a43=1 a44=1 a45=1 a46=0 a47=0 a48=1 a49=1 a50=0
+
+=== 209_uf50_uf50-0150.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=0 a6=1 a7=0 a8=0 a9=0 a10=0 a11=1 a12=1 a13=1 a14=0 a15=1 a16=0 a17=1 a18=0 a19=1 a20=1 a21=1 a22=1 a23=0 a24=0 a25=1 a26=1 a27=0 a28=0 a29=1 a30=0 a31=1 a32=0 a33=1 a34=0 a35=1 a36=0 a37=1 a38=1 a39=1 a40=1 a41=1 a42=1 a43=1 a44=0 a45=1 a46=1 a47=0 a48=1 a49=0 a50=0
+
+=== 210_uf50_uf50-0151.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=1 a5=0 a6=0 a7=0 a8=0 a9=0 a10=0 a11=0 a12=0 a13=1 a14=0 a15=1 a16=1 a17=1 a18=1 a19=1 a20=1 a21=0 a22=1 a23=0 a24=0 a25=1 a26=1 a27=0 a28=1 a29=1 a30=1 a31=1 a32=1 a33=0 a34=1 a35=0 a36=1 a37=1 a38=0 a39=1 a40=0 a41=1 a42=0 a43=0 a44=0 a45=1 a46=1 a47=1 a48=0 a49=1 a50=1
+
+=== 211_uf50_uf50-0152.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=1 a5=0 a6=0 a7=1 a8=1 a9=0 a10=1 a11=1 a12=0 a13=0 a14=1 a15=1 a16=0 a17=1 a18=0 a19=1 a20=0 a21=0 a22=0 a23=1 a24=1 a25=1 a26=1 a27=0 a28=0 a29=1 a30=1 a31=0 a32=1 a33=0 a34=0 a35=1 a36=0 a37=0 a38=1 a39=0 a40=0 a41=1 a42=1 a43=0 a44=1 a45=1 a46=1 a47=0 a48=1 a49=0 a50=0
+
+=== 212_uf50_uf50-0153.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=1 a5=0 a6=0 a7=1 a8=1 a9=1 a10=0 a11=0 a12=0 a13=0 a14=1 a15=1 a16=0 a17=1 a18=1 a19=0 a20=1 a21=0 a22=1 a23=0 a24=1 a25=1 a26=0 a27=1 a28=1 a29=0 a30=0 a31=1 a32=1 a33=1 a34=1 a35=0 a36=0 a37=1 a38=0 a39=0 a40=0 a41=1 a42=0 a43=0 a44=0 a45=0 a46=0 a47=0 a48=0 a49=1 a50=1
+
+=== 213_uf50_uf50-0154.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=1 a4=1 a5=0 a6=1 a7=1 a8=1 a9=1 a10=0 a11=1 a12=0 a13=1 a14=1 a15=1 a16=0 a17=1 a18=1 a19=0 a20=1 a21=1 a22=0 a23=1 a24=1 a25=0 a26=1 a27=0 a28=0 a29=1 a30=0 a31=0 a32=1 a33=0 a34=1 a35=0 a36=1 a37=1 a38=0 a39=1 a40=1 a41=0 a42=1 a43=1 a44=0 a45=0 a46=0 a47=1 a48=1 a49=1 a50=1
+
+=== 214_uf50_uf50-0155.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=0 a5=1 a6=0 a7=1 a8=0 a9=0 a10=0 a11=1 a12=0 a13=0 a14=0 a15=0 a16=1 a17=1 a18=1 a19=0 a20=0 a21=1 a22=0 a23=0 a24=1 a25=0 a26=1 a27=1 a28=0 a29=1 a30=0 a31=0 a32=1 a33=1 a34=0 a35=0 a36=1 a37=0 a38=1 a39=1 a40=1 a41=1 a42=0 a43=0 a44=0 a45=1 a46=1 a47=0 a48=0 a49=0 a50=0
+
+=== 215_uf50_uf50-0156.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=1 a6=1 a7=1 a8=0 a9=1 a10=0 a11=0 a12=1 a13=1 a14=1 a15=0 a16=0 a17=1 a18=0 a19=1 a20=1 a21=1 a22=1 a23=1 a24=1 a25=1 a26=0 a27=1 a28=1 a29=1 a30=0 a31=0 a32=1 a33=1 a34=0 a35=0 a36=0 a37=0 a38=1 a39=1 a40=1 a41=1 a42=0 a43=1 a44=1 a45=1 a46=1 a47=1 a48=0 a49=1 a50=1
+
+=== 216_uf50_uf50-0157.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=0 a6=0 a7=0 a8=1 a9=1 a10=1 a11=1 a12=1 a13=0 a14=0 a15=0 a16=0 a17=1 a18=1 a19=0 a20=1 a21=1 a22=0 a23=1 a24=0 a25=0 a26=0 a27=1 a28=1 a29=1 a30=0 a31=1 a32=1 a33=1 a34=1 a35=0 a36=1 a37=0 a38=0 a39=1 a40=0 a41=0 a42=1 a43=1 a44=1 a45=0 a46=0 a47=0 a48=0 a49=1 a50=1
+
+=== 217_uf50_uf50-0158.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=1 a6=1 a7=1 a8=1 a9=0 a10=0 a11=1 a12=0 a13=1 a14=0 a15=0 a16=1 a17=0 a18=1 a19=1 a20=1 a21=0 a22=0 a23=0 a24=1 a25=0 a26=0 a27=1 a28=0 a29=1 a30=0 a31=0 a32=0 a33=0 a34=0 a35=0 a36=1 a37=0 a38=1 a39=1 a40=0 a41=1 a42=0 a43=0 a44=1 a45=1 a46=0 a47=1 a48=1 a49=0 a50=0
+
+=== 218_uf50_uf50-0159.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=1 a5=1 a6=1 a7=1 a8=0 a9=0 a10=0 a11=0 a12=1 a13=1 a14=1 a15=1 a16=0 a17=0 a18=1 a19=1 a20=0 a21=1 a22=1 a23=1 a24=1 a25=1 a26=0 a27=1 a28=1 a29=1 a30=0 a31=0 a32=1 a33=1 a34=1 a35=1 a36=1 a37=0 a38=0 a39=0 a40=1 a41=0 a42=0 a43=0 a44=1 a45=0 a46=1 a47=0 a48=0 a49=1 a50=1
+
+=== 219_uf50_uf50-016.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=1 a6=0 a7=1 a8=0 a9=1 a10=0 a11=1 a12=1 a13=1 a14=0 a15=1 a16=1 a17=0 a18=1 a19=0 a20=0 a21=1 a22=1 a23=1 a24=0 a25=0 a26=0 a27=1 a28=1 a29=1 a30=1 a31=0 a32=1 a33=0 a34=1 a35=1 a36=1 a37=1 a38=0 a39=1 a40=1 a41=1 a42=1 a43=0 a44=1 a45=1 a46=0 a47=0 a48=1 a49=1 a50=1
+
+=== 220_uf50_uf50-0160.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=1 a6=1 a7=0 a8=0 a9=0 a10=0 a11=1 a12=1 a13=0 a14=0 a15=0 a16=0 a17=0 a18=1 a19=1 a20=1 a21=1 a22=1 a23=1 a24=1 a25=1 a26=1 a27=1 a28=0 a29=0 a30=1 a31=0 a32=0 a33=0 a34=0 a35=0 a36=1 a37=1 a38=0 a39=0 a40=0 a41=0 a42=1 a43=1 a44=1 a45=1 a46=0 a47=1 a48=1 a49=1 a50=0
+
+=== 221_uf50_uf50-0161.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=1 a6=1 a7=1 a8=0 a9=0 a10=1 a11=0 a12=0 a13=0 a14=0 a15=1 a16=0 a17=0 a18=0 a19=0 a20=1 a21=0 a22=1 a23=0 a24=1 a25=1 a26=0 a27=1 a28=1 a29=1 a30=1 a31=0 a32=0 a33=0 a34=0 a35=0 a36=1 a37=0 a38=1 a39=1 a40=1 a41=1 a42=1 a43=0 a44=0 a45=1 a46=1 a47=0 a48=1 a49=0 a50=1
+
+=== 222_uf50_uf50-0162.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=0 a5=0 a6=0 a7=0 a8=1 a9=1 a10=1 a11=1 a12=1 a13=1 a14=0 a15=1 a16=1 a17=0 a18=0 a19=0 a20=0 a21=0 a22=0 a23=1 a24=1 a25=1 a26=1 a27=1 a28=0 a29=1 a30=1 a31=0 a32=0 a33=0 a34=0 a35=1 a36=1 a37=1 a38=0 a39=1 a40=1 a41=0 a42=0 a43=0 a44=0 a45=0 a46=0 a47=0 a48=1 a49=1 a50=1
+
+=== 223_uf50_uf50-0163.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=0 a5=1 a6=1 a7=0 a8=0 a9=0 a10=0 a11=1 a12=1 a13=0 a14=1 a15=0 a16=0 a17=1 a18=0 a19=1 a20=1 a21=1 a22=0 a23=1 a24=0 a25=0 a26=1 a27=1 a28=1 a29=0 a30=0 a31=0 a32=0 a33=0 a34=0 a35=1 a36=0 a37=0 a38=1 a39=0 a40=0 a41=0 a42=1 a43=1 a44=1 a45=1 a46=0 a47=1 a48=0 a49=1 a50=1
+
+=== 224_uf50_uf50-0164.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=0 a5=1 a6=0 a7=1 a8=1 a9=1 a10=1 a11=0 a12=1 a13=1 a14=0 a15=0 a16=1 a17=0 a18=0 a19=0 a20=0 a21=0 a22=0 a23=0 a24=0 a25=1 a26=0 a27=1 a28=0 a29=1 a30=1 a31=1 a32=0 a33=1 a34=0 a35=0 a36=1 a37=1 a38=0 a39=0 a40=1 a41=0 a42=1 a43=1 a44=1 a45=0 a46=0 a47=1 a48=0 a49=0 a50=1
+
+=== 225_uf50_uf50-0165.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=0 a6=0 a7=1 a8=0 a9=1 a10=0 a11=1 a12=0 a13=1 a14=1 a15=1 a16=1 a17=0 a18=1 a19=0 a20=1 a21=0 a22=0 a23=1 a24=0 a25=1 a26=0 a27=1 a28=0 a29=0 a30=1 a31=0 a32=0 a33=1 a34=0 a35=1 a36=0 a37=0 a38=0 a39=0 a40=1 a41=0 a42=0 a43=0 a44=1 a45=0 a46=1 a47=0 a48=0 a49=1 a50=0
+
+=== 226_uf50_uf50-0166.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=1 a5=1 a6=0 a7=0 a8=1 a9=1 a10=0 a11=1 a12=0 a13=1 a14=0 a15=1 a16=1 a17=0 a18=0 a19=1 a20=0 a21=0 a22=1 a23=0 a24=0 a25=0 a26=1 a27=1 a28=0 a29=0 a30=1 a31=0 a32=1 a33=0 a34=0 a35=0 a36=1 a37=1 a38=1 a39=0 a40=1 a41=0 a42=0 a43=0 a44=0 a45=0 a46=0 a47=0 a48=1 a49=1 a50=1
+
+=== 227_uf50_uf50-0167.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=0 a5=1 a6=1 a7=1 a8=1 a9=0 a10=0 a11=1 a12=0 a13=0 a14=1 a15=1 a16=0 a17=1 a18=1 a19=1 a20=0 a21=0 a22=0 a23=0 a24=1 a25=0 a26=1 a27=1 a28=1 a29=0 a30=1 a31=1 a32=1 a33=1 a34=0 a35=1 a36=1 a37=0 a38=1 a39=1 a40=0 a41=0 a42=0 a43=0 a44=1 a45=0 a46=1 a47=0 a48=0 a49=1 a50=1
+
+=== 228_uf50_uf50-0168.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=0 a6=1 a7=1 a8=0 a9=1 a10=1 a11=0 a12=1 a13=0 a14=1 a15=1 a16=1 a17=1 a18=1 a19=1 a20=0 a21=1 a22=0 a23=0 a24=1 a25=1 a26=0 a27=0 a28=0 a29=1 a30=0 a31=0 a32=1 a33=0 a34=0 a35=1 a36=1 a37=0 a38=0 a39=1 a40=0 a41=1 a42=0 a43=1 a44=0 a45=1 a46=0 a47=0 a48=0 a49=0 a50=1
+
+=== 229_uf50_uf50-0169.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=1 a7=0 a8=1 a9=1 a10=1 a11=1 a12=1 a13=0 a14=0 a15=1 a16=1 a17=0 a18=1 a19=1 a20=1 a21=0 a22=1 a23=1 a24=1 a25=1 a26=1 a27=1 a28=1 a29=0 a30=0 a31=0 a32=1 a33=0 a34=1 a35=1 a36=1 a37=1 a38=1 a39=0 a40=0 a41=0 a42=0 a43=0 a44=1 a45=0 a46=0 a47=0 a48=1 a49=0 a50=0
+
+=== 230_uf50_uf50-017.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=1 a4=0 a5=0 a6=1 a7=0 a8=0 a9=0 a10=1 a11=0 a12=1 a13=0 a14=0 a15=0 a16=0 a17=0 a18=0 a19=0 a20=1 a21=0 a22=1 a23=1 a24=0 a25=1 a26=1 a27=0 a28=1 a29=0 a30=1 a31=0 a32=0 a33=1 a34=0 a35=1 a36=0 a37=0 a38=0 a39=0 a40=1 a41=1 a42=1 a43=1 a44=0 a45=0 a46=0 a47=0 a48=1 a49=1 a50=0
+
+=== 231_uf50_uf50-0170.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=1 a6=1 a7=1 a8=1 a9=0 a10=0 a11=1 a12=0 a13=1 a14=0 a15=0 a16=0 a17=0 a18=1 a19=0 a20=1 a21=0 a22=0 a23=1 a24=0 a25=0 a26=1 a27=0 a28=0 a29=1 a30=1 a31=0 a32=1 a33=1 a34=0 a35=1 a36=1 a37=1 a38=1 a39=1 a40=0 a41=0 a42=1 a43=1 a44=1 a45=0 a46=1 a47=1 a48=1 a49=1 a50=0
+
+=== 232_uf50_uf50-0171.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=0 a5=1 a6=0 a7=0 a8=0 a9=0 a10=0 a11=1 a12=0 a13=0 a14=0 a15=1 a16=1 a17=1 a18=1 a19=1 a20=1 a21=1 a22=1 a23=1 a24=1 a25=1 a26=0 a27=1 a28=0 a29=0 a30=1 a31=1 a32=1 a33=1 a34=0 a35=0 a36=0 a37=1 a38=1 a39=1 a40=0 a41=1 a42=0 a43=0 a44=1 a45=1 a46=1 a47=1 a48=1 a49=1 a50=1
+
+=== 233_uf50_uf50-0172.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=1 a5=0 a6=1 a7=0 a8=0 a9=1 a10=1 a11=1 a12=0 a13=1 a14=1 a15=1 a16=0 a17=1 a18=1 a19=0 a20=1 a21=0 a22=1 a23=0 a24=1 a25=1 a26=1 a27=0 a28=0 a29=0 a30=0 a31=0 a32=1 a33=1 a34=0 a35=0 a36=1 a37=1 a38=1 a39=0 a40=1 a41=0 a42=1 a43=0 a44=0 a45=0 a46=1 a47=0 a48=1 a49=0 a50=0
+
+=== 234_uf50_uf50-0173.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=0 a5=1 a6=0 a7=1 a8=0 a9=1 a10=1 a11=0 a12=0 a13=0 a14=0 a15=0 a16=1 a17=1 a18=1 a19=0 a20=1 a21=0 a22=1 a23=1 a24=1 a25=1 a26=1 a27=1 a28=1 a29=0 a30=0 a31=1 a32=1 a33=0 a34=1 a35=0 a36=1 a37=1 a38=0 a39=0 a40=1 a41=1 a42=1 a43=0 a44=0 a45=0 a46=0 a47=0 a48=0 a49=0 a50=0
+
+=== 235_uf50_uf50-0174.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=0 a5=1 a6=1 a7=1 a8=1 a9=1 a10=1 a11=0 a12=1 a13=0 a14=0 a15=1 a16=1 a17=0 a18=1 a19=1 a20=0 a21=1 a22=1 a23=0 a24=1 a25=1 a26=0 a27=1 a28=1 a29=0 a30=1 a31=1 a32=0 a33=1 a34=0 a35=0 a36=1 a37=1 a38=1 a39=0 a40=1 a41=1 a42=1 a43=1 a44=0 a45=0 a46=1 a47=0 a48=0 a49=1 a50=1
+
+=== 236_uf50_uf50-0175.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=1 a5=1 a6=1 a7=1 a8=1 a9=1 a10=1 a11=0 a12=0 a13=1 a14=1 a15=1 a16=1 a17=1 a18=0 a19=1 a20=0 a21=0 a22=1 a23=0 a24=1 a25=0 a26=1 a27=1 a28=1 a29=0 a30=0 a31=1 a32=0 a33=0 a34=0 a35=1 a36=1 a37=0 a38=0 a39=0 a40=1 a41=0 a42=1 a43=0 a44=0 a45=1 a46=0 a47=1 a48=1 a49=1 a50=0
+
+=== 237_uf50_uf50-0176.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=0 a7=1 a8=0 a9=1 a10=0 a11=1 a12=0 a13=1 a14=1 a15=1 a16=0 a17=1 a18=1 a19=0 a20=1 a21=0 a22=0 a23=0 a24=1 a25=0 a26=1 a27=0 a28=0 a29=0 a30=1 a31=1 a32=1 a33=1 a34=1 a35=1 a36=1 a37=1 a38=0 a39=0 a40=0 a41=0 a42=1 a43=1 a44=0 a45=1 a46=0 a47=0 a48=0 a49=1 a50=1
+
+=== 238_uf50_uf50-0177.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=1 a4=1 a5=0 a6=1 a7=0 a8=0 a9=1 a10=1 a11=0 a12=0 a13=1 a14=1 a15=1 a16=0 a17=0 a18=1 a19=1 a20=0 a21=1 a22=1 a23=1 a24=0 a25=0 a26=0 a27=1 a28=1 a29=1 a30=1 a31=1 a32=0 a33=1 a34=1 a35=1 a36=1 a37=0 a38=0 a39=0 a40=1 a41=1 a42=0 a43=1 a44=1 a45=1 a46=0 a47=1 a48=0 a49=0 a50=0
+
+=== 239_uf50_uf50-0178.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=0 a5=1 a6=1 a7=0 a8=0 a9=1 a10=1 a11=0 a12=1 a13=0 a14=1 a15=1 a16=0 a17=1 a18=0 a19=1 a20=1 a21=0 a22=1 a23=1 a24=0 a25=0 a26=1 a27=1 a28=0 a29=0 a30=0 a31=0 a32=1 a33=1 a34=1 a35=0 a36=1 a37=0 a38=0 a39=1 a40=0 a41=0 a42=1 a43=0 a44=0 a45=0 a46=0 a47=1 a48=1 a49=0 a50=1
+
+=== 240_uf50_uf50-0179.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=1 a6=1 a7=0 a8=1 a9=1 a10=1 a11=1 a12=1 a13=0 a14=0 a15=0 a16=0 a17=0 a18=1 a19=1 a20=0 a21=0 a22=1 a23=0 a24=1 a25=1 a26=0 a27=1 a28=1 a29=0 a30=1 a31=1 a32=1 a33=1 a34=1 a35=0 a36=1 a37=0 a38=1 a39=0 a40=1 a41=0 a42=1 a43=1 a44=1 a45=1 a46=0 a47=0 a48=1 a49=1 a50=1
+
+=== 241_uf50_uf50-018.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=1 a6=1 a7=0 a8=1 a9=1 a10=1 a11=0 a12=1 a13=0 a14=0 a15=0 a16=1 a17=1 a18=0 a19=1 a20=1 a21=0 a22=0 a23=0 a24=0 a25=0 a26=1 a27=1 a28=0 a29=0 a30=1 a31=1 a32=1 a33=1 a34=0 a35=1 a36=0 a37=0 a38=0 a39=1 a40=1 a41=0 a42=1 a43=0 a44=0 a45=1 a46=0 a47=0 a48=0 a49=1 a50=1
+
+=== 242_uf50_uf50-0180.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=0 a5=1 a6=1 a7=0 a8=0 a9=1 a10=1 a11=1 a12=1 a13=1 a14=0 a15=1 a16=1 a17=0 a18=0 a19=0 a20=1 a21=0 a22=0 a23=0 a24=0 a25=0 a26=1 a27=1 a28=1 a29=0 a30=0 a31=0 a32=1 a33=1 a34=1 a35=1 a36=1 a37=1 a38=1 a39=0 a40=1 a41=1 a42=1 a43=0 a44=0 a45=0 a46=0 a47=0 a48=1 a49=1 a50=1
+
+=== 243_uf50_uf50-0181.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=0 a6=1 a7=0 a8=0 a9=1 a10=0 a11=0 a12=0 a13=0 a14=0 a15=0 a16=0 a17=1 a18=1 a19=0 a20=0 a21=1 a22=1 a23=0 a24=1 a25=0 a26=1 a27=0 a28=1 a29=1 a30=1 a31=1 a32=0 a33=0 a34=0 a35=1 a36=1 a37=0 a38=1 a39=0 a40=0 a41=1 a42=1 a43=1 a44=0 a45=0 a46=0 a47=1 a48=1 a49=1 a50=1
+
+=== 244_uf50_uf50-0182.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=0 a5=0 a6=1 a7=1 a8=0 a9=1 a10=1 a11=0 a12=1 a13=1 a14=1 a15=1 a16=1 a17=1 a18=1 a19=1 a20=0 a21=1 a22=0 a23=1 a24=0 a25=0 a26=0 a27=1 a28=1 a29=0 a30=1 a31=0 a32=1 a33=1 a34=1 a35=0 a36=0 a37=1 a38=1 a39=1 a40=1 a41=1 a42=1 a43=1 a44=0 a45=1 a46=0 a47=0 a48=1 a49=0 a50=1
+
+=== 245_uf50_uf50-0183.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=1 a7=0 a8=1 a9=1 a10=1 a11=1 a12=1 a13=1 a14=0 a15=0 a16=0 a17=0 a18=1 a19=0 a20=1 a21=1 a22=0 a23=0 a24=1 a25=0 a26=1 a27=0 a28=1 a29=0 a30=0 a31=1 a32=1 a33=0 a34=1 a35=0 a36=0 a37=1 a38=0 a39=0 a40=0 a41=1 a42=1 a43=1 a44=0 a45=1 a46=1 a47=0 a48=1 a49=1 a50=0
+
+=== 246_uf50_uf50-0184.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=1 a6=1 a7=1 a8=1 a9=1 a10=0 a11=1 a12=0 a13=0 a14=1 a15=0 a16=1 a17=0 a18=0 a19=1 a20=1 a21=1 a22=0 a23=0 a24=1 a25=1 a26=0 a27=1 a28=0 a29=1 a30=1 a31=1 a32=1 a33=0 a34=0 a35=1 a36=1 a37=0 a38=0 a39=0 a40=1 a41=1 a42=1 a43=0 a44=1 a45=1 a46=1 a47=1 a48=0 a49=0 a50=0
+
+=== 247_uf50_uf50-0185.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=0 a7=1 a8=1 a9=0 a10=1 a11=0 a12=1 a13=0 a14=0 a15=0 a16=1 a17=1 a18=1 a19=0 a20=0 a21=1 a22=1 a23=0 a24=0 a25=1 a26=0 a27=0 a28=1 a29=0 a30=1 a31=0 a32=0 a33=1 a34=1 a35=0 a36=0 a37=1 a38=1 a39=0 a40=1 a41=1 a42=0 a43=1 a44=0 a45=0 a46=1 a47=1 a48=1 a49=1 a50=0
+
+=== 248_uf50_uf50-0186.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=0 a5=0 a6=1 a7=1 a8=0 a9=0 a10=1 a11=1 a12=1 a13=1 a14=0 a15=0 a16=0 a17=0 a18=0 a19=1 a20=1 a21=1 a22=0 a23=0 a24=0 a25=0 a26=1 a27=1 a28=1 a29=0 a30=1 a31=0 a32=1 a33=0 a34=1 a35=1 a36=0 a37=1 a38=1 a39=1 a40=0 a41=1 a42=1 a43=1 a44=0 a45=0 a46=0 a47=1 a48=0 a49=1 a50=0
+
+=== 249_uf50_uf50-0187.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=1 a6=1 a7=0 a8=0 a9=0 a10=1 a11=1 a12=0 a13=1 a14=0 a15=0 a16=1 a17=0 a18=0 a19=1 a20=0 a21=0 a22=1 a23=0 a24=1 a25=0 a26=0 a27=1 a28=0 a29=0 a30=1 a31=0 a32=0 a33=1 a34=0 a35=1 a36=0 a37=0 a38=1 a39=0 a40=1 a41=1 a42=0 a43=0 a44=1 a45=0 a46=0 a47=1 a48=1 a49=1 a50=1
+
+=== 250_uf50_uf50-0188.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=0 a6=1 a7=1 a8=0 a9=1 a10=0 a11=1 a12=0 a13=0 a14=1 a15=0 a16=1 a17=0 a18=0 a19=1 a20=0 a21=1 a22=1 a23=0 a24=0 a25=1 a26=1 a27=0 a28=1 a29=1 a30=0 a31=1 a32=1 a33=1 a34=1 a35=1 a36=0 a37=0 a38=1 a39=0 a40=1 a41=0 a42=0 a43=1 a44=1 a45=0 a46=0 a47=1 a48=0 a49=0 a50=0
+
+=== 251_uuf50_uuf50-01.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 252_uuf50_uuf50-010.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 253_uuf50_uuf50-0100.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 254_uuf50_uuf50-01000.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 255_uuf50_uuf50-0101.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 256_uuf50_uuf50-0102.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 257_uuf50_uuf50-0103.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 258_uuf50_uuf50-0104.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 259_uuf50_uuf50-0105.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 260_uuf50_uuf50-0106.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 261_uuf50_uuf50-0107.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 262_uuf50_uuf50-0108.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 263_uuf50_uuf50-0109.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 264_uuf50_uuf50-011.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 265_uuf50_uuf50-0110.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 266_uuf50_uuf50-0111.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 267_uuf50_uuf50-0112.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 268_uuf50_uuf50-0113.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 269_uuf50_uuf50-0114.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 270_uuf50_uuf50-0115.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 271_uuf50_uuf50-0116.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 272_uuf50_uuf50-0117.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 273_uuf50_uuf50-0118.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 274_uuf50_uuf50-0119.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 275_uuf50_uuf50-012.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 276_uuf50_uuf50-0120.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 277_uuf50_uuf50-0121.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 278_uuf50_uuf50-0122.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 279_uuf50_uuf50-0123.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 280_uuf50_uuf50-0124.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 281_uuf50_uuf50-0125.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 282_uuf50_uuf50-0126.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 283_uuf50_uuf50-0127.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 284_uuf50_uuf50-0128.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 285_uuf50_uuf50-0129.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 286_uuf50_uuf50-013.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 287_uuf50_uuf50-0130.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 288_uuf50_uuf50-0131.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 289_uuf50_uuf50-0132.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 290_uuf50_uuf50-0133.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 291_uuf50_uuf50-0134.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 292_uuf50_uuf50-0135.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 293_uuf50_uuf50-0136.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 294_uuf50_uuf50-0137.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 295_uuf50_uuf50-0138.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 296_uuf50_uuf50-0139.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 297_uuf50_uuf50-014.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 298_uuf50_uuf50-0140.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 299_uuf50_uuf50-0141.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 300_uuf50_uuf50-0142.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 301_uuf50_uuf50-0143.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 302_uuf50_uuf50-0144.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 303_uuf50_uuf50-0145.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 304_uuf50_uuf50-0146.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 305_uuf50_uuf50-0147.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 306_uuf50_uuf50-0148.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 307_uuf50_uuf50-0149.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 308_uuf50_uuf50-015.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 309_uuf50_uuf50-0150.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 310_uuf50_uuf50-0151.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 311_uuf50_uuf50-0152.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 312_uuf50_uuf50-0153.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 313_uuf50_uuf50-0154.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 314_uuf50_uuf50-0155.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 315_uuf50_uuf50-0156.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 316_uuf50_uuf50-0157.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 317_uuf50_uuf50-0158.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 318_uuf50_uuf50-0159.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 319_uuf50_uuf50-016.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 320_uuf50_uuf50-0160.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 321_uuf50_uuf50-0161.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 322_uuf50_uuf50-0162.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 323_uuf50_uuf50-0163.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 324_uuf50_uuf50-0164.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 325_uuf50_uuf50-0165.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 326_uuf50_uuf50-0166.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 327_uuf50_uuf50-0167.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 328_uuf50_uuf50-0168.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 329_uuf50_uuf50-0169.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 330_uuf50_uuf50-017.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 331_uuf50_uuf50-0170.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 332_uuf50_uuf50-0171.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 333_uuf50_uuf50-0172.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 334_uuf50_uuf50-0173.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 335_uuf50_uuf50-0174.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 336_uuf50_uuf50-0175.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 337_uuf50_uuf50-0176.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 338_uuf50_uuf50-0177.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 339_uuf50_uuf50-0178.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 340_uuf50_uuf50-0179.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 341_uuf50_uuf50-018.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 342_uuf50_uuf50-0180.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 343_uuf50_uuf50-0181.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 344_uuf50_uuf50-0182.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 345_uuf50_uuf50-0183.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 346_uuf50_uuf50-0184.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 347_uuf50_uuf50-0185.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 348_uuf50_uuf50-0186.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 349_uuf50_uuf50-0187.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 350_uuf50_uuf50-0188.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 351_uuf50_uuf50-0189.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 352_uuf50_uuf50-019.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 353_uuf50_uuf50-0190.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 354_uuf50_uuf50-0191.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 355_uuf50_uuf50-0192.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 356_uuf50_uuf50-0193.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 357_uuf50_uuf50-0194.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 358_uuf50_uuf50-0195.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 359_uuf50_uuf50-0196.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 360_uuf50_uuf50-0197.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 361_uuf50_uuf50-0198.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 362_uuf50_uuf50-0199.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 363_uuf50_uuf50-02.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 364_uuf50_uuf50-020.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 365_uuf50_uuf50-0200.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 366_uuf50_uuf50-0201.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 367_uuf50_uuf50-0202.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 368_uuf50_uuf50-0203.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 369_uuf50_uuf50-0204.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 370_uuf50_uuf50-0205.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 371_uf100_uf100-01.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=1 a5=1 a6=0 a7=1 a8=1 a9=1 a10=1 a11=1 a12=1 a13=1 a14=1 a15=1 a16=0 a17=0 a18=0 a19=0 a20=1 a21=1 a22=0 a23=0 a24=0 a25=1 a26=0 a27=0 a28=0 a29=1 a30=0 a31=0 a32=1 a33=1 a34=0 a35=0 a36=1 a37=0 a38=1 a39=1 a40=1 a41=0 a42=0 a43=1 a44=1 a45=1 a46=1 a47=0 a48=0 a49=1 a50=1 a51=1 a52=1 a53=1 a54=0 a55=1 a56=1 a57=0 a58=1 a59=1 a60=1 a61=1 a62=1 a63=1 a64=1 a65=1 a66=1 a67=1 a68=1 a69=1 a70=0 a71=1 a72=1 a73=0 a74=1 a75=1 a76=0 a77=0 a78=0 a79=1 a80=1 a81=0 a82=0 a83=1 a84=1 a85=1 a86=0 a87=1 a88=0 a89=0 a90=0 a91=0 a92=0 a93=0 a94=0 a95=1 a96=1 a97=1 a98=1 a99=1 a100=0
+
+=== 372_uf100_uf100-010.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=1 a7=1 a8=0 a9=1 a10=0 a11=1 a12=0 a13=1 a14=0 a15=0 a16=1 a17=0 a18=0 a19=0 a20=1 a21=0 a22=0 a23=1 a24=1 a25=0 a26=1 a27=0 a28=1 a29=1 a30=0 a31=0 a32=1 a33=1 a34=1 a35=1 a36=1 a37=1 a38=1 a39=0 a40=1 a41=1 a42=1 a43=0 a44=1 a45=1 a46=0 a47=0 a48=1 a49=0 a50=0 a51=1 a52=1 a53=1 a54=1 a55=1 a56=0 a57=0 a58=1 a59=1 a60=0 a61=1 a62=1 a63=1 a64=1 a65=0 a66=1 a67=1 a68=1 a69=1 a70=1 a71=1 a72=1 a73=0 a74=0 a75=0 a76=1 a77=0 a78=1 a79=1 a80=1 a81=0 a82=0 a83=1 a84=1 a85=1 a86=1 a87=1 a88=0 a89=1 a90=1 a91=0 a92=0 a93=1 a94=1 a95=1 a96=0 a97=0 a98=0 a99=1 a100=1
+
+=== 373_uf100_uf100-0100.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=1 a6=1 a7=0 a8=0 a9=0 a10=0 a11=1 a12=1 a13=1 a14=0 a15=1 a16=0 a17=1 a18=1 a19=1 a20=0 a21=0 a22=1 a23=1 a24=1 a25=0 a26=1 a27=1 a28=0 a29=0 a30=1 a31=0 a32=1 a33=1 a34=0 a35=0 a36=0 a37=0 a38=0 a39=1 a40=0 a41=1 a42=1 a43=0 a44=0 a45=1 a46=1 a47=0 a48=0 a49=1 a50=1 a51=1 a52=0 a53=0 a54=0 a55=1 a56=1 a57=0 a58=0 a59=1 a60=0 a61=0 a62=0 a63=0 a64=0 a65=1 a66=0 a67=0 a68=0 a69=0 a70=0 a71=0 a72=1 a73=1 a74=1 a75=0 a76=1 a77=1 a78=0 a79=0 a80=1 a81=0 a82=1 a83=1 a84=0 a85=0 a86=0 a87=1 a88=0 a89=0 a90=1 a91=0 a92=0 a93=0 a94=1 a95=1 a96=0 a97=1 a98=0 a99=0 a100=1
+
+=== 374_uf100_uf100-01000.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=0 a6=0 a7=1 a8=0 a9=1 a10=0 a11=1 a12=0 a13=0 a14=0 a15=1 a16=1 a17=1 a18=0 a19=0 a20=1 a21=1 a22=0 a23=0 a24=0 a25=1 a26=1 a27=0 a28=0 a29=0 a30=0 a31=1 a32=1 a33=0 a34=0 a35=1 a36=1 a37=1 a38=0 a39=0 a40=1 a41=1 a42=1 a43=0 a44=0 a45=1 a46=0 a47=0 a48=1 a49=0 a50=0 a51=0 a52=0 a53=1 a54=0 a55=0 a56=1 a57=0 a58=0 a59=0 a60=0 a61=1 a62=1 a63=0 a64=0 a65=0 a66=0 a67=0 a68=1 a69=1 a70=1 a71=1 a72=1 a73=1 a74=1 a75=0 a76=0 a77=0 a78=0 a79=0 a80=0 a81=1 a82=1 a83=0 a84=0 a85=1 a86=0 a87=1 a88=0 a89=1 a90=0 a91=1 a92=0 a93=1 a94=1 a95=1 a96=0 a97=1 a98=0 a99=1 a100=1
+
+=== 375_uf100_uf100-0101.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=0 a6=0 a7=0 a8=1 a9=0 a10=0 a11=0 a12=1 a13=1 a14=0 a15=1 a16=1 a17=1 a18=0 a19=1 a20=1 a21=1 a22=0 a23=0 a24=0 a25=1 a26=0 a27=0 a28=0 a29=0 a30=0 a31=1 a32=0 a33=0 a34=1 a35=1 a36=0 a37=1 a38=0 a39=1 a40=1 a41=0 a42=0 a43=1 a44=0 a45=1 a46=1 a47=0 a48=0 a49=1 a50=0 a51=0 a52=0 a53=1 a54=1 a55=1 a56=0 a57=1 a58=1 a59=0 a60=1 a61=1 a62=1 a63=1 a64=0 a65=1 a66=0 a67=0 a68=1 a69=1 a70=1 a71=0 a72=0 a73=1 a74=1 a75=1 a76=1 a77=0 a78=0 a79=0 a80=0 a81=0 a82=0 a83=0 a84=0 a85=1 a86=1 a87=1 a88=0 a89=1 a90=1 a91=1 a92=1 a93=0 a94=1 a95=0 a96=1 a97=0 a98=1 a99=1 a100=1
+
+=== 376_uf100_uf100-0102.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=0 a6=1 a7=0 a8=1 a9=1 a10=1 a11=0 a12=0 a13=1 a14=1 a15=1 a16=0 a17=1 a18=1 a19=0 a20=0 a21=0 a22=1 a23=0 a24=0 a25=1 a26=0 a27=1 a28=0 a29=1 a30=1 a31=1 a32=0 a33=0 a34=1 a35=0 a36=0 a37=1 a38=1 a39=1 a40=0 a41=0 a42=0 a43=1 a44=0 a45=1 a46=1 a47=1 a48=0 a49=1 a50=1 a51=1 a52=0 a53=0 a54=1 a55=0 a56=1 a57=1 a58=0 a59=1 a60=0 a61=1 a62=0 a63=1 a64=1 a65=1 a66=0 a67=1 a68=1 a69=1 a70=1 a71=1 a72=0 a73=0 a74=1 a75=0 a76=1 a77=1 a78=0 a79=0 a80=1 a81=1 a82=1 a83=0 a84=1 a85=0 a86=1 a87=0 a88=0 a89=0 a90=0 a91=1 a92=0 a93=0 a94=1 a95=0 a96=0 a97=1 a98=0 a99=0 a100=1
+
+=== 377_uf100_uf100-0103.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=0 a6=1 a7=1 a8=0 a9=1 a10=0 a11=1 a12=1 a13=0 a14=1 a15=0 a16=1 a17=0 a18=0 a19=0 a20=0 a21=1 a22=1 a23=1 a24=1 a25=0 a26=1 a27=0 a28=1 a29=0 a30=1 a31=0 a32=0 a33=0 a34=0 a35=0 a36=0 a37=0 a38=1 a39=0 a40=1 a41=1 a42=0 a43=0 a44=0 a45=0 a46=0 a47=1 a48=1 a49=0 a50=0 a51=0 a52=0 a53=0 a54=1 a55=1 a56=1 a57=1 a58=1 a59=1 a60=0 a61=1 a62=1 a63=1 a64=0 a65=1 a66=0 a67=1 a68=0 a69=1 a70=1 a71=1 a72=0 a73=1 a74=0 a75=1 a76=0 a77=1 a78=1 a79=1 a80=1 a81=1 a82=1 a83=0 a84=1 a85=1 a86=0 a87=0 a88=1 a89=0 a90=0 a91=1 a92=1 a93=1 a94=1 a95=1 a96=0 a97=0 a98=0 a99=0 a100=0
+
+=== 378_uf100_uf100-0104.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=1 a5=0 a6=1 a7=0 a8=0 a9=0 a10=0 a11=1 a12=0 a13=1 a14=1 a15=1 a16=1 a17=1 a18=0 a19=1 a20=1 a21=1 a22=0 a23=1 a24=1 a25=1 a26=1 a27=0 a28=1 a29=0 a30=1 a31=1 a32=0 a33=1 a34=0 a35=0 a36=0 a37=0 a38=1 a39=1 a40=0 a41=0 a42=0 a43=0 a44=0 a45=1 a46=0 a47=0 a48=1 a49=1 a50=0 a51=1 a52=1 a53=0 a54=0 a55=1 a56=0 a57=0 a58=0 a59=0 a60=0 a61=1 a62=1 a63=0 a64=0 a65=1 a66=0 a67=1 a68=0 a69=0 a70=0 a71=1 a72=0 a73=0 a74=0 a75=1 a76=0 a77=1 a78=1 a79=0 a80=0 a81=0 a82=0 a83=0 a84=1 a85=0 a86=1 a87=0 a88=0 a89=0 a90=0 a91=1 a92=0 a93=0 a94=0 a95=1 a96=0 a97=1 a98=0 a99=1 a100=0
+
+=== 379_uf100_uf100-0105.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=0 a6=0 a7=1 a8=0 a9=1 a10=1 a11=0 a12=0 a13=0 a14=1 a15=0 a16=1 a17=1 a18=1 a19=1 a20=0 a21=1 a22=0 a23=0 a24=1 a25=1 a26=0 a27=1 a28=1 a29=1 a30=1 a31=1 a32=1 a33=0 a34=1 a35=1 a36=1 a37=0 a38=1 a39=0 a40=1 a41=0 a42=0 a43=0 a44=1 a45=1 a46=1 a47=0 a48=0 a49=0 a50=0 a51=1 a52=1 a53=0 a54=0 a55=0 a56=1 a57=1 a58=0 a59=0 a60=0 a61=1 a62=1 a63=0 a64=0 a65=1 a66=0 a67=0 a68=0 a69=1 a70=1 a71=1 a72=0 a73=1 a74=1 a75=1 a76=1 a77=0 a78=0 a79=1 a80=1 a81=0 a82=1 a83=1 a84=1 a85=0 a86=0 a87=0 a88=1 a89=1 a90=1 a91=1 a92=1 a93=1 a94=0 a95=1 a96=1 a97=0 a98=0 a99=0 a100=0
+
+=== 380_uf100_uf100-0106.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=0 a6=0 a7=1 a8=0 a9=1 a10=1 a11=1 a12=1 a13=1 a14=1 a15=1 a16=0 a17=1 a18=0 a19=1 a20=1 a21=0 a22=1 a23=0 a24=1 a25=1 a26=1 a27=1 a28=1 a29=1 a30=0 a31=1 a32=1 a33=0 a34=0 a35=0 a36=0 a37=0 a38=0 a39=0 a40=1 a41=1 a42=0 a43=0 a44=0 a45=1 a46=1 a47=1 a48=1 a49=0 a50=1 a51=0 a52=1 a53=1 a54=0 a55=1 a56=1 a57=0 a58=1 a59=0 a60=0 a61=0 a62=1 a63=1 a64=0 a65=0 a66=1 a67=1 a68=0 a69=0 a70=0 a71=0 a72=1 a73=0 a74=1 a75=0 a76=1 a77=0 a78=0 a79=0 a80=0 a81=0 a82=0 a83=1 a84=0 a85=0 a86=1 a87=0 a88=1 a89=1 a90=1 a91=1 a92=1 a93=0 a94=0 a95=0 a96=1 a97=1 a98=1 a99=1 a100=0
+
+=== 381_uf100_uf100-0107.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=0 a5=0 a6=0 a7=1 a8=1 a9=0 a10=1 a11=1 a12=0 a13=1 a14=1 a15=1 a16=0 a17=0 a18=1 a19=0 a20=1 a21=0 a22=1 a23=0 a24=1 a25=1 a26=1 a27=1 a28=0 a29=0 a30=1 a31=0 a32=1 a33=0 a34=1 a35=1 a36=0 a37=0 a38=1 a39=1 a40=0 a41=0 a42=0 a43=0 a44=1 a45=1 a46=1 a47=0 a48=0 a49=0 a50=0 a51=1 a52=1 a53=0 a54=1 a55=0 a56=0 a57=1 a58=1 a59=0 a60=1 a61=1 a62=1 a63=0 a64=0 a65=1 a66=1 a67=1 a68=0 a69=1 a70=1 a71=0 a72=0 a73=0 a74=0 a75=1 a76=0 a77=0 a78=1 a79=1 a80=1 a81=1 a82=0 a83=1 a84=0 a85=0 a86=0 a87=1 a88=1 a89=0 a90=1 a91=1 a92=0 a93=0 a94=1 a95=1 a96=1 a97=1 a98=1 a99=0 a100=0
+
+=== 382_uf100_uf100-0108.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=1 a5=0 a6=1 a7=1 a8=0 a9=0 a10=1 a11=0 a12=1 a13=1 a14=0 a15=1 a16=1 a17=0 a18=0 a19=0 a20=1 a21=1 a22=0 a23=1 a24=1 a25=0 a26=0 a27=0 a28=1 a29=0 a30=1 a31=0 a32=0 a33=1 a34=1 a35=0 a36=1 a37=1 a38=0 a39=1 a40=0 a41=1 a42=1 a43=1 a44=1 a45=1 a46=0 a47=1 a48=1 a49=1 a50=0 a51=1 a52=1 a53=1 a54=0 a55=1 a56=1 a57=1 a58=1 a59=0 a60=0 a61=0 a62=0 a63=0 a64=0 a65=1 a66=0 a67=1 a68=0 a69=1 a70=0 a71=1 a72=1 a73=1 a74=0 a75=1 a76=1 a77=1 a78=0 a79=0 a80=0 a81=0 a82=1 a83=1 a84=1 a85=0 a86=1 a87=1 a88=1 a89=0 a90=1 a91=0 a92=1 a93=0 a94=0 a95=1 a96=1 a97=0 a98=1 a99=1 a100=1
+
+=== 383_uf100_uf100-0109.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=1 a6=0 a7=0 a8=1 a9=1 a10=1 a11=0 a12=0 a13=0 a14=1 a15=1 a16=1 a17=1 a18=1 a19=1 a20=0 a21=0 a22=1 a23=0 a24=1 a25=0 a26=0 a27=0 a28=0 a29=0 a30=1 a31=0 a32=1 a33=1 a34=1 a35=1 a36=0 a37=1 a38=0 a39=1 a40=1 a41=1 a42=0 a43=0 a44=0 a45=1 a46=0 a47=0 a48=0 a49=0 a50=0 a51=0 a52=1 a53=0 a54=1 a55=0 a56=0 a57=0 a58=0 a59=1 a60=0 a61=1 a62=1 a63=1 a64=0 a65=0 a66=1 a67=0 a68=1 a69=0 a70=0 a71=0 a72=0 a73=1 a74=1 a75=1 a76=1 a77=1 a78=1 a79=1 a80=1 a81=0 a82=0 a83=1 a84=0 a85=1 a86=0 a87=0 a88=0 a89=0 a90=1 a91=0 a92=0 a93=0 a94=0 a95=0 a96=0 a97=1 a98=1 a99=0 a100=1
+
+=== 384_uf100_uf100-011.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=1 a6=0 a7=0 a8=0 a9=0 a10=0 a11=0 a12=1 a13=0 a14=1 a15=0 a16=1 a17=0 a18=0 a19=0 a20=0 a21=1 a22=0 a23=1 a24=1 a25=1 a26=1 a27=1 a28=1 a29=1 a30=1 a31=0 a32=0 a33=0 a34=0 a35=1 a36=1 a37=0 a38=0 a39=1 a40=0 a41=1 a42=0 a43=1 a44=0 a45=0 a46=0 a47=1 a48=1 a49=1 a50=1 a51=1 a52=0 a53=1 a54=0 a55=1 a56=1 a57=0 a58=1 a59=1 a60=1 a61=1 a62=1 a63=1 a64=0 a65=0 a66=1 a67=0 a68=0 a69=1 a70=0 a71=1 a72=0 a73=0 a74=1 a75=1 a76=0 a77=1 a78=0 a79=1 a80=1 a81=0 a82=1 a83=0 a84=1 a85=1 a86=1 a87=1 a88=0 a89=1 a90=1 a91=1 a92=1 a93=1 a94=0 a95=0 a96=0 a97=0 a98=0 a99=1 a100=0
+
+=== 385_uf100_uf100-0110.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=1 a6=1 a7=0 a8=0 a9=0 a10=0 a11=0 a12=0 a13=1 a14=0 a15=0 a16=0 a17=1 a18=1 a19=0 a20=1 a21=1 a22=0 a23=0 a24=1 a25=1 a26=1 a27=1 a28=1 a29=0 a30=0 a31=1 a32=0 a33=0 a34=1 a35=1 a36=1 a37=1 a38=0 a39=0 a40=1 a41=1 a42=1 a43=1 a44=0 a45=0 a46=1 a47=0 a48=0 a49=1 a50=0 a51=0 a52=0 a53=1 a54=1 a55=1 a56=0 a57=1 a58=1 a59=0 a60=1 a61=0 a62=0 a63=0 a64=1 a65=0 a66=0 a67=1 a68=1 a69=1 a70=0 a71=0 a72=1 a73=1 a74=1 a75=1 a76=1 a77=1 a78=1 a79=1 a80=1 a81=0 a82=0 a83=0 a84=1 a85=1 a86=1 a87=0 a88=0 a89=1 a90=0 a91=1 a92=1 a93=0 a94=1 a95=0 a96=1 a97=1 a98=0 a99=1 a100=0
+
+=== 386_uf100_uf100-0111.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=1 a6=1 a7=1 a8=1 a9=1 a10=1 a11=0 a12=1 a13=1 a14=0 a15=0 a16=1 a17=1 a18=1 a19=0 a20=1 a21=0 a22=1 a23=1 a24=0 a25=0 a26=0 a27=0 a28=0 a29=0 a30=0 a31=0 a32=1 a33=0 a34=0 a35=0 a36=0 a37=1 a38=1 a39=1 a40=0 a41=1 a42=0 a43=0 a44=1 a45=0 a46=1 a47=0 a48=0 a49=0 a50=0 a51=1 a52=0 a53=0 a54=0 a55=1 a56=1 a57=1 a58=1 a59=0 a60=1 a61=0 a62=1 a63=1 a64=0 a65=0 a66=1 a67=1 a68=1 a69=0 a70=1 a71=1 a72=0 a73=1 a74=0 a75=0 a76=0 a77=0 a78=1 a79=0 a80=0 a81=1 a82=1 a83=0 a84=0 a85=1 a86=0 a87=0 a88=1 a89=1 a90=1 a91=0 a92=1 a93=1 a94=1 a95=0 a96=1 a97=1 a98=1 a99=0 a100=0
+
+=== 387_uf100_uf100-0112.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=0 a7=1 a8=1 a9=0 a10=0 a11=1 a12=0 a13=0 a14=1 a15=1 a16=0 a17=1 a18=1 a19=1 a20=1 a21=0 a22=0 a23=1 a24=0 a25=1 a26=1 a27=1 a28=1 a29=0 a30=0 a31=1 a32=0 a33=0 a34=0 a35=0 a36=0 a37=1 a38=1 a39=1 a40=1 a41=1 a42=0 a43=0 a44=1 a45=1 a46=0 a47=0 a48=0 a49=0 a50=1 a51=1 a52=1 a53=0 a54=0 a55=0 a56=1 a57=1 a58=0 a59=1 a60=0 a61=1 a62=0 a63=1 a64=1 a65=0 a66=1 a67=1 a68=0 a69=0 a70=1 a71=0 a72=0 a73=1 a74=1 a75=0 a76=1 a77=1 a78=0 a79=0 a80=0 a81=1 a82=0 a83=1 a84=0 a85=1 a86=0 a87=1 a88=1 a89=0 a90=1 a91=0 a92=0 a93=0 a94=0 a95=0 a96=1 a97=1 a98=0 a99=0 a100=0
+
+=== 388_uf100_uf100-0113.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=1 a5=1 a6=0 a7=0 a8=0 a9=0 a10=1 a11=1 a12=1 a13=0 a14=1 a15=1 a16=1 a17=1 a18=0 a19=0 a20=0 a21=0 a22=0 a23=0 a24=0 a25=0 a26=1 a27=1 a28=0 a29=0 a30=0 a31=1 a32=1 a33=1 a34=1 a35=0 a36=1 a37=0 a38=0 a39=0 a40=0 a41=0 a42=1 a43=0 a44=0 a45=0 a46=0 a47=1 a48=1 a49=1 a50=1 a51=0 a52=0 a53=1 a54=1 a55=0 a56=1 a57=0 a58=0 a59=1 a60=1 a61=1 a62=1 a63=0 a64=0 a65=0 a66=0 a67=1 a68=0 a69=0 a70=0 a71=0 a72=0 a73=1 a74=1 a75=0 a76=0 a77=1 a78=1 a79=1 a80=0 a81=1 a82=0 a83=0 a84=0 a85=0 a86=1 a87=0 a88=0 a89=0 a90=0 a91=0 a92=0 a93=0 a94=0 a95=1 a96=1 a97=1 a98=0 a99=1 a100=0
+
+=== 389_uf100_uf100-0114.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=0 a6=0 a7=1 a8=1 a9=0 a10=1 a11=1 a12=1 a13=0 a14=0 a15=0 a16=1 a17=1 a18=1 a19=1 a20=0 a21=1 a22=0 a23=1 a24=1 a25=0 a26=0 a27=1 a28=0 a29=1 a30=1 a31=0 a32=0 a33=1 a34=1 a35=0 a36=0 a37=0 a38=1 a39=1 a40=0 a41=1 a42=0 a43=1 a44=0 a45=1 a46=1 a47=1 a48=0 a49=1 a50=1 a51=0 a52=1 a53=1 a54=0 a55=0 a56=1 a57=0 a58=1 a59=1 a60=1 a61=1 a62=1 a63=0 a64=0 a65=1 a66=0 a67=1 a68=0 a69=1 a70=0 a71=0 a72=1 a73=1 a74=1 a75=0 a76=1 a77=0 a78=1 a79=1 a80=0 a81=0 a82=0 a83=1 a84=1 a85=1 a86=1 a87=1 a88=1 a89=1 a90=1 a91=0 a92=1 a93=1 a94=0 a95=0 a96=0 a97=1 a98=1 a99=1 a100=1
+
+=== 390_uf100_uf100-0115.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=0 a6=1 a7=1 a8=1 a9=1 a10=1 a11=0 a12=1 a13=1 a14=1 a15=1 a16=1 a17=0 a18=1 a19=0 a20=1 a21=0 a22=1 a23=1 a24=0 a25=0 a26=1 a27=0 a28=0 a29=0 a30=1 a31=0 a32=1 a33=0 a34=0 a35=0 a36=0 a37=1 a38=1 a39=1 a40=0 a41=1 a42=1 a43=0 a44=0 a45=0 a46=1 a47=1 a48=1 a49=0 a50=1 a51=0 a52=1 a53=1 a54=1 a55=0 a56=1 a57=1 a58=0 a59=0 a60=1 a61=1 a62=1 a63=1 a64=1 a65=1 a66=0 a67=1 a68=0 a69=1 a70=1 a71=0 a72=1 a73=1 a74=1 a75=1 a76=0 a77=1 a78=1 a79=0 a80=1 a81=0 a82=0 a83=1 a84=0 a85=1 a86=0 a87=1 a88=1 a89=1 a90=1 a91=0 a92=1 a93=1 a94=0 a95=0 a96=1 a97=1 a98=1 a99=0 a100=1
+
+=== 391_uf100_uf100-0116.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=0 a6=1 a7=0 a8=1 a9=0 a10=1 a11=0 a12=0 a13=0 a14=1 a15=0 a16=1 a17=0 a18=1 a19=1 a20=1 a21=1 a22=1 a23=1 a24=0 a25=1 a26=1 a27=1 a28=0 a29=1 a30=1 a31=0 a32=1 a33=1 a34=1 a35=1 a36=0 a37=0 a38=0 a39=1 a40=0 a41=0 a42=0 a43=1 a44=0 a45=1 a46=0 a47=1 a48=1 a49=0 a50=1 a51=1 a52=0 a53=0 a54=0 a55=1 a56=1 a57=0 a58=1 a59=1 a60=1 a61=0 a62=1 a63=1 a64=0 a65=0 a66=0 a67=1 a68=1 a69=1 a70=0 a71=0 a72=1 a73=1 a74=1 a75=0 a76=0 a77=1 a78=0 a79=0 a80=1 a81=1 a82=0 a83=1 a84=1 a85=0 a86=1 a87=1 a88=1 a89=0 a90=1 a91=0 a92=1 a93=0 a94=0 a95=1 a96=0 a97=0 a98=0 a99=1 a100=1
+
+=== 392_uf100_uf100-0117.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=1 a7=0 a8=0 a9=1 a10=1 a11=0 a12=1 a13=1 a14=1 a15=1 a16=0 a17=1 a18=0 a19=0 a20=1 a21=1 a22=0 a23=0 a24=1 a25=1 a26=1 a27=0 a28=1 a29=1 a30=0 a31=0 a32=0 a33=0 a34=0 a35=1 a36=0 a37=0 a38=0 a39=1 a40=1 a41=1 a42=0 a43=1 a44=1 a45=0 a46=0 a47=0 a48=0 a49=0 a50=0 a51=1 a52=0 a53=1 a54=1 a55=1 a56=0 a57=1 a58=1 a59=1 a60=0 a61=1 a62=0 a63=0 a64=0 a65=0 a66=1 a67=1 a68=1 a69=0 a70=0 a71=0 a72=1 a73=0 a74=0 a75=1 a76=0 a77=0 a78=1 a79=0 a80=1 a81=1 a82=1 a83=0 a84=0 a85=1 a86=1 a87=0 a88=0 a89=1 a90=1 a91=1 a92=0 a93=0 a94=1 a95=1 a96=0 a97=1 a98=1 a99=0 a100=1
+
+=== 393_uf100_uf100-0118.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=0 a6=0 a7=1 a8=1 a9=1 a10=0 a11=1 a12=1 a13=1 a14=0 a15=0 a16=1 a17=1 a18=1 a19=1 a20=1 a21=1 a22=1 a23=1 a24=1 a25=0 a26=0 a27=1 a28=1 a29=0 a30=0 a31=1 a32=0 a33=0 a34=1 a35=0 a36=0 a37=0 a38=0 a39=0 a40=0 a41=1 a42=0 a43=0 a44=0 a45=1 a46=1 a47=1 a48=0 a49=0 a50=0 a51=1 a52=0 a53=0 a54=1 a55=0 a56=0 a57=1 a58=0 a59=0 a60=0 a61=0 a62=0 a63=0 a64=0 a65=0 a66=0 a67=1 a68=0 a69=1 a70=1 a71=0 a72=0 a73=0 a74=1 a75=1 a76=1 a77=1 a78=0 a79=1 a80=1 a81=0 a82=0 a83=1 a84=1 a85=1 a86=0 a87=0 a88=0 a89=1 a90=1 a91=1 a92=1 a93=1 a94=1 a95=0 a96=0 a97=0 a98=0 a99=0 a100=1
+
+=== 394_uf100_uf100-0119.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=1 a7=1 a8=1 a9=1 a10=1 a11=1 a12=1 a13=1 a14=1 a15=1 a16=1 a17=1 a18=1 a19=1 a20=1 a21=1 a22=0 a23=1 a24=0 a25=1 a26=0 a27=1 a28=0 a29=0 a30=1 a31=1 a32=1 a33=0 a34=1 a35=0 a36=0 a37=0 a38=0 a39=1 a40=0 a41=0 a42=0 a43=1 a44=1 a45=0 a46=1 a47=0 a48=1 a49=0 a50=0 a51=1 a52=1 a53=1 a54=1 a55=1 a56=1 a57=0 a58=1 a59=0 a60=0 a61=1 a62=0 a63=0 a64=1 a65=1 a66=0 a67=1 a68=1 a69=1 a70=1 a71=0 a72=0 a73=1 a74=0 a75=0 a76=0 a77=0 a78=0 a79=1 a80=1 a81=1 a82=0 a83=1 a84=1 a85=1 a86=1 a87=1 a88=1 a89=0 a90=1 a91=0 a92=1 a93=0 a94=1 a95=1 a96=1 a97=0 a98=1 a99=1 a100=1
+
+=== 395_uf100_uf100-012.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=0 a6=1 a7=1 a8=0 a9=0 a10=1 a11=1 a12=1 a13=1 a14=1 a15=0 a16=1 a17=1 a18=1 a19=1 a20=1 a21=1 a22=1 a23=1 a24=1 a25=0 a26=0 a27=0 a28=1 a29=0 a30=1 a31=1 a32=0 a33=1 a34=1 a35=1 a36=0 a37=1 a38=0 a39=1 a40=1 a41=1 a42=0 a43=1 a44=1 a45=1 a46=0 a47=0 a48=0 a49=1 a50=0 a51=1 a52=0 a53=1 a54=1 a55=1 a56=1 a57=1 a58=0 a59=1 a60=0 a61=0 a62=1 a63=1 a64=1 a65=0 a66=1 a67=1 a68=0 a69=1 a70=1 a71=0 a72=0 a73=1 a74=1 a75=0 a76=0 a77=0 a78=0 a79=0 a80=0 a81=1 a82=1 a83=0 a84=0 a85=0 a86=0 a87=0 a88=1 a89=1 a90=0 a91=1 a92=1 a93=0 a94=0 a95=0 a96=1 a97=1 a98=0 a99=1 a100=0
+
+=== 396_uf100_uf100-0120.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=0 a6=1 a7=1 a8=0 a9=1 a10=1 a11=0 a12=1 a13=1 a14=1 a15=1 a16=1 a17=0 a18=1 a19=0 a20=1 a21=0 a22=1 a23=0 a24=1 a25=1 a26=1 a27=1 a28=0 a29=0 a30=1 a31=0 a32=0 a33=1 a34=1 a35=0 a36=1 a37=1 a38=0 a39=1 a40=0 a41=0 a42=0 a43=1 a44=1 a45=0 a46=0 a47=0 a48=1 a49=1 a50=1 a51=1 a52=0 a53=0 a54=0 a55=1 a56=1 a57=1 a58=0 a59=1 a60=1 a61=1 a62=0 a63=1 a64=0 a65=0 a66=1 a67=1 a68=1 a69=1 a70=1 a71=0 a72=1 a73=0 a74=0 a75=1 a76=0 a77=0 a78=0 a79=1 a80=0 a81=1 a82=1 a83=0 a84=1 a85=1 a86=0 a87=0 a88=0 a89=1 a90=0 a91=0 a92=0 a93=1 a94=1 a95=1 a96=0 a97=0 a98=1 a99=0 a100=0
+
+=== 397_uf100_uf100-0121.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=1 a5=1 a6=0 a7=1 a8=1 a9=1 a10=0 a11=1 a12=1 a13=1 a14=0 a15=0 a16=1 a17=1 a18=0 a19=1 a20=1 a21=1 a22=0 a23=1 a24=0 a25=0 a26=0 a27=1 a28=0 a29=0 a30=0 a31=1 a32=0 a33=0 a34=0 a35=0 a36=0 a37=1 a38=1 a39=0 a40=1 a41=0 a42=1 a43=0 a44=1 a45=0 a46=1 a47=1 a48=1 a49=0 a50=0 a51=1 a52=0 a53=0 a54=1 a55=1 a56=1 a57=1 a58=0 a59=0 a60=0 a61=1 a62=0 a63=1 a64=1 a65=1 a66=1 a67=1 a68=1 a69=0 a70=1 a71=1 a72=1 a73=0 a74=0 a75=0 a76=1 a77=1 a78=1 a79=0 a80=0 a81=0 a82=1 a83=0 a84=1 a85=0 a86=0 a87=0 a88=0 a89=1 a90=0 a91=0 a92=1 a93=0 a94=1 a95=0 a96=0 a97=0 a98=1 a99=0 a100=0
+
+=== 398_uf100_uf100-0122.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=0 a4=0 a5=1 a6=1 a7=1 a8=0 a9=0 a10=0 a11=1 a12=1 a13=0 a14=1 a15=0 a16=0 a17=0 a18=1 a19=1 a20=1 a21=1 a22=1 a23=1 a24=1 a25=0 a26=1 a27=1 a28=1 a29=0 a30=0 a31=1 a32=0 a33=0 a34=0 a35=1 a36=0 a37=0 a38=0 a39=0 a40=0 a41=1 a42=0 a43=0 a44=1 a45=1 a46=1 a47=1 a48=1 a49=0 a50=1 a51=0 a52=1 a53=0 a54=1 a55=1 a56=1 a57=1 a58=0 a59=0 a60=1 a61=1 a62=1 a63=0 a64=1 a65=1 a66=1 a67=1 a68=1 a69=0 a70=0 a71=1 a72=1 a73=1 a74=0 a75=0 a76=1 a77=0 a78=0 a79=1 a80=1 a81=1 a82=1 a83=1 a84=0 a85=0 a86=0 a87=0 a88=0 a89=0 a90=0 a91=1 a92=1 a93=1 a94=1 a95=0 a96=1 a97=0 a98=1 a99=0 a100=1
+
+=== 399_uf100_uf100-0123.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=0 a5=1 a6=1 a7=0 a8=1 a9=0 a10=0 a11=1 a12=1 a13=0 a14=0 a15=1 a16=1 a17=0 a18=0 a19=0 a20=0 a21=0 a22=0 a23=0 a24=0 a25=1 a26=1 a27=1 a28=1 a29=1 a30=1 a31=1 a32=0 a33=0 a34=1 a35=0 a36=1 a37=1 a38=0 a39=1 a40=1 a41=1 a42=1 a43=1 a44=1 a45=1 a46=0 a47=0 a48=0 a49=1 a50=0 a51=0 a52=1 a53=0 a54=0 a55=1 a56=1 a57=1 a58=1 a59=0 a60=0 a61=1 a62=1 a63=0 a64=0 a65=1 a66=1 a67=1 a68=1 a69=0 a70=0 a71=1 a72=1 a73=1 a74=0 a75=1 a76=0 a77=1 a78=1 a79=0 a80=0 a81=1 a82=1 a83=0 a84=1 a85=0 a86=1 a87=1 a88=1 a89=0 a90=1 a91=0 a92=0 a93=0 a94=1 a95=0 a96=1 a97=0 a98=1 a99=1 a100=0
+
+=== 400_uf100_uf100-0124.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=0 a5=0 a6=0 a7=1 a8=1 a9=1 a10=0 a11=1 a12=1 a13=0 a14=1 a15=1 a16=1 a17=1 a18=1 a19=0 a20=0 a21=0 a22=0 a23=0 a24=1 a25=1 a26=0 a27=1 a28=0 a29=0 a30=0 a31=0 a32=1 a33=1 a34=0 a35=0 a36=0 a37=0 a38=0 a39=0 a40=0 a41=0 a42=1 a43=0 a44=0 a45=0 a46=0 a47=0 a48=1 a49=0 a50=1 a51=1 a52=0 a53=1 a54=1 a55=0 a56=0 a57=1 a58=0 a59=1 a60=1 a61=0 a62=0 a63=0 a64=1 a65=0 a66=0 a67=0 a68=1 a69=0 a70=0 a71=0 a72=0 a73=0 a74=0 a75=0 a76=1 a77=0 a78=1 a79=0 a80=1 a81=1 a82=1 a83=1 a84=1 a85=1 a86=0 a87=1 a88=1 a89=1 a90=1 a91=0 a92=0 a93=1 a94=0 a95=0 a96=0 a97=0 a98=1 a99=1 a100=1
+
+=== 401_uf100_uf100-0125.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=1 a6=1 a7=1 a8=1 a9=1 a10=0 a11=1 a12=1 a13=0 a14=1 a15=1 a16=0 a17=1 a18=0 a19=0 a20=1 a21=1 a22=0 a23=0 a24=0 a25=0 a26=0 a27=1 a28=1 a29=0 a30=1 a31=1 a32=0 a33=1 a34=1 a35=1 a36=0 a37=1 a38=1 a39=0 a40=0 a41=1 a42=1 a43=1 a44=0 a45=1 a46=0 a47=0 a48=0 a49=1 a50=0 a51=1 a52=0 a53=0 a54=0 a55=1 a56=1 a57=0 a58=1 a59=0 a60=1 a61=0 a62=1 a63=0 a64=0 a65=0 a66=1 a67=0 a68=1 a69=0 a70=1 a71=1 a72=0 a73=0 a74=0 a75=0 a76=1 a77=1 a78=1 a79=1 a80=1 a81=0 a82=1 a83=1 a84=1 a85=1 a86=0 a87=1 a88=0 a89=0 a90=0 a91=0 a92=1 a93=0 a94=1 a95=0 a96=1 a97=1 a98=0 a99=0 a100=0
+
+=== 402_uf100_uf100-0126.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=1 a5=0 a6=1 a7=1 a8=1 a9=1 a10=1 a11=0 a12=1 a13=0 a14=1 a15=0 a16=0 a17=1 a18=1 a19=1 a20=0 a21=1 a22=1 a23=1 a24=1 a25=1 a26=1 a27=1 a28=0 a29=1 a30=1 a31=0 a32=1 a33=0 a34=1 a35=1 a36=1 a37=1 a38=1 a39=0 a40=1 a41=1 a42=0 a43=0 a44=1 a45=0 a46=1 a47=0 a48=1 a49=1 a50=1 a51=0 a52=1 a53=1 a54=0 a55=0 a56=1 a57=1 a58=1 a59=1 a60=1 a61=1 a62=0 a63=1 a64=0 a65=0 a66=0 a67=0 a68=0 a69=0 a70=0 a71=0 a72=0 a73=0 a74=0 a75=0 a76=0 a77=0 a78=1 a79=1 a80=0 a81=0 a82=0 a83=1 a84=0 a85=0 a86=0 a87=0 a88=0 a89=1 a90=1 a91=1 a92=0 a93=1 a94=1 a95=1 a96=0 a97=1 a98=0 a99=1 a100=0
+
+=== 403_uf100_uf100-0127.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=0 a6=0 a7=1 a8=1 a9=0 a10=0 a11=1 a12=0 a13=1 a14=0 a15=1 a16=0 a17=1 a18=1 a19=1 a20=1 a21=0 a22=1 a23=1 a24=0 a25=0 a26=0 a27=1 a28=0 a29=1 a30=0 a31=0 a32=1 a33=0 a34=1 a35=1 a36=1 a37=0 a38=1 a39=1 a40=1 a41=1 a42=0 a43=1 a44=1 a45=1 a46=1 a47=0 a48=0 a49=0 a50=1 a51=0 a52=0 a53=1 a54=0 a55=1 a56=0 a57=0 a58=0 a59=1 a60=1 a61=1 a62=1 a63=0 a64=1 a65=0 a66=1 a67=1 a68=0 a69=1 a70=0 a71=0 a72=1 a73=0 a74=0 a75=0 a76=0 a77=1 a78=1 a79=0 a80=1 a81=1 a82=0 a83=1 a84=0 a85=0 a86=0 a87=0 a88=1 a89=1 a90=0 a91=1 a92=0 a93=1 a94=0 a95=0 a96=0 a97=1 a98=1 a99=0 a100=0
+
+=== 404_uf100_uf100-0128.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=0 a6=1 a7=0 a8=0 a9=1 a10=0 a11=0 a12=0 a13=0 a14=1 a15=0 a16=1 a17=1 a18=1 a19=0 a20=0 a21=1 a22=1 a23=1 a24=0 a25=0 a26=0 a27=1 a28=0 a29=1 a30=1 a31=1 a32=1 a33=1 a34=1 a35=0 a36=1 a37=1 a38=1 a39=0 a40=1 a41=1 a42=1 a43=1 a44=1 a45=1 a46=1 a47=1 a48=1 a49=0 a50=1 a51=0 a52=1 a53=1 a54=0 a55=0 a56=1 a57=1 a58=0 a59=0 a60=0 a61=0 a62=0 a63=1 a64=1 a65=1 a66=1 a67=1 a68=1 a69=0 a70=1 a71=1 a72=1 a73=0 a74=0 a75=0 a76=1 a77=0 a78=0 a79=0 a80=0 a81=0 a82=1 a83=0 a84=1 a85=1 a86=0 a87=0 a88=0 a89=0 a90=1 a91=1 a92=0 a93=1 a94=1 a95=1 a96=1 a97=0 a98=0 a99=0 a100=0
+
+=== 405_uf100_uf100-0129.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=0 a6=1 a7=1 a8=0 a9=1 a10=1 a11=0 a12=1 a13=1 a14=1 a15=0 a16=1 a17=0 a18=0 a19=1 a20=1 a21=1 a22=1 a23=1 a24=0 a25=1 a26=0 a27=1 a28=0 a29=0 a30=1 a31=0 a32=1 a33=0 a34=0 a35=1 a36=0 a37=0 a38=0 a39=1 a40=1 a41=0 a42=0 a43=1 a44=1 a45=1 a46=0 a47=0 a48=0 a49=0 a50=1 a51=0 a52=0 a53=1 a54=1 a55=0 a56=0 a57=1 a58=1 a59=1 a60=0 a61=1 a62=0 a63=1 a64=0 a65=1 a66=0 a67=0 a68=1 a69=0 a70=0 a71=1 a72=0 a73=1 a74=1 a75=1 a76=1 a77=0 a78=1 a79=0 a80=1 a81=1 a82=0 a83=1 a84=0 a85=0 a86=0 a87=1 a88=0 a89=0 a90=1 a91=0 a92=1 a93=0 a94=1 a95=0 a96=1 a97=0 a98=0 a99=1 a100=0
+
+=== 406_uf100_uf100-013.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=0 a6=1 a7=0 a8=1 a9=1 a10=0 a11=0 a12=1 a13=0 a14=1 a15=1 a16=1 a17=0 a18=1 a19=0 a20=1 a21=1 a22=1 a23=1 a24=1 a25=1 a26=0 a27=1 a28=1 a29=1 a30=1 a31=1 a32=1 a33=1 a34=1 a35=1 a36=0 a37=1 a38=1 a39=1 a40=1 a41=1 a42=1 a43=1 a44=1 a45=1 a46=1 a47=1 a48=1 a49=1 a50=1 a51=0 a52=1 a53=0 a54=0 a55=1 a56=1 a57=1 a58=1 a59=1 a60=0 a61=0 a62=1 a63=0 a64=0 a65=0 a66=1 a67=1 a68=1 a69=1 a70=0 a71=1 a72=0 a73=1 a74=1 a75=0 a76=1 a77=1 a78=1 a79=1 a80=0 a81=0 a82=0 a83=1 a84=0 a85=1 a86=1 a87=0 a88=1 a89=1 a90=1 a91=1 a92=0 a93=0 a94=0 a95=1 a96=1 a97=0 a98=0 a99=1 a100=0
+
+=== 407_uf100_uf100-0130.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=1 a6=1 a7=0 a8=1 a9=0 a10=0 a11=0 a12=1 a13=1 a14=0 a15=1 a16=0 a17=0 a18=0 a19=0 a20=1 a21=1 a22=0 a23=0 a24=0 a25=0 a26=0 a27=0 a28=0 a29=0 a30=1 a31=1 a32=0 a33=1 a34=1 a35=0 a36=0 a37=1 a38=1 a39=1 a40=1 a41=0 a42=1 a43=1 a44=1 a45=1 a46=1 a47=0 a48=0 a49=1 a50=0 a51=1 a52=1 a53=0 a54=1 a55=1 a56=1 a57=1 a58=0 a59=1 a60=0 a61=1 a62=1 a63=1 a64=0 a65=0 a66=0 a67=0 a68=1 a69=0 a70=1 a71=0 a72=0 a73=0 a74=1 a75=1 a76=1 a77=1 a78=0 a79=1 a80=0 a81=0 a82=1 a83=0 a84=1 a85=0 a86=0 a87=1 a88=1 a89=0 a90=0 a91=1 a92=1 a93=1 a94=0 a95=0 a96=1 a97=1 a98=1 a99=0 a100=1
+
+=== 408_uf100_uf100-0131.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=1 a4=1 a5=1 a6=1 a7=1 a8=1 a9=0 a10=1 a11=0 a12=1 a13=0 a14=1 a15=1 a16=0 a17=1 a18=1 a19=0 a20=1 a21=1 a22=0 a23=0 a24=1 a25=0 a26=1 a27=1 a28=0 a29=1 a30=0 a31=1 a32=0 a33=1 a34=1 a35=0 a36=1 a37=1 a38=0 a39=1 a40=0 a41=1 a42=0 a43=1 a44=1 a45=1 a46=1 a47=0 a48=1 a49=0 a50=1 a51=1 a52=1 a53=1 a54=0 a55=1 a56=1 a57=1 a58=0 a59=0 a60=0 a61=0 a62=1 a63=0 a64=0 a65=1 a66=1 a67=1 a68=1 a69=0 a70=0 a71=0 a72=1 a73=1 a74=0 a75=1 a76=0 a77=1 a78=1 a79=0 a80=0 a81=1 a82=0 a83=0 a84=0 a85=1 a86=1 a87=0 a88=0 a89=1 a90=1 a91=1 a92=1 a93=1 a94=1 a95=0 a96=1 a97=0 a98=0 a99=0 a100=1
+
+=== 409_uf100_uf100-0132.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=1 a6=0 a7=0 a8=1 a9=0 a10=1 a11=0 a12=1 a13=0 a14=0 a15=0 a16=1 a17=1 a18=0 a19=0 a20=0 a21=0 a22=1 a23=1 a24=0 a25=1 a26=1 a27=0 a28=0 a29=1 a30=0 a31=0 a32=0 a33=1 a34=0 a35=0 a36=1 a37=1 a38=0 a39=0 a40=1 a41=0 a42=1 a43=0 a44=0 a45=1 a46=1 a47=1 a48=1 a49=0 a50=0 a51=1 a52=1 a53=1 a54=0 a55=0 a56=0 a57=0 a58=0 a59=0 a60=1 a61=1 a62=0 a63=0 a64=1 a65=0 a66=0 a67=1 a68=1 a69=1 a70=0 a71=0 a72=0 a73=1 a74=0 a75=1 a76=1 a77=0 a78=1 a79=0 a80=0 a81=1 a82=1 a83=1 a84=1 a85=1 a86=0 a87=1 a88=0 a89=0 a90=0 a91=0 a92=1 a93=1 a94=0 a95=1 a96=1 a97=0 a98=0 a99=0 a100=0
+
+=== 410_uf100_uf100-0133.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=1 a6=1 a7=0 a8=0 a9=0 a10=1 a11=1 a12=0 a13=0 a14=0 a15=0 a16=1 a17=1 a18=1 a19=1 a20=0 a21=1 a22=1 a23=1 a24=0 a25=1 a26=0 a27=0 a28=0 a29=0 a30=1 a31=1 a32=0 a33=1 a34=1 a35=0 a36=0 a37=1 a38=1 a39=0 a40=1 a41=1 a42=1 a43=0 a44=1 a45=1 a46=1 a47=1 a48=0 a49=1 a50=1 a51=1 a52=1 a53=1 a54=0 a55=0 a56=0 a57=0 a58=1 a59=1 a60=1 a61=0 a62=0 a63=0 a64=1 a65=1 a66=1 a67=0 a68=1 a69=1 a70=1 a71=1 a72=1 a73=1 a74=0 a75=0 a76=1 a77=0 a78=0 a79=1 a80=0 a81=1 a82=0 a83=1 a84=0 a85=1 a86=0 a87=1 a88=1 a89=1 a90=1 a91=1 a92=1 a93=0 a94=1 a95=1 a96=1 a97=1 a98=0 a99=1 a100=0
+
+=== 411_uf100_uf100-0134.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=0 a5=0 a6=1 a7=0 a8=0 a9=0 a10=1 a11=0 a12=1 a13=1 a14=1 a15=1 a16=0 a17=1 a18=0 a19=0 a20=0 a21=0 a22=1 a23=0 a24=1 a25=1 a26=1 a27=1 a28=0 a29=1 a30=1 a31=0 a32=1 a33=1 a34=0 a35=0 a36=0 a37=0 a38=0 a39=1 a40=1 a41=1 a42=1 a43=1 a44=1 a45=0 a46=1 a47=1 a48=0 a49=1 a50=1 a51=1 a52=0 a53=0 a54=0 a55=1 a56=1 a57=0 a58=0 a59=0 a60=1 a61=1 a62=0 a63=0 a64=0 a65=1 a66=0 a67=1 a68=0 a69=1 a70=1 a71=0 a72=1 a73=0 a74=1 a75=1 a76=0 a77=1 a78=0 a79=1 a80=1 a81=1 a82=0 a83=1 a84=1 a85=1 a86=1 a87=1 a88=1 a89=1 a90=0 a91=1 a92=0 a93=1 a94=0 a95=0 a96=0 a97=1 a98=0 a99=1 a100=1
+
+=== 412_uf100_uf100-0135.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=0 a6=0 a7=1 a8=0 a9=1 a10=1 a11=1 a12=1 a13=0 a14=0 a15=0 a16=1 a17=0 a18=1 a19=1 a20=1 a21=0 a22=1 a23=1 a24=1 a25=1 a26=1 a27=0 a28=0 a29=1 a30=1 a31=0 a32=0 a33=1 a34=1 a35=1 a36=0 a37=1 a38=0 a39=0 a40=0 a41=0 a42=1 a43=1 a44=1 a45=1 a46=1 a47=0 a48=0 a49=0 a50=0 a51=0 a52=0 a53=0 a54=1 a55=1 a56=1 a57=0 a58=0 a59=0 a60=1 a61=1 a62=1 a63=1 a64=1 a65=1 a66=0 a67=0 a68=1 a69=0 a70=1 a71=1 a72=1 a73=0 a74=1 a75=1 a76=0 a77=1 a78=1 a79=0 a80=0 a81=0 a82=0 a83=0 a84=1 a85=0 a86=0 a87=0 a88=1 a89=0 a90=0 a91=1 a92=1 a93=0 a94=0 a95=1 a96=1 a97=0 a98=1 a99=1 a100=1
+
+=== 413_uf100_uf100-0136.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=1 a7=1 a8=1 a9=1 a10=1 a11=1 a12=1 a13=0 a14=0 a15=1 a16=0 a17=1 a18=1 a19=0 a20=1 a21=1 a22=0 a23=1 a24=0 a25=0 a26=0 a27=0 a28=0 a29=0 a30=1 a31=1 a32=0 a33=1 a34=1 a35=0 a36=0 a37=1 a38=1 a39=0 a40=0 a41=1 a42=1 a43=0 a44=0 a45=0 a46=1 a47=1 a48=1 a49=1 a50=1 a51=1 a52=1 a53=0 a54=1 a55=1 a56=0 a57=1 a58=1 a59=1 a60=0 a61=0 a62=1 a63=1 a64=0 a65=0 a66=0 a67=1 a68=0 a69=0 a70=1 a71=1 a72=0 a73=0 a74=1 a75=1 a76=1 a77=0 a78=0 a79=0 a80=0 a81=1 a82=1 a83=0 a84=1 a85=1 a86=1 a87=0 a88=1 a89=1 a90=0 a91=0 a92=1 a93=1 a94=0 a95=0 a96=1 a97=1 a98=0 a99=0 a100=0
+
+=== 414_uf100_uf100-0137.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=1 a6=1 a7=1 a8=1 a9=0 a10=1 a11=1 a12=1 a13=1 a14=0 a15=0 a16=1 a17=1 a18=1 a19=0 a20=1 a21=0 a22=0 a23=0 a24=1 a25=1 a26=0 a27=0 a28=0 a29=1 a30=1 a31=0 a32=1 a33=1 a34=0 a35=1 a36=1 a37=0 a38=0 a39=0 a40=1 a41=0 a42=1 a43=0 a44=1 a45=0 a46=0 a47=1 a48=0 a49=1 a50=1 a51=1 a52=1 a53=1 a54=1 a55=1 a56=0 a57=1 a58=1 a59=0 a60=1 a61=0 a62=1 a63=1 a64=1 a65=0 a66=1 a67=0 a68=0 a69=1 a70=1 a71=0 a72=0 a73=0 a74=1 a75=1 a76=1 a77=0 a78=1 a79=1 a80=1 a81=1 a82=0 a83=0 a84=0 a85=0 a86=1 a87=0 a88=1 a89=0 a90=0 a91=1 a92=0 a93=0 a94=1 a95=0 a96=1 a97=1 a98=0 a99=0 a100=0
+
+=== 415_uf100_uf100-0138.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=0 a3=1 a4=1 a5=1 a6=1 a7=1 a8=1 a9=1 a10=0 a11=1 a12=1 a13=1 a14=1 a15=1 a16=1 a17=1 a18=1 a19=1 a20=0 a21=1 a22=1 a23=1 a24=1 a25=1 a26=0 a27=0 a28=1 a29=1 a30=1 a31=1 a32=0 a33=1 a34=1 a35=0 a36=1 a37=1 a38=1 a39=0 a40=1 a41=0 a42=0 a43=1 a44=0 a45=0 a46=1 a47=1 a48=0 a49=1 a50=0 a51=1 a52=1 a53=1 a54=0 a55=1 a56=0 a57=0 a58=0 a59=1 a60=0 a61=0 a62=0 a63=0 a64=1 a65=1 a66=0 a67=1 a68=1 a69=1 a70=1 a71=1 a72=1 a73=1 a74=1 a75=1 a76=1 a77=0 a78=1 a79=0 a80=0 a81=1 a82=1 a83=1 a84=1 a85=0 a86=0 a87=1 a88=1 a89=1 a90=1 a91=1 a92=1 a93=1 a94=1 a95=0 a96=0 a97=0 a98=1 a99=1 a100=1
+
+=== 416_uf100_uf100-0139.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=1 a6=0 a7=0 a8=0 a9=0 a10=0 a11=1 a12=1 a13=0 a14=0 a15=0 a16=0 a17=1 a18=1 a19=0 a20=1 a21=0 a22=1 a23=1 a24=0 a25=1 a26=0 a27=1 a28=1 a29=1 a30=1 a31=1 a32=1 a33=0 a34=0 a35=0 a36=1 a37=1 a38=1 a39=1 a40=1 a41=1 a42=1 a43=1 a44=1 a45=1 a46=1 a47=1 a48=0 a49=1 a50=0 a51=1 a52=0 a53=0 a54=1 a55=0 a56=0 a57=0 a58=0 a59=0 a60=1 a61=0 a62=0 a63=1 a64=0 a65=0 a66=0 a67=1 a68=1 a69=1 a70=0 a71=0 a72=1 a73=1 a74=0 a75=0 a76=1 a77=0 a78=1 a79=0 a80=0 a81=0 a82=1 a83=1 a84=1 a85=0 a86=0 a87=1 a88=0 a89=1 a90=1 a91=1 a92=1 a93=0 a94=0 a95=1 a96=0 a97=0 a98=0 a99=0 a100=1
+
+=== 417_uf100_uf100-014.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=0 a5=1 a6=0 a7=0 a8=1 a9=1 a10=0 a11=0 a12=0 a13=0 a14=1 a15=0 a16=1 a17=0 a18=0 a19=1 a20=1 a21=0 a22=0 a23=1 a24=1 a25=1 a26=1 a27=1 a28=1 a29=0 a30=1 a31=0 a32=0 a33=1 a34=0 a35=1 a36=0 a37=0 a38=0 a39=1 a40=1 a41=1 a42=0 a43=0 a44=0 a45=1 a46=1 a47=1 a48=0 a49=1 a50=1 a51=0 a52=0 a53=0 a54=0 a55=1 a56=1 a57=1 a58=1 a59=0 a60=1 a61=0 a62=1 a63=1 a64=1 a65=1 a66=1 a67=0 a68=1 a69=0 a70=1 a71=0 a72=0 a73=1 a74=0 a75=1 a76=0 a77=0 a78=0 a79=1 a80=0 a81=0 a82=1 a83=1 a84=0 a85=0 a86=1 a87=0 a88=0 a89=0 a90=0 a91=1 a92=1 a93=0 a94=1 a95=1 a96=0 a97=0 a98=0 a99=0 a100=1
+
+=== 418_uf100_uf100-0140.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=0 a5=0 a6=0 a7=1 a8=1 a9=1 a10=1 a11=1 a12=0 a13=1 a14=1 a15=0 a16=0 a17=1 a18=1 a19=1 a20=1 a21=1 a22=1 a23=1 a24=1 a25=0 a26=0 a27=0 a28=1 a29=1 a30=1 a31=0 a32=1 a33=1 a34=0 a35=1 a36=1 a37=0 a38=1 a39=1 a40=1 a41=1 a42=1 a43=1 a44=1 a45=1 a46=1 a47=1 a48=1 a49=1 a50=1 a51=1 a52=0 a53=1 a54=0 a55=0 a56=0 a57=0 a58=0 a59=1 a60=1 a61=1 a62=0 a63=0 a64=1 a65=1 a66=0 a67=1 a68=0 a69=1 a70=1 a71=1 a72=1 a73=0 a74=1 a75=1 a76=1 a77=1 a78=1 a79=0 a80=1 a81=1 a82=0 a83=0 a84=0 a85=1 a86=0 a87=1 a88=1 a89=1 a90=0 a91=0 a92=0 a93=1 a94=0 a95=1 a96=0 a97=1 a98=1 a99=1 a100=1
+
+=== 419_uf100_uf100-0141.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=0 a4=1 a5=0 a6=1 a7=1 a8=1 a9=0 a10=1 a11=0 a12=1 a13=1 a14=1 a15=0 a16=0 a17=0 a18=0 a19=1 a20=1 a21=1 a22=1 a23=0 a24=1 a25=0 a26=1 a27=0 a28=1 a29=0 a30=0 a31=0 a32=0 a33=0 a34=1 a35=1 a36=0 a37=1 a38=0 a39=1 a40=1 a41=0 a42=0 a43=0 a44=0 a45=1 a46=1 a47=1 a48=1 a49=1 a50=1 a51=1 a52=1 a53=0 a54=0 a55=1 a56=0 a57=1 a58=0 a59=1 a60=1 a61=0 a62=0 a63=1 a64=1 a65=1 a66=1 a67=1 a68=1 a69=0 a70=1 a71=0 a72=0 a73=1 a74=0 a75=1 a76=0 a77=1 a78=0 a79=1 a80=1 a81=0 a82=1 a83=0 a84=1 a85=0 a86=1 a87=1 a88=0 a89=0 a90=0 a91=1 a92=0 a93=0 a94=0 a95=0 a96=0 a97=1 a98=0 a99=1 a100=0
+
+=== 420_uf100_uf100-0142.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=1 a5=1 a6=1 a7=1 a8=1 a9=1 a10=1 a11=0 a12=1 a13=1 a14=1 a15=0 a16=0 a17=0 a18=0 a19=0 a20=1 a21=0 a22=1 a23=1 a24=1 a25=1 a26=1 a27=1 a28=0 a29=1 a30=1 a31=0 a32=1 a33=1 a34=1 a35=0 a36=1 a37=1 a38=1 a39=0 a40=1 a41=1 a42=0 a43=1 a44=0 a45=0 a46=0 a47=1 a48=1 a49=0 a50=1 a51=0 a52=1 a53=1 a54=1 a55=1 a56=1 a57=1 a58=0 a59=1 a60=1 a61=1 a62=1 a63=1 a64=0 a65=0 a66=1 a67=1 a68=0 a69=0 a70=1 a71=1 a72=0 a73=1 a74=1 a75=0 a76=0 a77=1 a78=0 a79=1 a80=0 a81=0 a82=0 a83=0 a84=0 a85=0 a86=0 a87=1 a88=1 a89=1 a90=1 a91=1 a92=0 a93=0 a94=0 a95=0 a96=0 a97=0 a98=1 a99=1 a100=1
+
+=== 421_uf100_uf100-0143.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=1 a4=0 a5=1 a6=1 a7=0 a8=0 a9=1 a10=1 a11=1 a12=1 a13=0 a14=1 a15=0 a16=0 a17=1 a18=1 a19=0 a20=0 a21=0 a22=1 a23=1 a24=0 a25=1 a26=0 a27=0 a28=1 a29=1 a30=0 a31=0 a32=0 a33=1 a34=1 a35=1 a36=0 a37=1 a38=0 a39=0 a40=0 a41=0 a42=1 a43=1 a44=1 a45=1 a46=0 a47=1 a48=1 a49=1 a50=0 a51=0 a52=1 a53=1 a54=0 a55=0 a56=0 a57=0 a58=0 a59=0 a60=0 a61=1 a62=1 a63=1 a64=0 a65=1 a66=0 a67=1 a68=1 a69=1 a70=0 a71=0 a72=1 a73=1 a74=0 a75=0 a76=0 a77=1 a78=0 a79=0 a80=1 a81=0 a82=0 a83=0 a84=0 a85=0 a86=0 a87=0 a88=0 a89=0 a90=0 a91=1 a92=0 a93=1 a94=1 a95=0 a96=0 a97=0 a98=1 a99=1 a100=0
+
+=== 422_uf100_uf100-0144.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=1 a5=1 a6=1 a7=0 a8=1 a9=1 a10=1 a11=0 a12=1 a13=1 a14=0 a15=1 a16=1 a17=1 a18=0 a19=0 a20=0 a21=1 a22=1 a23=0 a24=1 a25=1 a26=1 a27=1 a28=0 a29=0 a30=0 a31=0 a32=0 a33=0 a34=0 a35=0 a36=0 a37=1 a38=0 a39=1 a40=1 a41=0 a42=0 a43=1 a44=0 a45=0 a46=1 a47=1 a48=1 a49=1 a50=1 a51=1 a52=0 a53=0 a54=0 a55=1 a56=1 a57=0 a58=0 a59=0 a60=1 a61=0 a62=0 a63=1 a64=1 a65=1 a66=0 a67=1 a68=1 a69=0 a70=1 a71=1 a72=1 a73=0 a74=1 a75=0 a76=1 a77=0 a78=1 a79=0 a80=1 a81=1 a82=0 a83=1 a84=0 a85=1 a86=0 a87=1 a88=0 a89=1 a90=1 a91=0 a92=1 a93=1 a94=0 a95=1 a96=0 a97=1 a98=0 a99=0 a100=0
+
+=== 423_uf100_uf100-0145.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=0 a3=1 a4=1 a5=1 a6=0 a7=1 a8=0 a9=0 a10=1 a11=0 a12=1 a13=1 a14=0 a15=0 a16=0 a17=0 a18=1 a19=1 a20=0 a21=0 a22=1 a23=0 a24=0 a25=1 a26=0 a27=1 a28=1 a29=0 a30=0 a31=1 a32=1 a33=0 a34=1 a35=1 a36=1 a37=0 a38=1 a39=1 a40=1 a41=1 a42=1 a43=0 a44=1 a45=0 a46=0 a47=1 a48=0 a49=1 a50=1 a51=0 a52=1 a53=0 a54=0 a55=1 a56=0 a57=0 a58=0 a59=1 a60=0 a61=0 a62=1 a63=0 a64=1 a65=1 a66=1 a67=0 a68=1 a69=0 a70=0 a71=1 a72=1 a73=1 a74=0 a75=0 a76=1 a77=1 a78=0 a79=0 a80=0 a81=1 a82=1 a83=0 a84=1 a85=1 a86=1 a87=1 a88=1 a89=0 a90=1 a91=0 a92=1 a93=1 a94=0 a95=1 a96=0 a97=0 a98=0 a99=0 a100=1
+
+=== 424_uf100_uf100-0146.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=0 a5=0 a6=1 a7=1 a8=0 a9=1 a10=0 a11=0 a12=1 a13=0 a14=0 a15=1 a16=0 a17=0 a18=1 a19=0 a20=1 a21=1 a22=0 a23=1 a24=1 a25=1 a26=1 a27=0 a28=1 a29=0 a30=1 a31=1 a32=0 a33=0 a34=1 a35=1 a36=1 a37=0 a38=1 a39=1 a40=1 a41=1 a42=1 a43=0 a44=1 a45=1 a46=1 a47=1 a48=0 a49=1 a50=1 a51=1 a52=0 a53=1 a54=0 a55=0 a56=0 a57=0 a58=0 a59=0 a60=1 a61=0 a62=0 a63=1 a64=0 a65=1 a66=0 a67=0 a68=0 a69=0 a70=1 a71=0 a72=1 a73=1 a74=1 a75=1 a76=1 a77=0 a78=1 a79=1 a80=1 a81=1 a82=0 a83=0 a84=0 a85=0 a86=1 a87=1 a88=1 a89=1 a90=0 a91=1 a92=1 a93=0 a94=1 a95=0 a96=0 a97=0 a98=0 a99=0 a100=0
+
+=== 425_uf100_uf100-0147.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=1 a7=1 a8=0 a9=0 a10=0 a11=0 a12=0 a13=1 a14=1 a15=0 a16=1 a17=0 a18=1 a19=1 a20=0 a21=1 a22=0 a23=0 a24=1 a25=0 a26=1 a27=1 a28=0 a29=0 a30=0 a31=1 a32=1 a33=1 a34=1 a35=0 a36=1 a37=1 a38=1 a39=0 a40=0 a41=1 a42=1 a43=0 a44=0 a45=1 a46=0 a47=1 a48=0 a49=1 a50=1 a51=0 a52=0 a53=0 a54=0 a55=1 a56=0 a57=0 a58=1 a59=0 a60=0 a61=1 a62=0 a63=0 a64=1 a65=0 a66=1 a67=1 a68=0 a69=1 a70=0 a71=0 a72=0 a73=1 a74=1 a75=0 a76=1 a77=1 a78=0 a79=0 a80=0 a81=1 a82=1 a83=0 a84=1 a85=0 a86=0 a87=1 a88=0 a89=1 a90=1 a91=0 a92=1 a93=0 a94=0 a95=1 a96=0 a97=1 a98=1 a99=1 a100=1
+
+=== 426_uf100_uf100-0148.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=0 a6=1 a7=1 a8=0 a9=0 a10=1 a11=0 a12=0 a13=0 a14=0 a15=0 a16=1 a17=0 a18=1 a19=1 a20=0 a21=0 a22=0 a23=0 a24=1 a25=1 a26=1 a27=0 a28=0 a29=1 a30=0 a31=0 a32=0 a33=1 a34=1 a35=1 a36=0 a37=1 a38=0 a39=1 a40=1 a41=0 a42=0 a43=1 a44=0 a45=1 a46=0 a47=0 a48=1 a49=0 a50=1 a51=1 a52=1 a53=1 a54=0 a55=0 a56=1 a57=0 a58=1 a59=1 a60=0 a61=1 a62=0 a63=1 a64=1 a65=1 a66=1 a67=1 a68=1 a69=1 a70=1 a71=1 a72=1 a73=1 a74=0 a75=0 a76=0 a77=0 a78=0 a79=0 a80=0 a81=1 a82=1 a83=0 a84=0 a85=1 a86=1 a87=1 a88=0 a89=1 a90=1 a91=0 a92=0 a93=1 a94=1 a95=0 a96=1 a97=1 a98=1 a99=0 a100=0
+
+=== 427_uf100_uf100-0149.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=0 a6=0 a7=1 a8=1 a9=0 a10=1 a11=0 a12=1 a13=0 a14=1 a15=1 a16=1 a17=0 a18=1 a19=0 a20=0 a21=0 a22=1 a23=0 a24=0 a25=1 a26=1 a27=0 a28=0 a29=1 a30=1 a31=0 a32=1 a33=1 a34=1 a35=1 a36=1 a37=1 a38=1 a39=1 a40=1 a41=0 a42=1 a43=1 a44=1 a45=0 a46=1 a47=1 a48=0 a49=0 a50=1 a51=0 a52=0 a53=1 a54=0 a55=0 a56=0 a57=0 a58=0 a59=1 a60=1 a61=1 a62=1 a63=1 a64=0 a65=1 a66=1 a67=0 a68=1 a69=0 a70=0 a71=1 a72=1 a73=0 a74=1 a75=0 a76=0 a77=1 a78=0 a79=1 a80=0 a81=1 a82=0 a83=1 a84=0 a85=1 a86=1 a87=1 a88=1 a89=0 a90=1 a91=1 a92=1 a93=1 a94=1 a95=0 a96=0 a97=0 a98=1 a99=1 a100=0
+
+=== 428_uf100_uf100-015.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=1 a5=1 a6=1 a7=0 a8=1 a9=0 a10=1 a11=0 a12=1 a13=0 a14=1 a15=1 a16=1 a17=1 a18=1 a19=0 a20=0 a21=0 a22=0 a23=0 a24=0 a25=1 a26=1 a27=0 a28=1 a29=0 a30=0 a31=0 a32=0 a33=0 a34=0 a35=0 a36=1 a37=1 a38=0 a39=1 a40=0 a41=1 a42=0 a43=0 a44=1 a45=1 a46=1 a47=0 a48=1 a49=0 a50=0 a51=1 a52=1 a53=1 a54=1 a55=1 a56=1 a57=0 a58=1 a59=1 a60=0 a61=1 a62=1 a63=0 a64=1 a65=1 a66=0 a67=0 a68=0 a69=0 a70=1 a71=1 a72=1 a73=1 a74=1 a75=1 a76=0 a77=0 a78=1 a79=1 a80=1 a81=0 a82=1 a83=0 a84=1 a85=1 a86=0 a87=1 a88=1 a89=0 a90=1 a91=1 a92=0 a93=1 a94=1 a95=1 a96=0 a97=1 a98=1 a99=1 a100=1
+
+=== 429_uf100_uf100-0150.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=0 a6=0 a7=0 a8=1 a9=0 a10=0 a11=1 a12=0 a13=1 a14=1 a15=1 a16=1 a17=1 a18=0 a19=1 a20=1 a21=1 a22=1 a23=1 a24=1 a25=1 a26=0 a27=0 a28=1 a29=1 a30=0 a31=1 a32=1 a33=0 a34=0 a35=1 a36=0 a37=1 a38=0 a39=1 a40=1 a41=0 a42=0 a43=0 a44=0 a45=1 a46=1 a47=1 a48=1 a49=1 a50=0 a51=1 a52=0 a53=0 a54=1 a55=0 a56=0 a57=1 a58=1 a59=0 a60=1 a61=0 a62=0 a63=1 a64=1 a65=0 a66=0 a67=1 a68=0 a69=0 a70=1 a71=1 a72=1 a73=1 a74=0 a75=1 a76=1 a77=0 a78=0 a79=0 a80=0 a81=0 a82=1 a83=1 a84=1 a85=1 a86=1 a87=1 a88=0 a89=0 a90=0 a91=0 a92=0 a93=1 a94=1 a95=1 a96=0 a97=1 a98=1 a99=1 a100=0
+
+=== 430_uf100_uf100-0151.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=0 a7=1 a8=1 a9=1 a10=1 a11=1 a12=0 a13=0 a14=0 a15=1 a16=1 a17=1 a18=1 a19=1 a20=1 a21=1 a22=1 a23=1 a24=0 a25=0 a26=0 a27=1 a28=1 a29=1 a30=1 a31=1 a32=0 a33=1 a34=0 a35=0 a36=0 a37=1 a38=0 a39=0 a40=0 a41=0 a42=1 a43=1 a44=1 a45=0 a46=0 a47=1 a48=1 a49=0 a50=0 a51=1 a52=1 a53=1 a54=0 a55=1 a56=0 a57=0 a58=1 a59=0 a60=0 a61=1 a62=1 a63=1 a64=1 a65=1 a66=0 a67=1 a68=0 a69=1 a70=0 a71=0 a72=1 a73=0 a74=1 a75=1 a76=1 a77=1 a78=1 a79=0 a80=1 a81=1 a82=1 a83=0 a84=1 a85=0 a86=0 a87=0 a88=0 a89=1 a90=0 a91=1 a92=1 a93=1 a94=0 a95=1 a96=1 a97=1 a98=1 a99=1 a100=0
+
+=== 431_uf100_uf100-0152.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=1 a4=0 a5=0 a6=1 a7=1 a8=1 a9=0 a10=0 a11=0 a12=1 a13=1 a14=0 a15=1 a16=0 a17=1 a18=1 a19=1 a20=1 a21=0 a22=1 a23=0 a24=1 a25=1 a26=1 a27=0 a28=1 a29=1 a30=0 a31=0 a32=0 a33=1 a34=1 a35=1 a36=1 a37=0 a38=0 a39=1 a40=0 a41=1 a42=1 a43=1 a44=0 a45=0 a46=0 a47=0 a48=0 a49=0 a50=1 a51=0 a52=1 a53=0 a54=0 a55=0 a56=0 a57=1 a58=0 a59=0 a60=1 a61=1 a62=1 a63=1 a64=1 a65=0 a66=1 a67=0 a68=1 a69=1 a70=1 a71=0 a72=0 a73=0 a74=0 a75=0 a76=0 a77=0 a78=1 a79=0 a80=0 a81=1 a82=1 a83=1 a84=0 a85=1 a86=1 a87=1 a88=1 a89=1 a90=0 a91=1 a92=1 a93=1 a94=1 a95=0 a96=1 a97=0 a98=0 a99=1 a100=0
+
+=== 432_uf100_uf100-0153.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=1 a6=0 a7=1 a8=1 a9=1 a10=1 a11=1 a12=1 a13=1 a14=1 a15=0 a16=1 a17=0 a18=1 a19=0 a20=1 a21=0 a22=1 a23=1 a24=1 a25=0 a26=1 a27=1 a28=0 a29=1 a30=1 a31=1 a32=1 a33=0 a34=1 a35=0 a36=0 a37=0 a38=1 a39=0 a40=0 a41=0 a42=1 a43=0 a44=0 a45=0 a46=1 a47=1 a48=1 a49=0 a50=0 a51=1 a52=0 a53=0 a54=0 a55=1 a56=0 a57=1 a58=1 a59=1 a60=0 a61=1 a62=0 a63=0 a64=0 a65=0 a66=1 a67=0 a68=1 a69=1 a70=0 a71=0 a72=1 a73=0 a74=0 a75=1 a76=1 a77=1 a78=0 a79=1 a80=0 a81=0 a82=1 a83=0 a84=1 a85=1 a86=0 a87=1 a88=1 a89=1 a90=0 a91=0 a92=1 a93=1 a94=0 a95=0 a96=1 a97=1 a98=0 a99=0 a100=1
+
+=== 433_uf100_uf100-0154.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=0 a2=1 a3=0 a4=1 a5=0 a6=1 a7=1 a8=0 a9=0 a10=1 a11=0 a12=1 a13=0 a14=1 a15=1 a16=0 a17=0 a18=0 a19=0 a20=1 a21=0 a22=0 a23=1 a24=0 a25=0 a26=0 a27=1 a28=1 a29=1 a30=1 a31=0 a32=0 a33=1 a34=0 a35=1 a36=0 a37=1 a38=1 a39=0 a40=1 a41=0 a42=0 a43=0 a44=1 a45=1 a46=0 a47=0 a48=1 a49=1 a50=1 a51=1 a52=1 a53=0 a54=0 a55=1 a56=1 a57=0 a58=1 a59=1 a60=1 a61=0 a62=1 a63=0 a64=0 a65=1 a66=1 a67=0 a68=1 a69=0 a70=0 a71=0 a72=0 a73=0 a74=0 a75=1 a76=0 a77=0 a78=1 a79=0 a80=1 a81=1 a82=1 a83=0 a84=0 a85=0 a86=1 a87=0 a88=0 a89=1 a90=0 a91=0 a92=0 a93=0 a94=1 a95=0 a96=1 a97=1 a98=1 a99=0 a100=0
+
+=== 434_uf100_uf100-0155.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=0 a4=0 a5=0 a6=1 a7=1 a8=1 a9=1 a10=1 a11=1 a12=0 a13=1 a14=1 a15=1 a16=1 a17=1 a18=0 a19=0 a20=1 a21=0 a22=1 a23=0 a24=1 a25=1 a26=0 a27=0 a28=0 a29=0 a30=1 a31=0 a32=1 a33=1 a34=1 a35=0 a36=0 a37=1 a38=1 a39=1 a40=0 a41=1 a42=1 a43=1 a44=1 a45=0 a46=0 a47=0 a48=1 a49=1 a50=0 a51=0 a52=1 a53=0 a54=0 a55=1 a56=1 a57=0 a58=1 a59=1 a60=0 a61=1 a62=0 a63=1 a64=1 a65=1 a66=1 a67=1 a68=1 a69=0 a70=0 a71=0 a72=1 a73=0 a74=0 a75=0 a76=0 a77=1 a78=0 a79=1 a80=1 a81=0 a82=0 a83=1 a84=1 a85=0 a86=0 a87=0 a88=0 a89=0 a90=1 a91=0 a92=1 a93=0 a94=1 a95=0 a96=0 a97=0 a98=0 a99=1 a100=0
+
+=== 435_uf100_uf100-0156.test ===
+Expected: SAT
+Actual:   SAT
+Status:   PASS
+Model:    a1=1 a2=1 a3=1 a4=1 a5=0 a6=1 a7=0 a8=1 a9=1 a10=0 a11=1 a12=0 a13=1 a14=1 a15=0 a16=0 a17=1 a18=0 a19=1 a20=1 a21=0 a22=1 a23=1 a24=1 a25=1 a26=0 a27=0 a28=1 a29=1 a30=1 a31=1 a32=1 a33=1 a34=0 a35=1 a36=0 a37=0 a38=0 a39=1 a40=0 a41=0 a42=0 a43=1 a44=1 a45=1 a46=1 a47=1 a48=1 a49=1 a50=0 a51=1 a52=1 a53=0 a54=0 a55=0 a56=1 a57=1 a58=0 a59=1 a60=0 a61=1 a62=0 a63=1 a64=0 a65=0 a66=0 a67=0 a68=1 a69=1 a70=1 a71=1 a72=1 a73=1 a74=1 a75=1 a76=1 a77=1 a78=1 a79=1 a80=1 a81=0 a82=1 a83=1 a84=0 a85=1 a86=0 a87=0 a88=1 a89=0 a90=1 a91=0 a92=0 a93=1 a94=1 a95=1 a96=0 a97=0 a98=1 a99=0 a100=0
+
+=== 436_uuf100_uuf100-01.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 437_uuf100_uuf100-010.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 438_uuf100_uuf100-0100.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 439_uuf100_uuf100-01000.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 440_uuf100_uuf100-0101.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 441_uuf100_uuf100-0102.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 442_uuf100_uuf100-0103.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 443_uuf100_uuf100-0104.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 444_uuf100_uuf100-0105.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 445_uuf100_uuf100-0106.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 446_uuf100_uuf100-0107.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 447_uuf100_uuf100-0108.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 448_uuf100_uuf100-0109.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 449_uuf100_uuf100-011.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 450_uuf100_uuf100-0110.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 451_uuf100_uuf100-0111.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 452_uuf100_uuf100-0112.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 453_uuf100_uuf100-0113.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 454_uuf100_uuf100-0114.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 455_uuf100_uuf100-0115.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 456_uuf100_uuf100-0116.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 457_uuf100_uuf100-0117.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 458_uuf100_uuf100-0118.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 459_uuf100_uuf100-0119.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 460_uuf100_uuf100-012.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 461_uuf100_uuf100-0120.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 462_uuf100_uuf100-0121.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 463_uuf100_uuf100-0122.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 464_uuf100_uuf100-0123.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 465_uuf100_uuf100-0124.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 466_uuf100_uuf100-0125.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 467_uuf100_uuf100-0126.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 468_uuf100_uuf100-0127.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 469_uuf100_uuf100-0128.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 470_uuf100_uuf100-0129.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 471_uuf100_uuf100-013.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 472_uuf100_uuf100-0130.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 473_uuf100_uuf100-0131.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 474_uuf100_uuf100-0132.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 475_uuf100_uuf100-0133.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 476_uuf100_uuf100-0134.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 477_uuf100_uuf100-0135.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 478_uuf100_uuf100-0136.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 479_uuf100_uuf100-0137.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 480_uuf100_uuf100-0138.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 481_uuf100_uuf100-0139.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 482_uuf100_uuf100-014.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 483_uuf100_uuf100-0140.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 484_uuf100_uuf100-0141.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 485_uuf100_uuf100-0142.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 486_uuf100_uuf100-0143.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 487_uuf100_uuf100-0144.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 488_uuf100_uuf100-0145.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 489_uuf100_uuf100-0146.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 490_uuf100_uuf100-0147.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 491_uuf100_uuf100-0148.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 492_uuf100_uuf100-0149.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 493_uuf100_uuf100-015.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 494_uuf100_uuf100-0150.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 495_uuf100_uuf100-0151.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 496_uuf100_uuf100-0152.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 497_uuf100_uuf100-0153.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 498_uuf100_uuf100-0154.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 499_uuf100_uuf100-0155.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+=== 500_uuf100_uuf100-0156.test ===
+Expected: UNSAT
+Actual:   UNSAT
+Status:   PASS
+
+Summary: 500 passed, 0 failed (500 total)

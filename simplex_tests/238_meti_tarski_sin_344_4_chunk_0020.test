@@ -1,0 +1,24 @@
+# Source: SMT-LIB 2025 non-incremental, Zenodo record 15493090, logic QF_LRA
+# File: meti-tarski/sin-344-4-chunk-0020, expected status: unsat
+vars 4
+skoW skoX skoY skoZ
+basic s1 = 1*skoW 1*skoX 1*skoY 1*skoZ
+atom a0 skoZ > 0.1
+assert a0 true any
+atom a1 skoY > 0.1
+assert a1 true any
+atom a2 skoX > 0.1
+assert a2 true any
+atom a3 skoW > 0.1
+assert a3 true any
+atom a4 skoZ < 3
+assert a4 true any
+atom a5 skoY < 3
+assert a5 true any
+atom a6 skoX < 3
+assert a6 true any
+atom a7 skoW < 3
+assert a7 true any
+atom a8 s1 <= 0
+assert a8 true any
+check UNSAT

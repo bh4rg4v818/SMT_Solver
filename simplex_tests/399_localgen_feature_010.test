@@ -1,0 +1,15 @@
+# Source: locally generated (feature test), oracle-verified
+# Features: EQ, GE, NE, NOT-LE
+vars 1
+x
+atom a2 x == 3
+atom a1 x != 1
+atom a0 x >= 3
+atom a3 x <= -2
+assert a2 true ok
+assert a1 true ok
+assert a0 true ok
+assert a3 false ok
+check SAT
+expect_val x >= 3
+expect_val x <= 3

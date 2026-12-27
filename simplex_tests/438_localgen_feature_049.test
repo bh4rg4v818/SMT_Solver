@@ -1,0 +1,15 @@
+# Source: locally generated (feature test), oracle-verified
+# Features: EQ, GE, LT, NE, NOT-LE, NOT-NE
+vars 2
+x y
+atom a4 y != 1
+atom a6 y == -3
+atom a0 x != -1
+atom a3 x <= 0
+atom a5 y < -1
+atom a2 x != -3
+atom a1 x >= 1
+assert a4 true invalid
+assert a6 true ok
+assert a0 false ok
+assert a3 false conflict

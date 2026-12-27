@@ -1,0 +1,8 @@
+# Source: SMT-LIB 2025 non-incremental, Zenodo record 15493090, logic QF_LRA
+# File: meti-tarski/polypaver-bench-exp-3d-chunk-0098, expected status: sat
+vars 3
+skoX skoY skoZ
+basic s1 = 1*skoX 1*skoY 1*skoZ
+atom a0 s1 > 9.5
+assert a0 true any
+check SAT

@@ -1,0 +1,11 @@
+# Source: locally generated (feature test), oracle-verified
+# Features: LT, NE, NOT-EQ
+vars 1
+x
+atom a0 x < 2
+atom a1 x != 0
+atom a2 x == -1
+assert a0 true ok
+assert a1 true invalid
+assert a2 false invalid
+check SAT

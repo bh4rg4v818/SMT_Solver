@@ -1,0 +1,9 @@
+# Source: locally generated (feature test), oracle-verified
+# Features: LT, NOT-NE
+vars 1
+x
+atom a2 x != 2
+atom a0 x < -1
+atom a1 x < 0
+assert a2 false ok
+assert a0 true conflict

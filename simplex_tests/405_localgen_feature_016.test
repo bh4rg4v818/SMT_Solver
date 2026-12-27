@@ -1,0 +1,8 @@
+# Source: locally generated (feature test), oracle-verified
+# Features: GE, LT
+vars 1
+x
+atom a1 x < -3
+atom a0 x >= 3
+assert a1 true ok
+assert a0 true conflict

@@ -1,0 +1,17 @@
+# Source: SMT-LIB 2025 non-incremental, Zenodo record 15493090, logic QF_LRA
+# File: meti-tarski/sqrt-1mcosq-7-chunk-0011, expected status: sat
+vars 3
+pi skoX skoY
+basic s1 = -1*skoX 1*skoY
+basic s2 = -0.5*pi 1*skoY
+atom a0 s1 > 0
+assert a0 true any
+atom a1 skoX >= 0.05
+assert a1 true any
+atom a2 s2 <= 0
+assert a2 true any
+atom a3 pi < 3.1415927
+assert a3 true any
+atom a4 pi > 3.1415926
+assert a4 true any
+check SAT

@@ -1,0 +1,26 @@
+# Source: locally generated (feature test), oracle-verified
+# Features: EQ, GE, LT, NE, NOT-GE, NOT-GT, NOT-LT
+vars 2
+x y
+basic s1 = -1*x
+basic s2 = -1*x 1*y
+atom a1 x < 3
+atom a6 y != -1
+atom a3 x >= -2
+atom a2 x < 2
+atom a7 s1 == 3
+atom a4 y >= -3
+atom a8 s2 < -1
+atom a5 y < 1
+atom a0 x > 3
+assert a1 false ok
+assert a6 true invalid
+assert a3 true ok
+assert a2 false ok
+assert a7 true ok
+assert a4 false ok
+assert a8 true ok
+assert a5 true ok
+assert a0 false ok
+check UNSAT
+expect_core_nonempty

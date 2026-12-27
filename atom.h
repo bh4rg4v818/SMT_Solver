@@ -26,6 +26,6 @@ struct Var {
 
 using Clause = std::vector<Lit>; // clause[0] and clause[1] are the two watched literals
 
-std::vector<Atom> atomList;
-std::vector<Var> varList;
-std::vector<Clause> clauseList;
+inline std::vector<Atom> atomList;
+inline std::vector<Var> varList;
+inline std::vector<Clause> clauseList;

@@ -1,0 +1,18 @@
+# Source: SMT-LIB 2025 non-incremental, Zenodo record 15493090, logic QF_LRA
+# File: meti-tarski/atan-problem-2-weak2-chunk-0119, expected status: sat
+vars 3
+skoA skoB skoT
+basic s1 = -1*skoA 1*skoB
+basic s2 = 1*skoA 1*skoB
+basic s3 = 1*skoB -1*skoT
+atom a0 s1 > 0
+assert a0 true any
+atom a1 skoT > 1
+assert a1 true any
+atom a2 s2 > 0
+assert a2 true any
+atom a3 skoT > 0
+assert a3 true any
+atom a4 s3 > 0
+assert a4 true any
+check SAT

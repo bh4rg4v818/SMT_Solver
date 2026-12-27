@@ -1,0 +1,19 @@
+# Source: locally generated (feature test), oracle-verified
+# Features: EQ, GE, GT, LT
+vars 2
+x y
+basic s1 = 1*x
+basic s2 = 1*x
+atom a5 s1 == 2
+atom a1 x == 0
+atom a6 s2 >= -1
+atom a4 y == 0
+atom a3 y > -2
+atom a2 x == 2
+atom a0 x < 1
+assert a5 true ok
+assert a1 true ok
+assert a6 true ok
+assert a4 true ok
+assert a3 true ok
+assert a2 true conflict

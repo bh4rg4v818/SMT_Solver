@@ -1,0 +1,13 @@
+# Source: locally generated (feature test), oracle-verified
+# Features: GT, NOT-GE, NOT-LE
+vars 1
+x
+basic s1 = 1*x
+atom a1 x > -2
+atom a3 s1 > 2
+atom a4 s1 >= -3
+atom a2 x >= 1
+atom a0 x <= -3
+assert a1 true ok
+assert a3 true ok
+assert a4 false conflict

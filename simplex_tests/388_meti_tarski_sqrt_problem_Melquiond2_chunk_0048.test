@@ -1,0 +1,20 @@
+# Source: SMT-LIB 2025 non-incremental, Zenodo record 15493090, logic QF_LRA
+# File: meti-tarski/sqrt-problem-Melquiond2-chunk-0048, expected status: unsat
+vars 3
+skoSXY skoX skoY
+basic s1 = 1*skoSXY 1*skoX
+atom a0 skoY < 1.03125
+assert a0 true any
+atom a1 skoX < 2
+assert a1 true any
+atom a2 skoSXY > 0
+assert a2 true any
+atom a3 skoX > 1.5
+assert a3 true any
+atom a4 skoY > 1
+assert a4 true any
+atom a5 s1 > 0
+assert a5 true any
+atom a6 skoSXY < 0
+assert a6 true any
+check UNSAT

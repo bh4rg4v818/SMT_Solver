@@ -1,0 +1,20 @@
+# Source: locally generated (feature test), oracle-verified
+# Features: GE, LE, NE
+vars 2
+x y
+atom a0 x >= 0
+atom a2 x <= 2
+atom a4 y != -2
+atom a3 y >= -3
+atom a1 x != 0
+atom a5 y >= -3
+assert a0 true ok
+assert a2 true ok
+assert a4 true invalid
+assert a3 true ok
+assert a1 true invalid
+assert a5 true ok
+check SAT
+expect_val x >= 0
+expect_val x <= 2
+expect_val y >= -3
